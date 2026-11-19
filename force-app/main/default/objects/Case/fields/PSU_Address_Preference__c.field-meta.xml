@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Address_Preference__c</fullName>
+    <description>Used to set the current mailing address to &apos;Account Mailing&apos;, &apos;Business&apos; or &apos;Alternate&apos;</description>
+    <inlineHelpText>Used to indicate what type of address the contact current mailing address is associate The valid values are &apos; Account Mailing&apos;, &apos;Business&apos; or &apos;Alternate&apos;.</inlineHelpText>
+    <label>Address Preference</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Account Mailing</fullName>
+                <default>false</default>
+                <label>Account Mailing</label>
+            </value>
+            <value>
+                <fullName>Business</fullName>
+                <default>false</default>
+                <label>Business</label>
+            </value>
+            <value>
+                <fullName>Alternate</fullName>
+                <default>false</default>
+                <label>Alternate</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

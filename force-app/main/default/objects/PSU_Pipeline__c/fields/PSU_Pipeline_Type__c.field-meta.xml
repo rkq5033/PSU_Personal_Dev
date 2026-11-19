@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Pipeline_Type__c</fullName>
+    <description>Type of Pipeline record</description>
+    <inlineHelpText>Type of Pipeline record</inlineHelpText>
+    <label>Pipeline Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Engagement</fullName>
+                <default>false</default>
+                <label>Engagement</label>
+            </value>
+            <value>
+                <fullName>Annual Leadership Giving</fullName>
+                <default>false</default>
+                <label>Annual Leadership Giving</label>
+            </value>
+            <value>
+                <fullName>Major Gift</fullName>
+                <default>false</default>
+                <label>Major Gift</label>
+            </value>
+            <value>
+                <fullName>Principal</fullName>
+                <default>false</default>
+                <label>Principal</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

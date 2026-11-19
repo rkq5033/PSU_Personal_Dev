@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Rating__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Rating__c$AQB__Account__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Rating__c$AQB__Source__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Rating__c$AQB__Capacity__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Rating__c$AQB__Readiness__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Rating__c$AQB__DateOfReview__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Rating__c$AQB__Active__c</field>
+    </columns>
+    <description>Report Type: AQC Ratings
+All Ratings by Rating Record Type</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Rating__c$RecordType</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Ratings by Record Type</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Ratings__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Rating__c$AQB__DateOfReview__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

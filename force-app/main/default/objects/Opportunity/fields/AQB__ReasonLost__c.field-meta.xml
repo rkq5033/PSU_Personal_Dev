@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__ReasonLost__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Deprecated Field</description>
+    <label>Deprecated Reason Lost</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Contact Information Incorrect</fullName>
+                <default>false</default>
+                <label>Contact Information Incorrect</label>
+            </value>
+            <value>
+                <fullName>Cost</fullName>
+                <default>false</default>
+                <label>Cost</label>
+            </value>
+            <value>
+                <fullName>Deceased</fullName>
+                <default>false</default>
+                <label>Deceased</label>
+            </value>
+            <value>
+                <fullName>Downgrade</fullName>
+                <default>false</default>
+                <label>Downgrade</label>
+            </value>
+            <value>
+                <fullName>Duplicate Account</fullName>
+                <default>false</default>
+                <label>Duplicate Account</label>
+            </value>
+            <value>
+                <fullName>Fan of Opposing Team</fullName>
+                <default>false</default>
+                <label>Fan of Opposing Team</label>
+            </value>
+            <value>
+                <fullName>Game Times</fullName>
+                <default>false</default>
+                <label>Game Times</label>
+            </value>
+            <value>
+                <fullName>General Disinterest</fullName>
+                <default>false</default>
+                <label>General Disinterest</label>
+            </value>
+            <value>
+                <fullName>Life Event/Circumstances</fullName>
+                <default>false</default>
+                <label>Life Event/Circumstances</label>
+            </value>
+            <value>
+                <fullName>No Contact</fullName>
+                <default>false</default>
+                <label>No Contact</label>
+            </value>
+            <value>
+                <fullName>Past Poor Fan Experience</fullName>
+                <default>false</default>
+                <label>Past Poor Fan Experience</label>
+            </value>
+            <value>
+                <fullName>Relocated</fullName>
+                <default>false</default>
+                <label>Relocated</label>
+            </value>
+            <value>
+                <fullName>Seat Location</fullName>
+                <default>false</default>
+                <label>Seat Location</label>
+            </value>
+            <value>
+                <fullName>Seat Partner</fullName>
+                <default>false</default>
+                <label>Seat Partner</label>
+            </value>
+            <value>
+                <fullName>Team Performance</fullName>
+                <default>false</default>
+                <label>Team Performance</label>
+            </value>
+            <value>
+                <fullName>Too Many Games</fullName>
+                <default>false</default>
+                <label>Too Many Games</label>
+            </value>
+            <value>
+                <fullName>Upgrade</fullName>
+                <default>false</default>
+                <label>Upgrade</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Mobile Ticketing</fullName>
+                <default>false</default>
+                <label>Mobile Ticketing</label>
+            </value>
+            <value>
+                <fullName>Age</fullName>
+                <default>false</default>
+                <label>Age</label>
+            </value>
+            <value>
+                <fullName>Parking/Tailgating</fullName>
+                <default>false</default>
+                <label>Parking/Tailgating</label>
+            </value>
+            <value>
+                <fullName>Team Schedule</fullName>
+                <default>false</default>
+                <label>Team Schedule</label>
+            </value>
+            <value>
+                <fullName>Covid</fullName>
+                <default>false</default>
+                <label>Covid</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

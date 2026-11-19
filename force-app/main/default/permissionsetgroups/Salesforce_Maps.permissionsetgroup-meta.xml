@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Huron permission set group for SF maps</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Salesforce Maps</label>
+    <permissionSets>maps__CommunityLogins</permissionSets>
+    <permissionSets>maps__CommunityNamedUser</permissionSets>
+    <permissionSets>maps__MapsAdmin</permissionSets>
+    <permissionSets>maps__MapsUser</permissionSets>
+    <permissionSets>maps__SFMaps</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__OldestPledgePaymentDueDate__c</fullName>
+    <deprecated>false</deprecated>
+    <description>This field represents the oldest due date for any open pledges belonging to this Account.</description>
+    <inlineHelpText>This field represents the oldest due date for any open pledges belonging to this Account.</inlineHelpText>
+    <label>Oldest Pledge Payment Due Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Case_Account_Record_Type__c</fullName>
+    <label>Account Record Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Household</fullName>
+                <default>false</default>
+                <label>Household</label>
+            </value>
+            <value>
+                <fullName>Affiliated Organization</fullName>
+                <default>false</default>
+                <label>Affiliated Organization</label>
+            </value>
+            <value>
+                <fullName>Corporation</fullName>
+                <default>false</default>
+                <label>Corporation</label>
+            </value>
+            <value>
+                <fullName>Government/Military</fullName>
+                <default>false</default>
+                <label>Government/Military</label>
+            </value>
+            <value>
+                <fullName>Institutional Unit</fullName>
+                <default>false</default>
+                <label>Institutional Unit</label>
+            </value>
+            <value>
+                <fullName>Institutional Unit – Non-PSU</fullName>
+                <default>false</default>
+                <label>Institutional Unit – Non-PSU</label>
+            </value>
+            <value>
+                <fullName>Not/Non-Profit Organization</fullName>
+                <default>false</default>
+                <label>Not/Non-Profit Organization</label>
+            </value>
+            <value>
+                <fullName>Organization</fullName>
+                <default>false</default>
+                <label>Organization</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

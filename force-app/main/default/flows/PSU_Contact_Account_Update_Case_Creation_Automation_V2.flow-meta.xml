@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>61.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>When Case obj Update Type is New Household or New Non-Person Account then it follows the path for New Household or New Non-Person Account Update Type. When Case obj Update Type is New Contact then it follows the path for New Contact Update Type.</description>
+        <name>NewAccount</name>
+        <label>NewAccount</label>
+        <locationX>314</locationX>
+        <locationY>287</locationY>
+        <defaultConnectorLabel>Default Path</defaultConnectorLabel>
+        <rules>
+            <name>New_Household_or_New_Non_Person_Account_Update_Type</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.PSU_Case_Update_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>New Household Account</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.PSU_Case_Update_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>New Non-Person Account</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Remove_Account_ID_and_Contact_ID</targetReference>
+            </connector>
+            <label>New Household or New Non-Person Account Update Type</label>
+        </rules>
+        <rules>
+            <name>New_Contact_Update_Type</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.PSU_Case_Update_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>New Contact</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Remove_Contact_ID</targetReference>
+            </connector>
+            <label>New Contact Update Type</label>
+        </rules>
+    </decisions>
+    <description>When a Case object Update Type is New Contact, New Household, or New Non-Person Account then the Account ID and/or Contact ID are removed and set to blank.</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU Contact Account Update Case Creation Automation {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Contact Account Update Case Creation Automation</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <description>Sets the Account ID and Contact ID to a blank value.</description>
+        <name>Remove_Account_ID_and_Contact_ID</name>
+        <label>Remove Account ID and Contact ID</label>
+        <locationX>50</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>AccountId</field>
+        </inputAssignments>
+        <inputAssignments>
+            <field>ContactId</field>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>Sets the Contact ID to a blank value.</description>
+        <name>Remove_Contact_ID</name>
+        <label>Remove Contact ID</label>
+        <locationX>314</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>ContactId</field>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>188</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>NewAccount</targetReference>
+        </connector>
+        <filterLogic>or</filterLogic>
+        <filters>
+            <field>PSU_Case_Update_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>New Contact</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>PSU_Case_Update_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>New Household Account</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>PSU_Case_Update_Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>New Non-Person Account</stringValue>
+            </value>
+        </filters>
+        <object>Case</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

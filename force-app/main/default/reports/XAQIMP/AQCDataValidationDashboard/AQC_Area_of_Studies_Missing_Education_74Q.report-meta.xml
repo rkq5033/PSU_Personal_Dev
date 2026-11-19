@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__AreaOfStudy__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__AreaOfStudy__c$AQB__ConcentrationLevel__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AreaOfStudy__c$AQB__Contact__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AreaOfStudy__c$AQB__DegreeIncludesThisConcentration__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AreaOfStudy__c$AQB__Institution__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AreaOfStudy__c$AQB__Contact__c.AQB__Type__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AreaOfStudy__c$AQB__EducationId__c</field>
+    </columns>
+    <description>Report Type: AQC Area of Studies
+Relevant To: Data Validation
+Validation of Areas of Studies being linked to Education records.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__AreaOfStudy__c$AQB__EducationId__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value></value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>AQC Area of Studies Missing Education</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Area_of_Studies__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__AreaOfStudy__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Readiness__c</fullName>
+    <deprecated>false</deprecated>
+    <description>An institution-defined set of values, meant to describe the preparedness of the prospect to give or the status of the prospect&apos;s cultivation.</description>
+    <inlineHelpText>An institution-defined set of values, meant to describe the preparedness of the prospect to give or the status of the prospect&apos;s cultivation.</inlineHelpText>
+    <label>Overall Account Readiness</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>4 - Not Rated</fullName>
+                <default>true</default>
+                <label>4 - Not Rated</label>
+            </value>
+            <value>
+                <fullName>1 - Ready for Ask</fullName>
+                <default>false</default>
+                <label>1 - Ready for Ask</label>
+            </value>
+            <value>
+                <fullName>5 - Cancelled Ask</fullName>
+                <default>false</default>
+                <label>5 - Cancelled Ask</label>
+            </value>
+            <value>
+                <fullName>2 - Getting Ready</fullName>
+                <default>false</default>
+                <label>2 - Getting Ready</label>
+            </value>
+            <value>
+                <fullName>3 - Not Ready</fullName>
+                <default>false</default>
+                <label>3 - Not Ready</label>
+            </value>
+            <value>
+                <fullName>5 - On Hold</fullName>
+                <default>false</default>
+                <label>5 - On Hold</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

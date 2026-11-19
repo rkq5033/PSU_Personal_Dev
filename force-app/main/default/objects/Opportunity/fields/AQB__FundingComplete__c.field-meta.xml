@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__FundingComplete__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>When checked, this indicates that all funding anticipated for this opportunity has been received.  Gift processing will no longer be notified that this opportunity is open for additional funding.</description>
+    <inlineHelpText>When checked, this indicates that all funding anticipated for this opportunity has been received.  Gift processing will no longer be notified that this opportunity is open for additional funding.</inlineHelpText>
+    <label>Funding Complete</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

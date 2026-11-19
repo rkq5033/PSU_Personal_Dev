@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__DateObituaryAttached__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>The date that the obituary was attached.</inlineHelpText>
+    <label>Date Obituary Attached</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

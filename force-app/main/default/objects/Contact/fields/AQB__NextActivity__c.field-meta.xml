@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__NextActivity__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The flag indicates status of the next Task for the Contact.  White - no future Tasks.  Green - Activity due date is at least 14 days away.  Yellow - Task due date is within 14 days.  Red - Task is overdue.</description>
+    <externalId>false</externalId>
+    <formula>IF( ISNULL(AQB__NextActivityDate__c) ,IMAGE(&quot;/resource/AQB__WhiteFlag&quot;,&quot;&quot;),
+IF( AQB__NextActivityDate__c &lt; TODAY(),IMAGE(&quot;/resource/AQB__RedFlag&quot;,&quot;&quot;),
+IF( AQB__NextActivityDate__c &lt; TODAY()+14,IMAGE(&quot;/resource/AQB__YellowFlag&quot;,&quot;&quot;),
+IMAGE(&quot;/resource/AQB__GreenFlag&quot;,&quot;&quot;))))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The flag indicates status of the next Task for the Contact.  White - no future Tasks.  Green - Activity due date is at least 14 days away.  Yellow - Task due date is within 14 days.  Red - Task is overdue.</inlineHelpText>
+    <label>Next Task</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

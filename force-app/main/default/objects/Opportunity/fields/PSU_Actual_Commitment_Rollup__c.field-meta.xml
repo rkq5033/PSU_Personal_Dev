@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Actual_Commitment_Rollup__c</fullName>
+    <description>Sum of the Actual Commitment from all related Opportunity Components.</description>
+    <inlineHelpText>Sum of the Actual Commitment from all related Opportunity Components.</inlineHelpText>
+    <label>Actual Commitment</label>
+    <summarizedField>AQB__OpportunityComponent__c.PSU_Actual_Commitment__c</summarizedField>
+    <summaryFilterItems>
+        <field>AQB__OpportunityComponent__c.AQB__DeclinedReason__c</field>
+        <operation>equals</operation>
+        <value></value>
+    </summaryFilterItems>
+    <summaryForeignKey>AQB__OpportunityComponent__c.AQB__Opportunity__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <type>Summary</type>
+</CustomField>

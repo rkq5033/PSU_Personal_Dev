@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__US_Postal_Codes_in_Billing_Address</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+OR(BillingCountry = &quot;USA&quot;,BillingCountry = &quot;United States&quot;, BillingCountry = &quot;US&quot;,ISBLANK(BillingCountry)),
+LEN(BillingCity) &gt; 0,
+NOT(REGEX(BillingPostalCode, &quot;\\d{5}(-\\d{4})?&quot;))
+)</errorConditionFormula>
+    <errorDisplayField>BillingPostalCode</errorDisplayField>
+    <errorMessage>Zip code must be in 99999 or 99999-9999 format.</errorMessage>
+</ValidationRule>

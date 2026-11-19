@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Gift_Submission_Type__c</fullName>
+    <description>Types of gifts you are submitting with this Case</description>
+    <inlineHelpText>Types of gifts you are submitting with this Case</inlineHelpText>
+    <label>Gift Submission Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Personal Property or Real Property</fullName>
+                <default>false</default>
+                <label>Personal Property or Real Property</label>
+            </value>
+            <value>
+                <fullName>Planned Gift</fullName>
+                <default>false</default>
+                <label>Planned Gift</label>
+            </value>
+            <value>
+                <fullName>Sponsored Research</fullName>
+                <default>false</default>
+                <label>Sponsored Research</label>
+            </value>
+            <value>
+                <fullName>Wire Transfer</fullName>
+                <default>false</default>
+                <label>Wire Transfer</label>
+            </value>
+            <value>
+                <fullName>Cash, Credit Card, Check or Securities</fullName>
+                <default>false</default>
+                <label>Cash, Credit Card, Check or Securities</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

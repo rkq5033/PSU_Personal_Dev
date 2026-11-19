@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccessibilityPreferences__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Accessibility preferences or restrictions for ths Contact.</description>
+    <inlineHelpText>Accessibility preferences or restrictions for this Contact.</inlineHelpText>
+    <label>Accessibility Preferences</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Wheelchair Access</fullName>
+                <default>false</default>
+                <label>Wheelchair Access</label>
+            </value>
+            <value>
+                <fullName>Close to the Door</fullName>
+                <default>false</default>
+                <label>Close to the Door</label>
+            </value>
+            <value>
+                <fullName>No Stairs</fullName>
+                <default>false</default>
+                <label>No Stairs</label>
+            </value>
+            <value>
+                <fullName>Must have a Chair</fullName>
+                <default>false</default>
+                <label>Must have a Chair</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

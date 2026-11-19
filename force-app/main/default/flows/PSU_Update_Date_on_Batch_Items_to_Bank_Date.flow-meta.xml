@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <interviewLabel>PSU Update Date on Batch Items to Bank Date {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Update Date on Batch Items to Bank Date</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Batch_Items_to_Bank_Date</name>
+        <label>Update Batch Items to Bank Date</label>
+        <locationX>771</locationX>
+        <locationY>457</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AQB__Batch__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>AQB__Date__c</field>
+            <value>
+                <elementReference>$Record.AQB__Bank_Date__c</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AQB__Batch_Item__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>650</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>Update_Batch_Items_to_Bank_Date</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Batch_Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Ready for Close</stringValue>
+            </value>
+        </filters>
+        <object>AQB__Batch__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

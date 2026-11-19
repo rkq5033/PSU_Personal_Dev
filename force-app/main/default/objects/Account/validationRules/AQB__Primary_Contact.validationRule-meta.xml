@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Primary_Contact</fullName>
+    <active>false</active>
+    <description>The Primary Contact must be related to the Account.</description>
+    <errorConditionFormula>OR(
+AND (AQB__RecordTypeDeveloperName__c = &apos;Household&apos;,
+AQB__PrimaryContact__r.AQB__HouseholdAccount__c  &lt;&gt; null, AQB__PrimaryContact__r.AQB__HouseholdAccount__c  &lt;&gt;  Id),
+
+AND (AQB__RecordTypeDeveloperName__c = &apos;Household&apos;,
+AQB__PrimaryContact__r.AccountId &lt;&gt; null, 
+AQB__PrimaryContact__r.Account.AQB__RecordTypeDeveloperName__c &lt;&gt; &apos;PersonAccount&apos;,
+AQB__PrimaryContact__r.AccountId &lt;&gt;  Id)
+)</errorConditionFormula>
+    <errorDisplayField>AQB__PrimaryContact__c</errorDisplayField>
+    <errorMessage>The Primary Contact must be related to this Account.</errorMessage>
+</ValidationRule>

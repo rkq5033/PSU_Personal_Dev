@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__HouseholdAccount__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>This is an internal field used to support Education Cloud.  It cannot be used for any other purposes.</description>
+    <inlineHelpText>This is an internal field used to support Education Cloud.  It cannot be used for any other purposes.</inlineHelpText>
+    <label>Household Account</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Household Contacts</relationshipLabel>
+    <relationshipName>HouseholdContacts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

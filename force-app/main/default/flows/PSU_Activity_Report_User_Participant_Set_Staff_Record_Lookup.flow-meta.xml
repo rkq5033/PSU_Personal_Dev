@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Copies the Staff Record from the user’s latest active Staff Record (found in the Get Records step) onto the new Activity Report User Participant record before it saves. Runs only when an active Staff Record is found.</description>
+        <name>Assign_the_Staff_Record</name>
+        <label>Assign the Staff Record</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.PSU_Staff_Record__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_Latest_Active_User_Staff_Record.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>END_ELEMENT_1</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>Checks whether Get Records found an active Staff Record for the user. If found, the fields are filled in. If not, the flow skips the update and the record saves as normal.</description>
+        <name>Was_an_active_staff_record_found</name>
+        <label>Was an active staff record found?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>END_ELEMENT_1</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No Active staff record was found</defaultConnectorLabel>
+        <rules>
+            <name>Active_staff_record_was_found</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Latest_Active_User_Staff_Record</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_the_Staff_Record</targetReference>
+            </connector>
+            <label>Active staff record was found</label>
+        </rules>
+    </decisions>
+    <description>On create, populates the Activity Report User Participant record’s Staff Record from the user’s latest active Staff Record (Active = True, Start Date on or before today, newest Start Date first). If no active Staff Record is found, the field is left blank.</description>
+    <ends>
+        <name>END_ELEMENT_1</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <interviewLabel>PSU Activity Report User Participant Set Staff Record Lookup {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Activity Report User Participant Set Staff Record Lookup</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>Returns a list of active staff records for the user in the Staff Records object</description>
+        <name>Get_Latest_Active_User_Staff_Record</name>
+        <label>Get Latest Active User Staff Record</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Was_an_active_staff_record_found</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>PSU_User__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AQB__User__c</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>PSU_Active__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>PSU_Staff_Record__c</object>
+        <sortField>CreatedDate</sortField>
+        <sortOrder>Desc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Latest_Active_User_Staff_Record</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AQB__User__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <object>AQB__ActivityReportParticipant__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Gift__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Gift__c$AQB__Account__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Gift__c$RecordType</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Gift__c$AQB__TotalGift__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Gift__c.AQB__Match_Potentials1__r$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Gift__c.AQB__Match_Potentials1__r$AQB__MatchingAccount__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Gift__c.AQB__Match_Potentials1__r$AQB__Potential_Employer_Match_Amount__c</field>
+    </columns>
+    <crossFilters>
+        <operation>with</operation>
+        <primaryTableColumn>AQB__Gift__c$Id</primaryTableColumn>
+        <relatedTable>AQB__MatchPotential1__c</relatedTable>
+        <relatedTableJoinColumn>AQB__Gift__c</relatedTableJoinColumn>
+    </crossFilters>
+    <crossFilters>
+        <operation>without</operation>
+        <primaryTableColumn>AQB__Gift__c$Id</primaryTableColumn>
+        <relatedTable>AQB__MatchLink__c</relatedTable>
+        <relatedTableJoinColumn>AQB__MatchedGift__c</relatedTableJoinColumn>
+    </crossFilters>
+    <description>Report Type: AQC: Gifts/Pledges w/ or w/o Match Potentials
+Relevant To: Gift/Pledge, Transactions
+Unconverted Match Potentials.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Month</dateGranularity>
+        <field>AQB__Gift__c$AQB__Date__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Unconverted Match Potentials</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Gifts_Pledges_and_Match_Potentials__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Gift__c$AQB__Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

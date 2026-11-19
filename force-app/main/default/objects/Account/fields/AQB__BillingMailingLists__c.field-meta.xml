@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__BillingMailingLists__c</fullName>
+    <deprecated>false</deprecated>
+    <description>In addition to being used as the Account Preferred Mailing Address, this address is used for the specific account mailings listed here.</description>
+    <inlineHelpText>In addition to being used as the Account Preferred Mailing Address, this address is used for the specific  account mailings listed here.</inlineHelpText>
+    <label>Mailing Lists for This Account</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Newsletter</fullName>
+                <default>false</default>
+                <label>Newsletter</label>
+            </value>
+            <value>
+                <fullName>Test underbar</fullName>
+                <default>false</default>
+                <label>Test underbar</label>
+            </value>
+            <value>
+                <fullName>Annual Fund Mailings</fullName>
+                <default>false</default>
+                <label>Annual Fund Mailings</label>
+            </value>
+            <value>
+                <fullName>Event Invitations</fullName>
+                <default>false</default>
+                <label>Event Invitations</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

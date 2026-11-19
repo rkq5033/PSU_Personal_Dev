@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>User$Name</field>
+    </columns>
+    <columns>
+        <field>User$FederationIdentifier</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>User*User$AQB__OpportunityTeamMember__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>User*User$AQB__RelationshipManagementTeam__c</field>
+    </columns>
+    <columns>
+        <field>User*User$PSU_Migration_ID__c</field>
+    </columns>
+    <description>ADO 7246 update user record</description>
+    <filter>
+        <criteriaItems>
+            <column>User*User$PSU_Migration_ID__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>2006004889,2015037350,2003003498,2003019359,2015060248,2011071802,2021079309,2012146855,2000034992,2022265093,2018010634,2004006205,2010101331,2010078008,2020104502,2007007580,2011063802,2012034930,2013104032,2007051867,2022239163,2008070341,2022075457,2007050672,2009067558,2011022419,2019076758,2005047028,2020105636,2002011826,2006019841,2011025890,2012108999,2010073975,2005050829,2016056863,2006052892,2022115588,2019088961,2008060680,2000001939,2022083829,2011065752,2019094867,2019107314,2022094243,2000001859,2015095282,2017061349,2005010268,2001002426,2022698135,2017127864,2010094216,2019073942,2017249848,2017141000,2021048481,2019022062,2021059741,2022312965,2005051097,2012097675</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>ADO 7246 User Report</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>Users_Audit__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>User$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

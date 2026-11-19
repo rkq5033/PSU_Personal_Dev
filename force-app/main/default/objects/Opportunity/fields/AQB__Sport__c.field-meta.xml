@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Sport__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Sport</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Baseball</fullName>
+                <default>false</default>
+                <label>Baseball</label>
+            </value>
+            <value>
+                <fullName>Football</fullName>
+                <default>false</default>
+                <label>Football</label>
+            </value>
+            <value>
+                <fullName>Men&apos;s Basketball</fullName>
+                <default>false</default>
+                <label>Men&apos;s Basketball</label>
+            </value>
+            <value>
+                <fullName>Men&apos;s Gymnastics</fullName>
+                <default>false</default>
+                <label>Men&apos;s Gymnastics</label>
+            </value>
+            <value>
+                <fullName>Men&apos;s Hockey</fullName>
+                <default>false</default>
+                <label>Men&apos;s Hockey</label>
+            </value>
+            <value>
+                <fullName>Men&apos;s Lacrosse</fullName>
+                <default>false</default>
+                <label>Men&apos;s Lacrosse</label>
+            </value>
+            <value>
+                <fullName>Softball</fullName>
+                <default>false</default>
+                <label>Softball</label>
+            </value>
+            <value>
+                <fullName>Women&apos;s Basketball</fullName>
+                <default>false</default>
+                <label>Women&apos;s Basketball</label>
+            </value>
+            <value>
+                <fullName>Women&apos;s Gymnastics</fullName>
+                <default>false</default>
+                <label>Women&apos;s Gymnastics</label>
+            </value>
+            <value>
+                <fullName>Women&apos;s Hockey</fullName>
+                <default>false</default>
+                <label>Women&apos;s Hockey</label>
+            </value>
+            <value>
+                <fullName>Women&apos;s Lacrosse</fullName>
+                <default>false</default>
+                <label>Women&apos;s Lacrosse</label>
+            </value>
+            <value>
+                <fullName>Women&apos;s Volleyball</fullName>
+                <default>false</default>
+                <label>Women&apos;s Volleyball</label>
+            </value>
+            <value>
+                <fullName>Wrestling</fullName>
+                <default>false</default>
+                <label>Wrestling</label>
+            </value>
+            <value>
+                <fullName>PLO</fullName>
+                <default>false</default>
+                <label>PLO</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

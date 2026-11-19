@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__IncludeinStageAverage__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>IF(OR( $RecordType.Name = &quot;Annuity Trust&quot;, $RecordType.Name = &quot;Bequest&quot;, $RecordType.Name = &quot;Deferred Gift Annuity&quot;, $RecordType.Name = &quot;Gift Annuity&quot;, $RecordType.Name = &quot;Lead Trust&quot;, $RecordType.Name = &quot;Life Estate&quot;, $RecordType.Name = &quot;Life Insurance&quot;, $RecordType.Name = &quot;Major Gift Opportunity&quot;,$RecordType.Name = &quot;Net Income Unitrust&quot;, $RecordType.Name = &quot;Outright Gift&quot;, $RecordType.Name = &quot;Pooled Income Fund&quot;, $RecordType.Name = &quot;Pure Unitrust&quot;, $RecordType.Name = &quot;Real Estate&quot;, $RecordType.Name = &quot;Trust&quot;), &quot;true&quot;, &quot;false&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Include in Stage Average</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__BillingLocality__c</fullName>
+    <deprecated>false</deprecated>
+    <description>This system-created field is an amalgamation of the City, State and Postal Code fields for this address.</description>
+    <externalId>false</externalId>
+    <formula>if (NOT(ISBLANK(  BillingCity  )),  BillingCity, &quot;&quot; )&amp; 
+if ((NOT(ISBLANK(  BillingCity  )) &amp;&amp; NOT(ISBLANK(  BillingState ))), &quot;, &quot;, &quot; &quot;)&amp;
+if (NOT(ISBLANK(  BillingState )),  BillingState &amp; &quot; &quot; , &quot;&quot; )&amp; 
+if (NOT(ISBLANK(  BillingPostalCode  )),  BillingPostalCode ,&quot;&quot;) &amp; 
+If (NOT(ISBLANK(  BillingCountry )), IF(  BillingCountry = &quot;USA&quot;, &quot;&quot;, &quot;, &quot; &amp;  BillingCountry ) ,&quot;&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>This system-created field is an amalgamation of the City, State and Postal Code fields for this address.</inlineHelpText>
+    <label>Mailing Address Locality</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

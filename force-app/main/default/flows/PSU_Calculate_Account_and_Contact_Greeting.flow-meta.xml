@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>63.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Does_Account_Have_Secondary_Contact</name>
+        <label>Does Account Have Secondary Contact?</label>
+        <locationX>380</locationX>
+        <locationY>431</locationY>
+        <defaultConnector>
+            <targetReference>Update_Account_No_Secondary</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>No Secondary Contact</defaultConnectorLabel>
+        <rules>
+            <name>Secondary_Contact_is_Present</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Account.AQB__SecondaryContact__r.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Last_Name_Match</targetReference>
+            </connector>
+            <label>Secondary Contact is Present</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Last_Name_Match</name>
+        <label>Last Name Match?</label>
+        <locationX>182</locationX>
+        <locationY>539</locationY>
+        <defaultConnector>
+            <targetReference>Update_Account_Different_Last</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Different Last Name</defaultConnectorLabel>
+        <rules>
+            <name>Same_Last_Name</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Account.AQB__PrimaryContact__r.LastName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>$Record.Account.AQB__SecondaryContact__r.LastName</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Account_Same_Last</targetReference>
+            </connector>
+            <label>Same Last Name?</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>ContactGreeting</name>
+        <dataType>String</dataType>
+        <expression>IF({!$Record.AQB__SalutationLink__r.Name}=&quot;&quot;,({!$Record.FirstName}&amp;&quot; &quot; &amp;{!$Record.LastName}),({!$Record.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; &quot;&amp;{!$Record.LastName}))</expression>
+    </formulas>
+    <formulas>
+        <name>GreetingDiffLast</name>
+        <dataType>String</dataType>
+        <expression>IF(AND({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.Name}=&quot;&quot;,{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.Name}=&quot;&quot;),({!$Record.Account.AQB__PrimaryContact__r.FirstName}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__PrimaryContact__r.LastName}&amp;&quot; and &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.FirstName}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.LastName}),
+IF(AND({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.Name}=&quot;&quot;,{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.Name}&lt;&gt;&quot;&quot;),({!$Record.Account.AQB__PrimaryContact__r.FirstName}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__PrimaryContact__r.LastName}&amp;&quot; and &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.LastName}),
+IF(AND({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.Name}&lt;&gt;&quot;&quot;,{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.Name}=&quot;&quot;),({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__PrimaryContact__r.LastName}&amp;&quot; and &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.FirstName}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.LastName}),
+IF(AND({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.Name}&lt;&gt;&quot;&quot;,{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.Name}&lt;&gt;&quot;&quot;),({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__PrimaryContact__r.LastName}&amp;&quot; and &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.LastName}),&quot;&quot;))))</expression>
+    </formulas>
+    <formulas>
+        <name>GreetingSameLast</name>
+        <dataType>String</dataType>
+        <expression>IF(AND({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.Name}=&quot;&quot;,{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.Name}=&quot;&quot;),({!$Record.Account.AQB__PrimaryContact__r.FirstName}&amp;&quot; and &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.FirstName}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__PrimaryContact__r.LastName}),
+IF(AND({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.Name}=&quot;&quot;,{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.Name}&lt;&gt;&quot;&quot;),({!$Record.Account.AQB__PrimaryContact__r.FirstName}&amp;&quot; and &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__PrimaryContact__r.LastName}),
+IF(AND({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.Name}&lt;&gt;&quot;&quot;,{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.Name}=&quot;&quot;),({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; and &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.FirstName}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__PrimaryContact__r.LastName}),
+IF(AND({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.Name}&lt;&gt;&quot;&quot;,{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.Name}&lt;&gt;&quot;&quot;),({!$Record.Account.AQB__PrimaryContact__r.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; and &quot;&amp;{!$Record.Account.AQB__SecondaryContact__r.AQB__SalutationLink__r.AQB__GreetingSalutation__c}&amp;&quot; &quot;&amp;{!$Record.Account.AQB__PrimaryContact__r.LastName}),&quot;&quot;))))</expression>
+    </formulas>
+    <interviewLabel>PSU Calculate Account and Contact Greeting {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Calculate Account and Contact Greeting</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Account_Different_Last</name>
+        <label>Update Account Different Last</label>
+        <locationX>314</locationX>
+        <locationY>647</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Account.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>AQB__Greeting__c</field>
+            <value>
+                <elementReference>GreetingDiffLast</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Account</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Account_No_Secondary</name>
+        <label>Update Account No Secondary</label>
+        <locationX>578</locationX>
+        <locationY>539</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Account.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>AQB__Greeting__c</field>
+            <value>
+                <elementReference>ContactGreeting</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Account</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Account_Same_Last</name>
+        <label>Update Account Same Last</label>
+        <locationX>50</locationX>
+        <locationY>647</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Account.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>AQB__Greeting__c</field>
+            <value>
+                <elementReference>GreetingSameLast</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Account</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Contact_Greeting_Fields</name>
+        <label>Update Contact Greeting Fields</label>
+        <locationX>380</locationX>
+        <locationY>323</locationY>
+        <connector>
+            <targetReference>Does_Account_Have_Secondary_Contact</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>AQB__AutomatedDefaultGreetingSalutation__c</field>
+            <value>
+                <elementReference>ContactGreeting</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Greeting__c</field>
+            <value>
+                <elementReference>ContactGreeting</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>254</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Contact_Greeting_Fields</targetReference>
+        </connector>
+        <filterFormula>OR(ISCHANGED({!$Record.FirstName}),ISCHANGED({!$Record.LastName}),ISCHANGED({!$Record.Salutation}))</filterFormula>
+        <object>Contact</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__OwnerUnit__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Designates the Unit of the User that created this record.  This field is intended for use in creating Sharing Rules for the purpose of controlling access to the record.</description>
+    <inlineHelpText>Designates the Unit of the User that created this record.  This field is intended for use in creating Sharing Rules for the purpose of controlling access to the record.</inlineHelpText>
+    <label>Owner Unit</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AQB__Owner_Unit</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AllAccounts</fullName>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>PSU_Account_Number__c</columns>
+    <columns>AQB__PrimaryContact__c</columns>
+    <columns>AQB__SecondaryContact__c</columns>
+    <columns>PSU_Account_Primary_Mailing_Address__c</columns>
+    <columns>AQB__AccountStatus__c</columns>
+    <columns>AQB__ProspectStatus__c</columns>
+    <columns>AQB__ProspectManager__c</columns>
+    <columns>UPDATEDBY_USER.ALIAS</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Accounts</label>
+</ListView>

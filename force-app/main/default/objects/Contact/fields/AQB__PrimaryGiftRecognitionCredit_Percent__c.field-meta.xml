@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__PrimaryGiftRecognitionCredit_Percent__c</fullName>
+    <defaultValue>0</defaultValue>
+    <deprecated>false</deprecated>
+    <description>The default percentage used to credit a contact with the Legal credit for based on the amount of a gift.  This percentage ties back to the gift recognition object and represents the amount that the contact should get financial recognition.</description>
+    <inlineHelpText>The default percentage used to credit a contact with a legal credit for based on the amount of a gift.</inlineHelpText>
+    <label>Legal Credit %</label>
+    <precision>5</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Percent</type>
+</CustomField>

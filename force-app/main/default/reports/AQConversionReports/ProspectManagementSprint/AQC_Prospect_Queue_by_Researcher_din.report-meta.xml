@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>AQB__ProspectQueue__c.AQB__Account__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ProspectQueue__c.AQB__Stage__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ProspectQueue__c.AQB__DateAdded__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ProspectQueue__c.AQB__ResearchGroup__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ProspectQueue__c.AQB__ProspectManagementGroup__c</field>
+    </columns>
+    <description>Status = &apos;Research in Progress&apos;</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__ProspectQueue__c.AQB__Stage__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Research in Progress</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__ProspectQueue__c.AQB__Researcher__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Prospect Queue by Researcher</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$AQB__ProspectQueue__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__ProspectQueue__c.AQB__DateAdded__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

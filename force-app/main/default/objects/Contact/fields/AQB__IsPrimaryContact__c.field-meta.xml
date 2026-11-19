@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__IsPrimaryContact__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>IF (AQB__HouseholdAccount__c = null,
+IF (Account.AQB__PrimaryContact__c = Id, &quot;Yes&quot;, &quot;No&quot;),
+IF (AQB__HouseholdAccount__r.AQB__PrimaryContact__c = Id, &quot;Yes&quot;, &quot;No&quot;))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>If yes, this Contact is the Primary Contact for the Account.</inlineHelpText>
+    <label>Is Primary Contact?</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

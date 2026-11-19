@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Transaction__c$AQB__Amount__c</field>
+    </columns>
+    <description>Report Type: AQC Transactions with Gifts
+Relevant To: Gift/Pledge, Transactions
+Annual giving year to date this fiscal year.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__Amount__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>greaterThan</operator>
+            <value>0</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Transaction__c$AQB__Gift__c.RecordType</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Current FY Annual Giving YTD</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Transactions_with_Gifts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Transaction__c$AQB__DonorDate__c</dateColumn>
+        <interval>INTERVAL_CURFY</interval>
+    </timeFrameFilter>
+</Report>

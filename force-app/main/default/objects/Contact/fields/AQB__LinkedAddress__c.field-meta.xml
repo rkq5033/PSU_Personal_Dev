@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__LinkedAddress__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <inlineHelpText>If an Alternate Address is designated as the Address in Use, this field contains a link to the Alternate Address object to be used as a shortcut for access to that Alternate Address.</inlineHelpText>
+    <label>Alternate Address Link</label>
+    <referenceTo>AQB__AQAddress__c</referenceTo>
+    <relationshipLabel>Contacts</relationshipLabel>
+    <relationshipName>LAContacts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

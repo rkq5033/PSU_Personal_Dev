@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__DistrictIsOverridden__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>Indicates that the user has overridden the district associated with the Current Mailing Address Postal Code.</description>
+    <inlineHelpText>Indicates that the user has overridden the district associated with the Current Mailing Address Postal Code.</inlineHelpText>
+    <label>District is Overridden</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

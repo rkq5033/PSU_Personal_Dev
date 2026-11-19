@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_AQ_Lightning_Contact_Compact_Layout</fullName>
+    <fields>AQB__AutomatedPreferredName__c</fields>
+    <fields>PSU_ARM_Contact_Number__c</fields>
+    <fields>AccountId</fields>
+    <fields>MailingAddress</fields>
+    <fields>Phone</fields>
+    <fields>Email</fields>
+    <fields>AQB__DoNotContact__c</fields>
+    <fields>AQB__DoNotSolicit__c</fields>
+    <fields>AQB__Deceased__c</fields>
+    <label>PSU_AQ Lightning Contact Compact Layout</label>
+</CompactLayout>

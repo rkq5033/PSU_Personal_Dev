@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <aggregateTypes>Unique</aggregateTypes>
+        <field>Contact$Id</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Volunteer_Positions1__r$AQB__StartDate__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Volunteer_Positions1__r$AQB__StopDate__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Volunteer_Positions1__r$AQB__Volunteer_Position__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Volunteer_Positions1__r$AQB__Role__c</field>
+    </columns>
+    <description>Report Type: AQC Volunteer Positions with Contacts
+Relevant To: Volunteer&amp;Engagement
+Contacts with Volunteer Positions active last fiscal year.</description>
+    <filter>
+        <criteriaItems>
+            <column>Contact.AQB__Volunteer_Positions1__r$AQB__StartDate__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>lessOrEqual</operator>
+            <value>LAST_FISCAL_YEAR</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Contact.AQB__Volunteer_Positions1__r$AQB__StopDate__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>greaterOrEqual</operator>
+            <value>LAST_FISCAL_YEAR</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Contact.AQB__Volunteer_Positions1__r$AQB__Volunteer_Category__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Active Volunteer Positions LFY</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Volunteer_Positions_with_Contacts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Contact$Birthdate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

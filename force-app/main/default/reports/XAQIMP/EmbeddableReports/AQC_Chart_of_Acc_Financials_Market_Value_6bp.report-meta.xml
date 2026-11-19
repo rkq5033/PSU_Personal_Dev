@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <chart>
+        <backgroundColor1>#FFFFFF</backgroundColor1>
+        <backgroundColor2>#FFFFFF</backgroundColor2>
+        <backgroundFadeDir>Diagonal</backgroundFadeDir>
+        <chartSummaries>
+            <aggregate>Sum</aggregate>
+            <axisBinding>y</axisBinding>
+            <column>AQB__LLChartofAccounts__c.AQB__Financials1__r$AQB__MarketValue__c</column>
+        </chartSummaries>
+        <chartType>VerticalColumn</chartType>
+        <enableHoverLabels>false</enableHoverLabels>
+        <expandOthers>true</expandOthers>
+        <groupingColumn>AQB__LLChartofAccounts__c.AQB__Financials1__r$AQB__DateEvaluated__c</groupingColumn>
+        <location>CHART_BOTTOM</location>
+        <showAxisLabels>false</showAxisLabels>
+        <showPercentage>false</showPercentage>
+        <showTotal>false</showTotal>
+        <showValues>true</showValues>
+        <size>Medium</size>
+        <summaryAxisRange>Auto</summaryAxisRange>
+        <textColor>#000000</textColor>
+        <textSize>12</textSize>
+        <title>Market Value</title>
+        <titleColor>#000000</titleColor>
+        <titleSize>18</titleSize>
+    </chart>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c.AQB__Financials1__r$Name</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__LLChartofAccounts__c.AQB__Financials1__r$AQB__CorpusAmount__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__LLChartofAccounts__c.AQB__Financials1__r$AQB__MarketValue__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c.AQB__Financials1__r$AQB__NumbersAreFinal__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Average</aggregateTypes>
+        <field>AQB__LLChartofAccounts__c.AQB__Financials1__r$AQB__ApprovedSpendingPercent__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$Id</field>
+    </columns>
+    <description>Report Type: LL-Chart of Accounts with Financials
+Relevant To: Miscellaneous
+List of all Chart of Accounts including financial data (i.e., corpus amount, market value, approved spending percentage) grouped by Date Evaluated.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>FiscalYear</dateGranularity>
+        <field>AQB__LLChartofAccounts__c.AQB__Financials1__r$AQB__DateEvaluated__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Chart of Acc Financials Market Value</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Chart_of_Accounts_and_Financials__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__LLChartofAccounts__c$AQB__ClosedDate__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

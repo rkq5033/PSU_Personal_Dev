@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Presentation_Preferences__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Presentation preferences or restrictions for this Contact.</description>
+    <inlineHelpText>Presentation preferences or restrictions for this Contact.</inlineHelpText>
+    <label>Presentation Preferences</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Hearing Impaired</fullName>
+                <default>false</default>
+                <label>Hearing Impaired</label>
+            </value>
+            <value>
+                <fullName>Sight Impaired</fullName>
+                <default>false</default>
+                <label>Sight Impaired</label>
+            </value>
+            <value>
+                <fullName>Needs Headphones</fullName>
+                <default>false</default>
+                <label>Needs Headphones</label>
+            </value>
+            <value>
+                <fullName>Needs Signing</fullName>
+                <default>false</default>
+                <label>Needs Signing</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,643 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_LOI</fullName>
+    <active>false</active>
+    <businessProcess>PSU LOI</businessProcess>
+    <description>A requirement for some. This is only applicable if required by a company or foundation to win funding/permission to send a formal opportunity.</description>
+    <label>LOI</label>
+    <picklistValues>
+        <picklist>AQB__EngagementScoreCategory__c</picklist>
+        <values>
+            <fullName>Communications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Experiential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Philanthropic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Volunteer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Fee1ExemptReason_AQ__c</picklist>
+        <values>
+            <fullName>Department Paid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Donor Paid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift Fee Payments</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift-In-Kind</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matching Claim</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pledge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Support</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Fee2ExemptReason_AQ__c</picklist>
+        <values>
+            <fullName>Department Paid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Donor Paid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift Fee Payments</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift-In-Kind</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matching Claim</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pledge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Support</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__GiftSubType__c</picklist>
+        <values>
+            <fullName>Commuted Payment Gift Annuity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Deferred Gift Annuity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flexible Gift Annuity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flip Unitrust Payout</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flip Unitrust With Makeup</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift Annuity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grantor Trust</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Net Income Payout</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Income With Makeup</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-grantor Trust</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard Fixed Percentage Payout</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__GoalYear__c</picklist>
+        <values>
+            <fullName>2018</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2019</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2020</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2021</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2022</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2023</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2025</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Goal_Type__c</picklist>
+        <values>
+            <fullName>Number of Opportunities Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Total Commitments</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__KPIChartSize__c</picklist>
+        <values>
+            <fullName>Medium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__OwnerUnit__c</picklist>
+        <values>
+            <fullName>Alumni Relations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual Fund</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dean%27s Office%2FExternal Offices</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development Corporations %26 Foundations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development Gift Planning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development and Alumni Relations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Donor Relations %26 Special Events</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Donor and Member Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medicine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mustard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peacock</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prospect Management and Analytics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scarlet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unit One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unit Two</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__ReasonLost__c</picklist>
+        <values>
+            <fullName>Age</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contact Information Incorrect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cost</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Covid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Deceased</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Downgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Duplicate Account</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fan of Opposing Team</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Game Times</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Disinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Life Event%2FCircumstances</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Ticketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parking%2FTailgating</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Past Poor Fan Experience</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seat Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seat Partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Team Performance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Team Schedule</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Too Many Games</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upgrade</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Season__c</picklist>
+        <values>
+            <fullName>2022-23</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2023-24</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2024-25</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Sport__c</picklist>
+        <values>
+            <fullName>Baseball</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Football</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Men%27s Basketball</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Men%27s Gymnastics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Men%27s Hockey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Men%27s Lacrosse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PLO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Softball</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Women%27s Basketball</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Women%27s Gymnastics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Women%27s Hockey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Women%27s Lacrosse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Women%27s Volleyball</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrestling</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQC_Loss_Reason__c</picklist>
+        <values>
+            <fullName>Can%E2%80%99t%2FWon%E2%80%99t commit to multi-year pledge%E2%80%8B%E2%80%8B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lost to Competitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Never responded%E2%80%8B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Budget %2F Lost Funding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Decision %2F Non-Responsive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not the right time%E2%80%8B%E2%80%8B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Price</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VUMC Transition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong opportunity%2Fdesignation%E2%80%8B%E2%80%8B</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Most Likely</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_Closed_Successful_Reason__c</picklist>
+        <values>
+            <fullName>Future Countable</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_Closed_Unsuccessful_Reason__c</picklist>
+        <values>
+            <fullName>Declined</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Never Delivered</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_Writing_Help_from_Dev_Communications__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Position_Type__c</picklist>
+        <values>
+            <fullName>Academic Research</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Co-op</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conference%2FJob Shadow%2FExternship%2FEtc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract%2FGig Experiences</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Full-Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Part-Time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary%2FSeasonal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Volunteer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Existing Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Business</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>bt_stripe__Billing_Method__c</picklist>
+        <values>
+            <fullName>charge_automatically</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>send_invoice</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>bt_stripe__Prorate__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>bt_stripe__Proration_Behavior__c</picklist>
+        <values>
+            <fullName>Create Prorations</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+</RecordType>

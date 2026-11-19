@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Gift_Submission_Requires_Fin_Doc__c</fullName>
+    <description>This Gift Submission Form requires a Financial Document attached</description>
+    <inlineHelpText>This Gift Submission Form requires a Financial Document attached</inlineHelpText>
+    <label>Gift Submission Requires Fin Doc</label>
+    <summaryFilterItems>
+        <field>PSU_Pre_Batch_Gift_Item__c.Type__c</field>
+        <operation>equals</operation>
+        <value>&quot;Check, Credit Card, Cash, or Securities&quot;</value>
+    </summaryFilterItems>
+    <summaryForeignKey>PSU_Pre_Batch_Gift_Item__c.PSU_Gift_Submission_Form_Case__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

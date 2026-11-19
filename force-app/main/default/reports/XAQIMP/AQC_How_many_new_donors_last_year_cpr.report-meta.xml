@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <aggregateTypes>Unique</aggregateTypes>
+        <field>ACCOUNT.NAME</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__FirstGiftPledgeDate__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__FirstGiftPledge__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__FirstGiftPledgeFundraisingCampaign__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <aggregateTypes>Average</aggregateTypes>
+        <aggregateTypes>Maximum</aggregateTypes>
+        <aggregateTypes>Minimum</aggregateTypes>
+        <field>Account.AQB__FirstGiftPledgeAmount__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Account.AQB__FirstGiftPledgeBalance__c</field>
+    </columns>
+    <description>Report Type: Accounts
+Relevant To: Gift/Pledge, Transactions
+Count of new donors last year.</description>
+    <filter>
+        <criteriaItems>
+            <column>Account.AQB__FirstGiftPledgeAmount__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value></value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.AQB__CAECategory__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC How many new donors last year?</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>AccountList</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Account.AQB__FirstGiftPledgeDate__c</dateColumn>
+        <interval>INTERVAL_PREVFY</interval>
+    </timeFrameFilter>
+</Report>

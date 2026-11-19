@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Gift__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Gift__c.AQB__Accounts__r$Name</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>CDF1</field>
+    </columns>
+    <crossFilters>
+        <criteriaItems>
+            <column>AQB__Active__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>1</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Role__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>Prospect Manager,Planned Giving Officer</value>
+        </criteriaItems>
+        <operation>without</operation>
+        <primaryTableColumn>AQB__Gift__c.AQB__Accounts__r$Id</primaryTableColumn>
+        <relatedTable>AQB__PMTeam__c</relatedTable>
+        <relatedTableJoinColumn>AQB__AccountId__c</relatedTableJoinColumn>
+    </crossFilters>
+    <customDetailFormulas>
+        <calculatedFormula>IF(AQB__Gift__c.AQB__RollUpRestrictedTotal__c = 0, AQB__Gift__c.AQB__Payments__c, AQB__Gift__c.AQB__RollUpRestrictedTotal__c)</calculatedFormula>
+        <dataType>Double</dataType>
+        <developerName>CDF1</developerName>
+        <label>Amount Pledged or Gifted</label>
+        <scale>2</scale>
+    </customDetailFormulas>
+    <description>Report Type: AQC Gifts and Accounts
+Relevant To: Prospect Management
+Gifts and pledges made with no attached Opportunity, over a specific amount threshold (in this case $10K).</description>
+    <filter>
+        <booleanFilter>((1 AND 2) OR (3 AND 4)) AND 5 AND 6</booleanFilter>
+        <criteriaItems>
+            <column>AQB__Gift__c$AQB__Payments__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>greaterOrEqual</operator>
+            <value>10000</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Gift__c$RecordType</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>AQB__Gift__c.AQB__Gift</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Gift__c$AQB__RollUpRestrictedTotal__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>greaterOrEqual</operator>
+            <value>100000</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Gift__c$RecordType</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>AQB__Gift__c.AQB__PlannedGift,AQB__Gift__c.AQB__Pledge</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Gift__c$AQB__CreditedOpportunity__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value></value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Gift__c$AQB__Date__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>LAST_N_DAYS:7</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Gift__c$RecordType</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Unexpected Large Gifts</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Gifts_and_Accounts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <sortColumn>CDF1</sortColumn>
+    <sortOrder>Desc</sortOrder>
+    <timeFrameFilter>
+        <dateColumn>AQB__Gift__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

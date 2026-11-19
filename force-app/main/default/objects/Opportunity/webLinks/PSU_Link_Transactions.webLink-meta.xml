@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Link_Transactions</fullName>
+    <availability>online</availability>
+    <description>Launches a screen flow to select Transactions to link to this Opportunity.</description>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>600</height>
+    <linkType>url</linkType>
+    <masterLabel>Link Transactions</masterLabel>
+    <openType>sidebar</openType>
+    <protected>false</protected>
+    <url>/flow/PSU_SCR_Link_Transactions_to_Opportunity?recordId={!Opportunity.Id}&amp;retURL={!Opportunity.Id}</url>
+</WebLink>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Transaction__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Transaction__c$AQB__Account__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Transaction__c$AQB__Type__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Transaction__c$AQB__Amount__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Transaction__c$AQB__ConditionalPledge__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Transaction__c$AQB__ChartofAccounts__c.AQB__BusinessOfficeGLName__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Transaction__c$AQB__ChartofAccounts__c.AQB__DesignationAccountNumber__c</field>
+    </columns>
+    <filter>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__Batch__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>Batch 0005118</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__Do_not_push_to_Accounting__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>Export Transactions</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQB__Transactions__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Transaction__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

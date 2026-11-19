@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__MaritalStatus__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>A picklist describing the marital status of this contact.</inlineHelpText>
+    <label>Marital Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Deceased Spouse/Partner</fullName>
+                <default>false</default>
+                <label>Deceased Spouse/Partner</label>
+            </value>
+            <value>
+                <fullName>Divorced Spouse/Partner</fullName>
+                <default>false</default>
+                <label>Divorced Spouse/Partner</label>
+            </value>
+            <value>
+                <fullName>Married/Partner</fullName>
+                <default>false</default>
+                <label>Married/Partner</label>
+            </value>
+            <value>
+                <fullName>Separated</fullName>
+                <default>false</default>
+                <label>Separated</label>
+            </value>
+            <value>
+                <fullName>Single</fullName>
+                <default>false</default>
+                <label>Single</label>
+            </value>
+            <value>
+                <fullName>Surviving Spouse/Partner</fullName>
+                <default>false</default>
+                <label>Surviving Spouse/Partner</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

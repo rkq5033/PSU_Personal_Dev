@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>EntityDefinition.FieldDefinitions$Label</field>
+    </columns>
+    <columns>
+        <field>EntityDefinition.FieldDefinitions$DataType</field>
+    </columns>
+    <description>Use to generate fields and field data type for page layout requirement gathering.</description>
+    <filter>
+        <criteriaItems>
+            <column>EntityDefinition$Label</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value></value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>EntityDefinition.FieldDefinitions$Label</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>notEqual</operator>
+            <value>Record ID,System Modstamp,Last Modified Date,Last Viewed Date,Created By,Created Date,Migration ID</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>Employment Metadata</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>PSU_Metadata_Definitions__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>EntityDefinition$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

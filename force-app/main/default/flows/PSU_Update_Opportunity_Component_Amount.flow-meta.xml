@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>Sets AQ standard Amount field to equal the best available PSU custom amount field (Actual Commitment if entered, else Anticipated Commitment if entered, else Actual Ask if entered, else Anticipated Ask).</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>newAmount</name>
+        <dataType>Currency</dataType>
+        <expression>IF(NOT(ISNULL({!$Record.PSU_Actual_Commitment__c})), {!$Record.PSU_Actual_Commitment__c}, 
+IF(NOT(ISNULL({!$Record.PSU_Anticipated_Commitment__c})), {!$Record.PSU_Anticipated_Commitment__c}, IF(NOT(ISNULL({!$Record.PSU_Actual_Ask__c})),{!$Record.PSU_Actual_Ask__c},{!$Record.PSU_Anticipated_Ask__c})))</expression>
+        <scale>2</scale>
+    </formulas>
+    <interviewLabel>PSU Update Opportunity Component Amount {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Update Opportunity Component Amount</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Amount</name>
+        <label>Update Amount</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>AQB__Amount__c</field>
+            <value>
+                <elementReference>newAmount</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Amount</targetReference>
+        </connector>
+        <object>AQB__OpportunityComponent__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

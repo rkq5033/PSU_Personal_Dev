@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Case_Membership_Type_Level__c</fullName>
+    <label>Membership Type Level</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>PSU_Case_Membership_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>DDAR Individual</fullName>
+                <default>false</default>
+                <label>DDAR Individual</label>
+            </value>
+            <value>
+                <fullName>DDAR Joint</fullName>
+                <default>false</default>
+                <label>DDAR Joint</label>
+            </value>
+            <value>
+                <fullName>Family 1 Student 2 Adults</fullName>
+                <default>false</default>
+                <label>Family 1 Student 2 Adults</label>
+            </value>
+            <value>
+                <fullName>Family 2 Students 2 Adults</fullName>
+                <default>false</default>
+                <label>Family 2 Students 2 Adults</label>
+            </value>
+            <value>
+                <fullName>Graduating Senior 4 Year</fullName>
+                <default>false</default>
+                <label>Graduating Senior 4 Year</label>
+            </value>
+            <value>
+                <fullName>Gratis</fullName>
+                <default>false</default>
+                <label>Gratis</label>
+            </value>
+            <value>
+                <fullName>Gratis Extended</fullName>
+                <default>false</default>
+                <label>Gratis Extended</label>
+            </value>
+            <value>
+                <fullName>Individual</fullName>
+                <default>false</default>
+                <label>Individual</label>
+            </value>
+            <value>
+                <fullName>Individual 3 Year</fullName>
+                <default>false</default>
+                <label>Individual 3 Year</label>
+            </value>
+            <value>
+                <fullName>Joint</fullName>
+                <default>false</default>
+                <label>Joint</label>
+            </value>
+            <value>
+                <fullName>Joint 3 Year</fullName>
+                <default>false</default>
+                <label>Joint 3 Year</label>
+            </value>
+            <value>
+                <fullName>Life Upgrade</fullName>
+                <default>false</default>
+                <label>Life Upgrade</label>
+            </value>
+            <value>
+                <fullName>PSECU</fullName>
+                <default>false</default>
+                <label>PSECU</label>
+            </value>
+            <value>
+                <fullName>Recent Grad Individual</fullName>
+                <default>false</default>
+                <label>Recent Grad Individual</label>
+            </value>
+            <value>
+                <fullName>Recent Grad Joint</fullName>
+                <default>false</default>
+                <label>Recent Grad Joint</label>
+            </value>
+            <value>
+                <fullName>Senior (60+) Individual</fullName>
+                <default>false</default>
+                <label>Senior (60+) Individual</label>
+            </value>
+            <value>
+                <fullName>Senior (60+)  Joint</fullName>
+                <default>false</default>
+                <label>Senior (60+)  Joint</label>
+            </value>
+            <value>
+                <fullName>Senior (60+) Life Upgrade</fullName>
+                <default>false</default>
+                <label>Senior (60+) Life Upgrade</label>
+            </value>
+            <value>
+                <fullName>Staff Complimentary</fullName>
+                <default>false</default>
+                <label>Staff Complimentary</label>
+            </value>
+            <value>
+                <fullName>Staff Non-DDAR Individual</fullName>
+                <default>false</default>
+                <label>Staff Non-DDAR Individual</label>
+            </value>
+            <value>
+                <fullName>Staff Non-DDAR Joint</fullName>
+                <default>false</default>
+                <label>Staff Non-DDAR Joint</label>
+            </value>
+            <value>
+                <fullName>Student</fullName>
+                <default>false</default>
+                <label>Student</label>
+            </value>
+            <value>
+                <fullName>Student 1 Year Plus</fullName>
+                <default>false</default>
+                <label>Student 1 Year Plus</label>
+            </value>
+            <value>
+                <fullName>Student 2 Year</fullName>
+                <default>false</default>
+                <label>Student 2 Year</label>
+            </value>
+            <value>
+                <fullName>Student 2 Year Plus</fullName>
+                <default>false</default>
+                <label>Student 2 Year Plus</label>
+            </value>
+            <value>
+                <fullName>Student 3 Year</fullName>
+                <default>false</default>
+                <label>Student 3 Year</label>
+            </value>
+            <value>
+                <fullName>Student 3 Year Plus</fullName>
+                <default>false</default>
+                <label>Student 3 Year Plus</label>
+            </value>
+            <value>
+                <fullName>Student 4 Year</fullName>
+                <default>false</default>
+                <label>Student 4 Year</label>
+            </value>
+            <value>
+                <fullName>Student 4 Year Plus</fullName>
+                <default>false</default>
+                <label>Student 4 Year Plus</label>
+            </value>
+            <value>
+                <fullName>Student FastStart or Comp</fullName>
+                <default>false</default>
+                <label>Student FastStart or Comp</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>DDAR Individual</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>DDAR Joint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>Graduating Senior 4 Year</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>Gratis</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>Gratis Extended</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Individual</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>Individual 3 Year</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Joint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>Joint 3 Year</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>PSECU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>Recent Grad Individual</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>Recent Grad Joint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Senior (60+) Individual</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Senior (60+)  Joint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <valueName>Staff Complimentary</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Staff Non-DDAR Individual</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Annual</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Staff Non-DDAR Joint</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Family 1 Student 2 Adults</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Family 2 Students 2 Adults</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student 1 Year Plus</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student 2 Year</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student 2 Year Plus</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student 3 Year</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student 3 Year Plus</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student 4 Year</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student 4 Year Plus</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA BWS</controllingFieldValue>
+            <valueName>Student FastStart or Comp</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Life Upgrade</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Life</controllingFieldValue>
+            <valueName>Senior (60+) Life Upgrade</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

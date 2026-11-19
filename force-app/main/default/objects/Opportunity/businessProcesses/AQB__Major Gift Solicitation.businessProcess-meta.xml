@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BusinessProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Major Gift Solicitation</fullName>
+    <isActive>true</isActive>
+    <values>
+        <fullName>Cleared For Delivery</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Closed - Successful</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Closed - Unsuccessful</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Identified</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Request Approval</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Solicited</fullName>
+        <default>false</default>
+    </values>
+    <values>
+        <fullName>Stewardship</fullName>
+        <default>false</default>
+    </values>
+</BusinessProcess>

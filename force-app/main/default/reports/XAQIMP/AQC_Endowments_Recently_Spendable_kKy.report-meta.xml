@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__LLChartofAccounts__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$AQB__Pretty_Nmae__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$AQC_DateOfMinimumDistribution__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__LLChartofAccounts__c$AQB__Minimum_for_Distribution__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$AQB__Account_Type__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$AQB__Account_Sub_Type__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$AQB__DesignationAccountNumber__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$AQB__DateofInception__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c$AQB__PrimaryInternalContact__c</field>
+    </columns>
+    <description>Report Type: AQC Chart of Accounts
+Relevant To: Stewardship/Donor Relations, Volunteer&amp;Engagement
+List of endowments that have recently been marked as having obtained the minimum corpus amount required to begin spending funds.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__LLChartofAccounts__c$AQC_DateOfMinimumDistribution__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>LAST_N_DAYS:30</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>AQC Endowments Recently Spendable</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Chart_of_Accounts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__LLChartofAccounts__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

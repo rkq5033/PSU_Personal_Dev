@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__CAECategory__c</fullName>
+    <deprecated>false</deprecated>
+    <description>This is the VSE Category for the Account.</description>
+    <inlineHelpText>This is the VSE Category for the Account.</inlineHelpText>
+    <label>VSE Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Alumni</fullName>
+                <default>true</default>
+                <label>Alumni</label>
+            </value>
+            <value>
+                <fullName>Parent</fullName>
+                <default>false</default>
+                <label>Parent</label>
+            </value>
+            <value>
+                <fullName>Other Individual</fullName>
+                <default>false</default>
+                <label>Other Individual</label>
+            </value>
+            <value>
+                <fullName>Student</fullName>
+                <default>false</default>
+                <label>Student</label>
+            </value>
+            <value>
+                <fullName>Faculty and Staff</fullName>
+                <default>false</default>
+                <label>Faculty and Staff</label>
+            </value>
+            <value>
+                <fullName>Corporation</fullName>
+                <default>false</default>
+                <label>Corporation</label>
+            </value>
+            <value>
+                <fullName>Foundation</fullName>
+                <default>false</default>
+                <label>Foundation</label>
+            </value>
+            <value>
+                <fullName>Donor Advised Fund</fullName>
+                <default>false</default>
+                <label>Donor Advised Fund</label>
+            </value>
+            <value>
+                <fullName>Other Organization</fullName>
+                <default>false</default>
+                <label>Other Organization</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

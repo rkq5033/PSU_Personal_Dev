@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>Runs when an Account record is updated to include the D&amp;B Connect Company Profile ID. Uses a formula to evaluate the first 2 digits of the NAICS Code Priority 1 field, then sets the value of the Industry field on the triggering Account to match.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>IndustryTranslation</name>
+        <dataType>String</dataType>
+        <expression>IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;11&quot;),&quot;Agriculture, Forestry, Fishing and Hunting - NAICS 11&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;21&quot;),&quot;Mining, Quarrying, and Oil and Gas Extraction - NAICS 21&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;22&quot;),&quot;Utilities - NAICS 22&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;23&quot;),&quot;Construction - NAICS 23&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;31&quot;),&quot;Manufacturing - NAICS 31-33&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;32&quot;),&quot;Manufacturing - NAICS 31-33&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;33&quot;),&quot;Manufacturing - NAICS 31-33&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;42&quot;),&quot;Wholesale Trade - NAICS 42&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;44&quot;),&quot;Retail Trade - NAICS 44-45&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;45&quot;),&quot;Retail Trade - NAICS 44-45&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;48&quot;),&quot;Transportation and Warehousing - NAICS 48-49&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;49&quot;),&quot;Transportation and Warehousing - NAICS 48-49&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;51&quot;),&quot;Information - NAICS 51&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;52&quot;),&quot;Finance and Insurance - NAICS 52&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;53&quot;),&quot;Real Estate and Rental and Leasing - NAICS 53&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;54&quot;),&quot;Professional, Scientific, and Technical Services - NAICS 54&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;55&quot;),&quot;Management of Companies and Enterprises - NAICS 55&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;56&quot;),&quot;Administrative and Support and Waste Management and Remediation Services - NAICS 56&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;61&quot;),&quot;Educational Services - NAICS 61&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;62&quot;),&quot;Health Care and Social Assistance - NAICS 62&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;71&quot;),&quot;Arts, Entertainment, and Recreation - NAICS 71&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;72&quot;),&quot;Accommodation and Food Services - NAICS 72&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;81&quot;),&quot;Other Services (except Public Administration) - NAICS 81&quot;,
+IF(BEGINS({!getProfile.IndustCodes_NAICS_priority1__c},&quot;92&quot;),&quot;Public Administration - NAICS 92&quot;
+,&quot;&quot;))))))))))))))))))))))))</expression>
+    </formulas>
+    <interviewLabel>PSU Sync Account Industry to New D&amp;B Profile {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Sync Account Industry to New D&amp;B Profile</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>getProfile</name>
+        <label>Get D&amp;B Connect Company Profile</label>
+        <locationX>176</locationX>
+        <locationY>323</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Set_Industry_on_Account</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.DNBConnect__D_B_Connect_Company_Profile__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>DNBConnect__D_B_Connect_Company_Profile__c</object>
+        <sortField>CreatedDate</sortField>
+        <sortOrder>Desc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Set_Industry_on_Account</name>
+        <label>Set Industry on Account</label>
+        <locationX>176</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>Industry</field>
+            <value>
+                <elementReference>IndustryTranslation</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>getProfile</targetReference>
+        </connector>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DNBConnect__D_B_Connect_Company_Profile__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <object>Account</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

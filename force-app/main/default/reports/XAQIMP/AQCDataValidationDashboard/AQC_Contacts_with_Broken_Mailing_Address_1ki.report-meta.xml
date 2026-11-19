@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Contact.AQB__Full_Name__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__AddressInUseType__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__LinkedAddress__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Contact_Mailing_Address__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__MailingStatus__c</field>
+    </columns>
+    <description>Report Type: Contacts &amp; Accounts
+Relevant To: Data Validation
+Contacts with a broken Mailing Address preference selected.</description>
+    <filter>
+        <criteriaItems>
+            <column>Contact.AQB__AddressInUseType__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Business,Alternate</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Contact.AQB__LinkedAddress__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value></value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>ACCOUNT.NAME</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Contacts with Broken Mailing Address</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>ContactList</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>CREATED_DATE</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

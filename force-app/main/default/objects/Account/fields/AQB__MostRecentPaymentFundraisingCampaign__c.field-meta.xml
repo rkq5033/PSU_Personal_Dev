@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__MostRecentPaymentFundraisingCampaign__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Fundraising Campaign of the most recent Pledge Payment on this Account.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The Fundraising Campaign of the most recent Pledge Payment on this Account.</inlineHelpText>
+    <label>Most Recent Payment Fundraising Campaign</label>
+    <length>80</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

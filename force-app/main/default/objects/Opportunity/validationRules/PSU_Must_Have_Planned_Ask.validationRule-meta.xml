@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Must_Have_Planned_Ask</fullName>
+    <active>false</active>
+    <description>Requires the entry of Planned Ask value.</description>
+    <errorConditionFormula>AND(
+RecordType.Name == &apos;Gift/Pledge&apos;,
+ISBLANK(  PSU_Planned_Ask__c  ))
+ || 
+ AND(
+RecordType.Name == &apos;PSU_Mini_THON&apos;,
+ISBLANK(  PSU_Planned_Ask__c  ))</errorConditionFormula>
+    <errorMessage>The Planned Ask is required.</errorMessage>
+</ValidationRule>

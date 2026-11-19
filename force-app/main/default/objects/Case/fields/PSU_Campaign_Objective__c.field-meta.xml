@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Campaign_Objective__c</fullName>
+    <label>Campaign Objective</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>PSU_Campaign_Theme__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>PSU_Campaign_Objective</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Open Doors</controllingFieldValue>
+            <controllingFieldValue>Global Engagement</controllingFieldValue>
+            <controllingFieldValue>Digital Innovation</controllingFieldValue>
+            <controllingFieldValue>Arts &amp; Humanities</controllingFieldValue>
+            <controllingFieldValue>Human Health</controllingFieldValue>
+            <controllingFieldValue>Water, Food, &amp; Energy</controllingFieldValue>
+            <controllingFieldValue>Economic Prosperity</controllingFieldValue>
+            <controllingFieldValue>Excellence</controllingFieldValue>
+            <valueName>Equipment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Open Doors</controllingFieldValue>
+            <controllingFieldValue>Global Engagement</controllingFieldValue>
+            <controllingFieldValue>Digital Innovation</controllingFieldValue>
+            <controllingFieldValue>Arts &amp; Humanities</controllingFieldValue>
+            <controllingFieldValue>Human Health</controllingFieldValue>
+            <controllingFieldValue>Water, Food, &amp; Energy</controllingFieldValue>
+            <controllingFieldValue>Economic Prosperity</controllingFieldValue>
+            <controllingFieldValue>Excellence</controllingFieldValue>
+            <valueName>Facilities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Open Doors</controllingFieldValue>
+            <controllingFieldValue>Global Engagement</controllingFieldValue>
+            <controllingFieldValue>Digital Innovation</controllingFieldValue>
+            <controllingFieldValue>Arts &amp; Humanities</controllingFieldValue>
+            <controllingFieldValue>Human Health</controllingFieldValue>
+            <controllingFieldValue>Water, Food, &amp; Energy</controllingFieldValue>
+            <controllingFieldValue>Economic Prosperity</controllingFieldValue>
+            <controllingFieldValue>Excellence</controllingFieldValue>
+            <valueName>Faculty Support</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Open Doors</controllingFieldValue>
+            <controllingFieldValue>Global Engagement</controllingFieldValue>
+            <controllingFieldValue>Digital Innovation</controllingFieldValue>
+            <controllingFieldValue>Arts &amp; Humanities</controllingFieldValue>
+            <controllingFieldValue>Human Health</controllingFieldValue>
+            <controllingFieldValue>Water, Food, &amp; Energy</controllingFieldValue>
+            <controllingFieldValue>Economic Prosperity</controllingFieldValue>
+            <controllingFieldValue>Excellence</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Open Doors</controllingFieldValue>
+            <controllingFieldValue>Global Engagement</controllingFieldValue>
+            <controllingFieldValue>Digital Innovation</controllingFieldValue>
+            <controllingFieldValue>Arts &amp; Humanities</controllingFieldValue>
+            <controllingFieldValue>Human Health</controllingFieldValue>
+            <controllingFieldValue>Water, Food, &amp; Energy</controllingFieldValue>
+            <controllingFieldValue>Economic Prosperity</controllingFieldValue>
+            <controllingFieldValue>Excellence</controllingFieldValue>
+            <valueName>Program Support</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Open Doors</controllingFieldValue>
+            <controllingFieldValue>Global Engagement</controllingFieldValue>
+            <controllingFieldValue>Digital Innovation</controllingFieldValue>
+            <controllingFieldValue>Arts &amp; Humanities</controllingFieldValue>
+            <controllingFieldValue>Human Health</controllingFieldValue>
+            <controllingFieldValue>Water, Food, &amp; Energy</controllingFieldValue>
+            <controllingFieldValue>Economic Prosperity</controllingFieldValue>
+            <controllingFieldValue>Excellence</controllingFieldValue>
+            <valueName>Research</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Open Doors</controllingFieldValue>
+            <controllingFieldValue>Global Engagement</controllingFieldValue>
+            <controllingFieldValue>Digital Innovation</controllingFieldValue>
+            <controllingFieldValue>Arts &amp; Humanities</controllingFieldValue>
+            <controllingFieldValue>Human Health</controllingFieldValue>
+            <controllingFieldValue>Water, Food, &amp; Energy</controllingFieldValue>
+            <controllingFieldValue>Economic Prosperity</controllingFieldValue>
+            <controllingFieldValue>Excellence</controllingFieldValue>
+            <valueName>Student Support</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

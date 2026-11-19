@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_YN_Writing_Help</fullName>
+    <active>false</active>
+    <description>Requires &apos;Writing Help from Dev. Communications?&apos; value must be either &apos;Yes&apos; or &apos;No&apos; during the Request Approval Stage</description>
+    <errorConditionFormula>AND(
+RecordType.Name = &apos;Gift/Pledge&apos; || RecordType.Name = &apos;LOI&apos; || RecordType.Name = &apos;Planned Gift&apos;,
+ISPICKVAL( StageName , &apos;Request Approval&apos;),
+ISPICKVAL(  PSU_Writing_Help_from_Dev_Communications__c , &apos;&apos;)
+)
+||
+AND(
+RecordType.Name = &apos;Gift/Pledge&apos;|| RecordType.Name = &apos;LOI&apos; || RecordType.Name = &apos;Planned Gift&apos;,
+ISPICKVAL( StageName , &apos;Request Approval&apos;),
+ISPICKVAL( PSU_Writing_Help_from_Dev_Communications__c , &apos;Unknown&apos;)
+)</errorConditionFormula>
+    <errorDisplayField>PSU_Writing_Help_from_Dev_Communications__c</errorDisplayField>
+    <errorMessage>Writing Help from Dev. Communications? value must be either &apos;Yes&apos; or &apos;No&apos;</errorMessage>
+</ValidationRule>

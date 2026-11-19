@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountDefaultPhone__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Phone for permanent  account address.</description>
+    <inlineHelpText>Phone for permanent  account address.</inlineHelpText>
+    <label>Permanent Address Phone</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Phone</type>
+</CustomField>

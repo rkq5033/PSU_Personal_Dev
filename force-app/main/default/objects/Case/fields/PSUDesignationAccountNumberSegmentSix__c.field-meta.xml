@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSUDesignationAccountNumberSegmentSix__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Master Number (if designation aligns with a Guideline Agreement)</inlineHelpText>
+    <label>Designation Account Number Segment Six</label>
+    <length>20</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

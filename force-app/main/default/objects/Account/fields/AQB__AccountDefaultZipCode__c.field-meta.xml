@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountDefaultZipCode__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The postal code for the address. Free text of up to 20 characters.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The postal code for the address. Free text of up to 100 characters.</inlineHelpText>
+    <label>Permanent Add Zip/Postal Code</label>
+    <length>40</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

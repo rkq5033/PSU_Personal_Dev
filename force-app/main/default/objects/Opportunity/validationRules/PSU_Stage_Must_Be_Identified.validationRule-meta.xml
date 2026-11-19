@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Stage_Must_Be_Identified</fullName>
+    <active>false</active>
+    <description>Stage must be &apos;Identified&apos; upon entry of a new Opportunity</description>
+    <errorConditionFormula>AND (ISNEW(),  Text(StageName) != &apos;Identified&apos; )</errorConditionFormula>
+    <errorDisplayField>StageName</errorDisplayField>
+    <errorMessage>Stage must be &apos;Identified&apos; upon entry of a new Opportunity</errorMessage>
+</ValidationRule>

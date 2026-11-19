@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountDefaultAddressDistrict__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Permanent Address District</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>AQB__AccountDefaultAddressRegion__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>District One</fullName>
+                <default>false</default>
+                <label>District One</label>
+            </value>
+            <value>
+                <fullName>District Two</fullName>
+                <default>false</default>
+                <label>District Two</label>
+            </value>
+            <value>
+                <fullName>District Three</fullName>
+                <default>false</default>
+                <label>District Three</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Region One</controllingFieldValue>
+            <controllingFieldValue>Region Two</controllingFieldValue>
+            <controllingFieldValue>Region Three</controllingFieldValue>
+            <valueName>District One</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Region One</controllingFieldValue>
+            <controllingFieldValue>Region Two</controllingFieldValue>
+            <controllingFieldValue>Region Three</controllingFieldValue>
+            <valueName>District Two</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Region One</controllingFieldValue>
+            <controllingFieldValue>Region Two</controllingFieldValue>
+            <controllingFieldValue>Region Three</controllingFieldValue>
+            <valueName>District Three</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

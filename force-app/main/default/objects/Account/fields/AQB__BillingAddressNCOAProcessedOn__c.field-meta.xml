@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__BillingAddressNCOAProcessedOn__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The date and time an address was last processed against the Instant Address NCOALink service.</description>
+    <inlineHelpText>The date and time an address was last processed against the Instant Address NCOALink service.</inlineHelpText>
+    <label>Mailing Address NCOA Last Processed On</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>DateTime</type>
+</CustomField>

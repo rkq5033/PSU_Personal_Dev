@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountDefaultNote__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Default note to describe special characteristics of, or information about this address. For example, special directions may be needed to locate the location for a personal visit. It might also describe restrictions on the use of this address. Up to 255 characters.</description>
+    <inlineHelpText>Default note to describe special characteristics of, or information about this address. For example, special directions may be needed to locate the location for a personal visit. It might also describe restrictions on the use of this address.</inlineHelpText>
+    <label>Permanent Address Note</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>TextArea</type>
+</CustomField>

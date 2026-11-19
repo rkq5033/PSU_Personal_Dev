@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__GiftSubType__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Indicates the category of Instrument for the Planned Gift.</description>
+    <inlineHelpText>Indicates the category of Instrument for the Planned Gift.</inlineHelpText>
+    <label>Instrument Descriptor</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Commuted Payment Gift Annuity</fullName>
+                <default>false</default>
+                <label>Commuted Payment Gift Annuity</label>
+            </value>
+            <value>
+                <fullName>Deferred Gift Annuity</fullName>
+                <default>false</default>
+                <label>Deferred Gift Annuity</label>
+            </value>
+            <value>
+                <fullName>Flexible Gift Annuity</fullName>
+                <default>false</default>
+                <label>Flexible Gift Annuity</label>
+            </value>
+            <value>
+                <fullName>Flip Unitrust Payout</fullName>
+                <default>false</default>
+                <label>Flip Unitrust Payout</label>
+            </value>
+            <value>
+                <fullName>Flip Unitrust With Makeup</fullName>
+                <default>false</default>
+                <label>Flip Unitrust With Makeup</label>
+            </value>
+            <value>
+                <fullName>Gift Annuity</fullName>
+                <default>false</default>
+                <label>Gift Annuity</label>
+            </value>
+            <value>
+                <fullName>Grantor Trust</fullName>
+                <default>false</default>
+                <label>Grantor Trust</label>
+            </value>
+            <value>
+                <fullName>Net Income Payout</fullName>
+                <default>false</default>
+                <label>Net Income Payout</label>
+            </value>
+            <value>
+                <fullName>New Income With Makeup</fullName>
+                <default>false</default>
+                <label>New Income With Makeup</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Non-grantor Trust</fullName>
+                <default>false</default>
+                <label>Non-grantor Trust</label>
+            </value>
+            <value>
+                <fullName>Standard Fixed Percentage Payout</fullName>
+                <default>false</default>
+                <label>Standard Fixed Percentage Payout</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

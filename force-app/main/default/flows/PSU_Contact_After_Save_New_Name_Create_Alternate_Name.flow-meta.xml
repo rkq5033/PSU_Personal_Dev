@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>If no match exists, create record, otherwise end.</description>
+        <name>DEC_Matching_Record_Exists</name>
+        <label>Matching Record Exists?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Matching Record Exists</defaultConnectorLabel>
+        <rules>
+            <name>OUTCOME_NoMatch</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>varExistingNameRecord</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Name_Record</targetReference>
+            </connector>
+            <label>No Match</label>
+        </rules>
+    </decisions>
+    <description>When a Contact&apos;s name is changed, create a new Alternate Name record with the prior name values if no record of that name exists.</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU Contact After Save New Name Create Alternate Name {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Contact After Save New Name Create Alternate Name</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <description>Populate Name record with Prior values of Contact name</description>
+        <name>Create_Name_Record</name>
+        <label>Create Name Record</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>AQB__ContactId__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__FirstName__c</field>
+            <value>
+                <elementReference>$Record__Prior.FirstName</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__LastName__c</field>
+            <value>
+                <elementReference>$Record__Prior.LastName</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__MiddleName__c</field>
+            <value>
+                <elementReference>$Record__Prior.MiddleName</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__ProfessionalSuffix__c</field>
+            <value>
+                <elementReference>$Record__Prior.AQB__ProfessionalSuffix__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Suffix__c</field>
+            <value>
+                <elementReference>$Record__Prior.Suffix</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Title__c</field>
+            <value>
+                <elementReference>$Record__Prior.Salutation</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AQB__Names__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordLookups>
+        <description>Checks for name record with same values already exists for prior Contact values</description>
+        <name>Check_for_Existing_Name</name>
+        <label>Check for Existing Name Record</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>DEC_Matching_Record_Exists</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AQB__LastName__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record__Prior.LastName</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__FirstName__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record__Prior.FirstName</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__MiddleName__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record__Prior.MiddleName</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__ContactId__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <object>AQB__Names__c</object>
+        <outputAssignments>
+            <assignToReference>varExistingNameRecord</assignToReference>
+            <field>Id</field>
+        </outputAssignments>
+    </recordLookups>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_for_Existing_Name</targetReference>
+        </connector>
+        <filterFormula>OR(
+{!$Record.LastName} &lt;&gt; {!$Record__Prior.LastName},
+{!$Record.FirstName} &lt;&gt; {!$Record__Prior.FirstName},
+{!$Record.MiddleName} &lt;&gt; {!$Record__Prior.MiddleName})</filterFormula>
+        <object>Contact</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+    <variables>
+        <name>varExistingNameRecord</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

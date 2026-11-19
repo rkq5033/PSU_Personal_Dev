@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Case_Employment_Status__c</fullName>
+    <description>Indicates whether this Employment is current, no longer at the position, or retired. The values of &quot;Current&quot;, &quot;Part Time&quot;, and &quot;Retired&quot; are used specifically to determine whether companies in the HEP database will match gifts to your organization. These values are specific to HEP so any changes to this list could result in the lost of this functionality.</description>
+    <inlineHelpText>Indicates whether this Employment is current, no longer at the position, or retired. The values are used to determine whether companies in the HEP database will match gifts to your organization.</inlineHelpText>
+    <label>Employment Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Current</fullName>
+                <default>false</default>
+                <label>Current</label>
+            </value>
+            <value>
+                <fullName>Part Time</fullName>
+                <default>false</default>
+                <label>Part Time</label>
+            </value>
+            <value>
+                <fullName>Retired</fullName>
+                <default>false</default>
+                <label>Retired</label>
+            </value>
+            <value>
+                <fullName>Leave of Absence</fullName>
+                <default>false</default>
+                <label>Leave of Absence</label>
+            </value>
+            <value>
+                <fullName>Sabbatical</fullName>
+                <default>false</default>
+                <label>Sabbatical</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__OtherPreferences__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The other event preferences or restrictions for this Contact.</description>
+    <inlineHelpText>The other event preferences or restrictions for this Contact.</inlineHelpText>
+    <label>Other Preferences</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Campaign_Pillar__c</fullName>
+    <description>This identifies the Penn State Forever Campaign Pillar that aligns with this Designation for reporting purpose.</description>
+    <inlineHelpText>This identifies the Penn State Forever Campaign Pillar that aligns with this Designation for reporting purpose.</inlineHelpText>
+    <label>Campaign Pillar</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Student Success</fullName>
+                <default>false</default>
+                <label>Student Success</label>
+            </value>
+            <value>
+                <fullName>Land-Grant Mission</fullName>
+                <default>false</default>
+                <label>Land-Grant Mission</label>
+            </value>
+            <value>
+                <fullName>Interdisciplinary Research</fullName>
+                <default>false</default>
+                <label>Interdisciplinary Research</label>
+            </value>
+            <value>
+                <fullName>Health Transformation</fullName>
+                <default>false</default>
+                <label>Health Transformation</label>
+            </value>
+            <value>
+                <fullName>Institutional Excellence</fullName>
+                <default>false</default>
+                <label>Institutional Excellence</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

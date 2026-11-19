@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Valid_Canadian_Province_in_Perm_Address</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND(
+ OR( AQB__AccountDefaultCountry__c  = &apos;CN&apos;, AQB__AccountDefaultCountry__c =&quot;CAN&quot;, AQB__AccountDefaultCountry__c =&quot;Canada&quot;),
+NOT(CONTAINS(&quot;AB:Alberta:BC:British Columbia:MB:Manitoba:&quot; &amp; &quot;NB:New Brunswick:NL:Newfoundland and Labrador:&quot; &amp; &quot;NT:Northwest Territories:NS:Nova Scotia:NU:Nunavut:&quot; &amp; &quot;ON:Ontario:PE:Prince Edward Island:QC:Québec:Quebec:SK:Saskatchewan:YT:Yukon&quot;,  AQB__AccountDefaultStateProvince__c )))</errorConditionFormula>
+    <errorDisplayField>AQB__AccountDefaultStateProvince__c</errorDisplayField>
+    <errorMessage>Either a valid two-letter Canadian province code or the full name of the province is required.</errorMessage>
+</ValidationRule>

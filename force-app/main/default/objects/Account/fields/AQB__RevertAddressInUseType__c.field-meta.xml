@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__RevertAddressInUseType__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The address in use type that the account&apos;s mailing address will revert to once a seasonal address expires.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The address in use type that the account&apos;s mailing address will revert to once a seasonal address expires.</inlineHelpText>
+    <label>Revert Address In Use Type</label>
+    <length>100</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

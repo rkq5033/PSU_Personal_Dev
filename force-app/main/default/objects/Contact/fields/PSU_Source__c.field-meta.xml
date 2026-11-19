@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Source__c</fullName>
+    <description>The PSU Source field is used to define where the data originated, that it is traceable, and is critical for auditing and data quality.</description>
+    <inlineHelpText>This indicates where the data originated from, including integration loads, advancement personnel or from the constituent directly.</inlineHelpText>
+    <label>PSU Source</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>PSU_Source</valueSetName>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__PrimaryEmploymentLink__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>An internal field used to maintain the linkage between a Contact and the primary Employment data.</description>
+    <inlineHelpText>An internal field used to maintain the linkage between a Contact and the primary Employment data.</inlineHelpText>
+    <label>Primary Employment Link</label>
+    <referenceTo>AQB__Employment__c</referenceTo>
+    <relationshipLabel>Contacts (Primary Employment Link)</relationshipLabel>
+    <relationshipName>Contacts1</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

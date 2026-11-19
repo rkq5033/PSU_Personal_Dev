@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__SecondaryType__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>A multi-select picklist allowing for the assignment of multiple secondary categorization levels for this contact. The values are added through automation when an attribute is added to the record. See documentation on applicable values.</inlineHelpText>
+    <label>Secondary Contact Types</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>AQB__Type__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Student</fullName>
+                <default>false</default>
+                <label>Student</label>
+            </value>
+            <value>
+                <fullName>Past Student</fullName>
+                <default>false</default>
+                <label>Past Student</label>
+            </value>
+            <value>
+                <fullName>PSH Resident</fullName>
+                <default>false</default>
+                <label>PSH Resident</label>
+            </value>
+            <value>
+                <fullName>PSH Fellow</fullName>
+                <default>false</default>
+                <label>PSH Fellow</label>
+            </value>
+            <value>
+                <fullName>PSH Patient</fullName>
+                <default>false</default>
+                <label>PSH Patient</label>
+            </value>
+            <value>
+                <fullName>Certificate Holder</fullName>
+                <default>false</default>
+                <label>Certificate Holder</label>
+            </value>
+            <value>
+                <fullName>Penn State Employee</fullName>
+                <default>false</default>
+                <label>Penn State Employee</label>
+            </value>
+            <value>
+                <fullName>Recruiting Contact</fullName>
+                <default>false</default>
+                <label>Recruiting Contact</label>
+            </value>
+            <value>
+                <fullName>Parent</fullName>
+                <default>false</default>
+                <label>Parent</label>
+            </value>
+            <value>
+                <fullName>Past Parent</fullName>
+                <default>false</default>
+                <label>Past Parent</label>
+            </value>
+            <value>
+                <fullName>Board of Trustees</fullName>
+                <default>false</default>
+                <label>Board of Trustees</label>
+            </value>
+            <value>
+                <fullName>Past Board of Trustees</fullName>
+                <default>false</default>
+                <label>Past Board of Trustees</label>
+            </value>
+            <value>
+                <fullName>Emeritus Board of Trustees</fullName>
+                <default>false</default>
+                <label>Emeritus Board of Trustees</label>
+            </value>
+            <value>
+                <fullName>Past Emeritus Board of Trustees</fullName>
+                <default>false</default>
+                <label>Past Emeritus Board of Trustees</label>
+            </value>
+            <value>
+                <fullName>Volunteer</fullName>
+                <default>false</default>
+                <label>Volunteer</label>
+            </value>
+            <value>
+                <fullName>Affiliated Group Leader</fullName>
+                <default>false</default>
+                <label>Affiliated Group Leader</label>
+            </value>
+            <value>
+                <fullName>PSAA Member</fullName>
+                <default>false</default>
+                <label>PSAA Member</label>
+            </value>
+            <value>
+                <fullName>Schreyer Honors College Graduate</fullName>
+                <default>false</default>
+                <label>Schreyer Honors College Graduate</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Student</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <valueName>PSH Resident</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <valueName>PSH Fellow</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <valueName>PSH Patient</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Certificate Holder</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Penn State Employee</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Recruiting Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Parent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Past Parent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <valueName>Board of Trustees</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <valueName>Past Board of Trustees</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <valueName>Emeritus Board of Trustees</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <valueName>Past Emeritus Board of Trustees</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Volunteer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Affiliated Group Leader</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>PSAA Member</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <valueName>Schreyer Honors College Graduate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Past Student</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

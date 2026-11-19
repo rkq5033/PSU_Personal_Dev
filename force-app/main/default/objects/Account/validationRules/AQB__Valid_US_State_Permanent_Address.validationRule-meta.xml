@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Valid_US_State_Permanent_Address</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND (
+OR( AQB__AccountDefaultCountry__c  = &quot;US&quot;, AQB__AccountDefaultCountry__c =&quot;USA&quot;, AQB__AccountDefaultCountry__c =&quot;United States&quot;, ISBLANK(AQB__AccountDefaultCountry__c)),
+LEN( AQB__AccountDefaultCity__c )&gt;0,
+NOT(
+CONTAINS(&quot;AL;Alabama:AK:Alaska:AZ:Arizona:AR:Arkansas:CA:California:&quot; &amp; &quot;CO:Colorado:CT:Connecticut:DE:Delaware:&quot; &amp; &quot;DC:District of Columbia:FL:Florida:GA:Georgia:HI:Hawaii:ID:Idaho:&quot; &amp; &quot;IL:Illinois:IN:Indiana:IA:Iowa:KS:Kansas:KY:Kentucky:&quot; &amp; &quot;LA:Louisiana:ME:Maine:MD:Maryland:MA:Massachusetts:&quot; &amp; &quot;MI:Michigan:MN:Minnesota:MS:Mississippi:MO:Missouri:&quot; &amp; &quot;MT:Montana:NE:Nebraska:NV:Nevada:NH:New Hampshire:&quot; &amp; 
+&quot;NJ:New Jersey:NM:New Mexico:NY:New York:&quot; &amp; &quot;NC:North Carolina:ND:North Dakota:OH:Ohio:OK:Oklahoma:&quot; &amp; &quot;OR:Oregon:PA:Pennsylvania:RI:Rhode Island:SC:South Carolina:&quot; &amp; &quot;SD:South Dakota:TN:Tennessee:TX:Texas:UT:Utah:VT:Vermont:VA:Virginia:&quot; &amp; 
+&quot;WA:Washington:WV:West Virginia:WI:Wisconsin:WY:Wyoming:&quot; &amp; &quot;AS:American Samoa:FM:Federated States of Micronesia:GU:Guam:&quot; &amp; &quot;MH:Marshall Islands:PW:Palau:PR:Puerto Rico:VI:Virgin Islands:AA: AE: AP:MP:Northern Mariana Islands:UM:U.S. Minor Outlying Islands&quot;,  AQB__AccountDefaultStateProvince__c )
+))</errorConditionFormula>
+    <errorDisplayField>AQB__AccountDefaultStateProvince__c</errorDisplayField>
+    <errorMessage>Either a valid two-letter state code or the complete state name is required.</errorMessage>
+</ValidationRule>

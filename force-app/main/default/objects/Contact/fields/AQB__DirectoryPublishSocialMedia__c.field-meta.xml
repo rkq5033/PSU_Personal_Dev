@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__DirectoryPublishSocialMedia__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <description>If checked, the contact wishes for social media information to be included in the directory.</description>
+    <inlineHelpText>If checked, the contact wishes for social media information to be included in the directory.</inlineHelpText>
+    <label>Directory Publish Social Media</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

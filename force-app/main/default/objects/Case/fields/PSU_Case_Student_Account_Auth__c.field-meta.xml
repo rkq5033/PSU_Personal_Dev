@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Case_Student_Account_Auth__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>I authorize Penn State to charge my Blue &amp; White Society Membership to my student account. Any federal aid in my account may be applied toward these charges unless I rescind the authorization.</inlineHelpText>
+    <label>Charge Annual Dues to my Student Account</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

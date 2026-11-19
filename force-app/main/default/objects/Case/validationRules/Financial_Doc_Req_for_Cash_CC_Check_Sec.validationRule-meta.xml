@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Financial_Doc_Req_for_Cash_CC_Check_Sec</fullName>
+    <active>false</active>
+    <description>Financial Document is required for Gift Submission Forms with cash, credit card, securities, and check submissions</description>
+    <errorConditionFormula>AND(
+( PSU_Gift_Submission_Requires_Fin_Doc__c  &gt; 0),
+( NOT(ISPICKVAL(Status,&quot;New&quot;))),
+(ISBLANK( PSU_Financial_Document__r.Id )),
+(  RecordType.DeveloperName   = &apos;PSU_Gift_Submission_Form&apos;))</errorConditionFormula>
+    <errorDisplayField>PSU_Financial_Document__c</errorDisplayField>
+    <errorMessage>Financial Document is required for Gift Submission Forms with cash, credit card, securities, and check submissions</errorMessage>
+</ValidationRule>

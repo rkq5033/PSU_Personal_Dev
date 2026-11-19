@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__ActivityReport__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__Date__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__ActivityDate__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__ActivityReport__c$AQB__EssentialMove__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__Objective__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__Result__c</field>
+    </columns>
+    <description>Report Type: AQC Activity Reports with Opportunities
+Relevant To: Prospect Management
+Activity Reports grouped by Opportunity and Activity Report Record Type.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__ActivityReport__c$AQB__Opportunity__c.StageName</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value></value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__ActivityReport__c.AQB__Activity_Report_Participants__r$AQB__UserRole__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>,Assigned To,Organizer,Participant</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__ActivityReport__c$AQB__Stewardship__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value></value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__ActivityReport__c$AQB__Opportunity__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__ActivityReport__c$RecordType</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Activity Reports by Opportunity/Type</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Activity_Reports_with_Opportunities__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__ActivityReport__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

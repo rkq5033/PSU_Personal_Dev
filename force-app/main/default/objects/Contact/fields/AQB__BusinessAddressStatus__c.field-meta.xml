@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__BusinessAddressStatus__c</fullName>
+    <deprecated>false</deprecated>
+    <description>A description of the validity of this business address. A status of &apos;Returned by the Post Office&apos; might be used as an intermediate step before declaring an address to be &apos;Lost&apos;.</description>
+    <externalId>false</externalId>
+    <formula>IF( AQB__PrimaryEmploymentLink__r.AQB__LinkedAddress__c  != null, 
+TEXT( AQB__PrimaryEmploymentLink__r.AQB__LinkedAddress__r.AQB__Status__c ),
+TEXT( AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.AQB__BillingStatus__c ))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>A description of the validity of this business address. A status of &apos;Returned by the Post Office&apos; might be used as an intermediate step before declaring an address to be &apos;Lost&apos;.</inlineHelpText>
+    <label>Business Address Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

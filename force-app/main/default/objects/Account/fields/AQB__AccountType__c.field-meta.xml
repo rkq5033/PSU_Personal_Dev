@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountType__c</fullName>
+    <deprecated>false</deprecated>
+    <description>A picklist of the highest level categorization of this Account. The category can be further described in the Secondary Type field.</description>
+    <inlineHelpText>A picklist of the highest level categorization of this Account. The category can be further described in the Secondary Type field.</inlineHelpText>
+    <label>Account Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Alumni Affiliate Group</fullName>
+                <default>false</default>
+                <label>Alumni Affiliate Group</label>
+            </value>
+            <value>
+                <fullName>Annex</fullName>
+                <default>false</default>
+                <label>Annex</label>
+            </value>
+            <value>
+                <fullName>Association</fullName>
+                <default>false</default>
+                <label>Association</label>
+            </value>
+            <value>
+                <fullName>Association/Club/Council/Commission/Group/Institute/Society/Union</fullName>
+                <default>false</default>
+                <label>Association/Club/Council/Commission/Group/Institute/Society/Union</label>
+            </value>
+            <value>
+                <fullName>Campaign Committee</fullName>
+                <default>false</default>
+                <label>Campaign Committee</label>
+            </value>
+            <value>
+                <fullName>Charity</fullName>
+                <default>false</default>
+                <label>Charity</label>
+            </value>
+            <value>
+                <fullName>Class Gift</fullName>
+                <default>false</default>
+                <label>Class Gift</label>
+            </value>
+            <value>
+                <fullName>Club</fullName>
+                <default>false</default>
+                <label>Club</label>
+            </value>
+            <value>
+                <fullName>Committee</fullName>
+                <default>false</default>
+                <label>Committee</label>
+            </value>
+            <value>
+                <fullName>Corporation</fullName>
+                <default>false</default>
+                <label>Corporation</label>
+            </value>
+            <value>
+                <fullName>Donor Advised Fund</fullName>
+                <default>false</default>
+                <label>Donor Advised Fund</label>
+            </value>
+            <value>
+                <fullName>Foundation</fullName>
+                <default>false</default>
+                <label>Foundation</label>
+            </value>
+            <value>
+                <fullName>Government/Military</fullName>
+                <default>false</default>
+                <label>Government/Military</label>
+            </value>
+            <value>
+                <fullName>Greek Society</fullName>
+                <default>false</default>
+                <label>Greek Society</label>
+            </value>
+            <value>
+                <fullName>Household</fullName>
+                <default>false</default>
+                <label>Household</label>
+            </value>
+            <value>
+                <fullName>Institution</fullName>
+                <default>false</default>
+                <label>Institution</label>
+            </value>
+            <value>
+                <fullName>Institutional Boards and Committees</fullName>
+                <default>false</default>
+                <label>Institutional Boards and Committees</label>
+            </value>
+            <value>
+                <fullName>Institution - Non-PSU</fullName>
+                <default>false</default>
+                <label>Institution - Non-PSU</label>
+            </value>
+            <value>
+                <fullName>Non/Not for Profit Organization</fullName>
+                <default>false</default>
+                <label>Non/Not for Profit Organization</label>
+            </value>
+            <value>
+                <fullName>Not/Non-Profit Organization/Foundation</fullName>
+                <default>false</default>
+                <label>Not/Non-Profit Organization/Foundation</label>
+            </value>
+            <value>
+                <fullName>Organization</fullName>
+                <default>false</default>
+                <label>Organization</label>
+            </value>
+            <value>
+                <fullName>Private</fullName>
+                <default>false</default>
+                <label>Private</label>
+            </value>
+            <value>
+                <fullName>PSAA Alumni Affiliate Group</fullName>
+                <default>false</default>
+                <label>PSAA Alumni Affiliate Group</label>
+            </value>
+            <value>
+                <fullName>Public</fullName>
+                <default>false</default>
+                <label>Public</label>
+            </value>
+            <value>
+                <fullName>State Owned</fullName>
+                <default>false</default>
+                <label>State Owned</label>
+            </value>
+            <value>
+                <fullName>Student Organization</fullName>
+                <default>false</default>
+                <label>Student Organization</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

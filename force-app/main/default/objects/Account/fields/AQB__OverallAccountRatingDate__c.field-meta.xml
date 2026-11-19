@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__OverallAccountRatingDate__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Date associated with the Overall Account Capacity and Overall Account Readiness.</description>
+    <inlineHelpText>Date associated with the Overall Account Capacity and Overall Account Readiness.</inlineHelpText>
+    <label>Overall Account Rating Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

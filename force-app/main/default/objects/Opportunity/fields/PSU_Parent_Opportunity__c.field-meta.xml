@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Parent_Opportunity__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Allows parent/child opportunity relationship for CE RTs.</description>
+    <inlineHelpText>Parent to this opportunity. Appears in Child Opportunities related list on parent.</inlineHelpText>
+    <label>Parent Opportunity</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Must be a CE record type.</errorMessage>
+        <filterItems>
+            <field>Opportunity.RecordType.Name</field>
+            <operation>equals</operation>
+            <value>Corporate Engagement, Recruiting, Research</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Opportunity</referenceTo>
+    <relationshipLabel>Child Opportunities</relationshipLabel>
+    <relationshipName>ChildOpportunities</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Lookup</type>
+</CustomField>

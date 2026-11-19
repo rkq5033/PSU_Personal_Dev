@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ia_Permanent_UI_Summary_Message__c</fullName>
+    <description>A short text message that summarizes the deliverability status of a given address. It is intended to be used at the user interface level.</description>
+    <externalId>false</externalId>
+    <label>Permanent UI Summary Message</label>
+    <length>100</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

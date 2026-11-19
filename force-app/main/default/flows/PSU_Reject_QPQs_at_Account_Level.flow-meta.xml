@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_Account</name>
+        <label>Check Account</label>
+        <locationX>446</locationX>
+        <locationY>323</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>No_Athletics</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.PSU_Quid_Pro_Quo_Account__r.PSU_Reject_All_Athletics_QPQs__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.AQB__Item__r.AQB__DivisionUnit__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Athletics</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_BIA_to_Not_Accepted_Athletics</targetReference>
+            </connector>
+            <label>No Athletics</label>
+        </rules>
+        <rules>
+            <name>No_WPSU</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.PSU_Quid_Pro_Quo_Account__r.PSUReject_All_WPSU_Public_Broadcast_QPQs__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.AQB__Item__r.AQB__DivisionUnit__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>WPSU Public Broadcasting</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_BIA_to_Not_Accepted_WPSU</targetReference>
+            </connector>
+            <label>No WPSU</label>
+        </rules>
+        <rules>
+            <name>No_Center_for_Performing_Arts</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.PSU_Quid_Pro_Quo_Account__r.PSU_Reject_All_Center_for_Perf_Arts_QPQs__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.AQB__Item__r.AQB__DivisionUnit__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Center for Performing Arts</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_BIA_to_Not_Accepted_Center_for_Perf_Arts</targetReference>
+            </connector>
+            <label>No Center for Performing Arts</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>PSU Reject QPQs at Account Level {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Reject QPQs at Account Level</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_BIA_to_Not_Accepted_Athletics</name>
+        <label>Update BIA to Not Accepted - Athletics</label>
+        <locationX>50</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>AQB__Accepted__c</field>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_BIA_to_Not_Accepted_Center_for_Perf_Arts</name>
+        <label>Update BIA to Not Accepted - Center for Perf Arts</label>
+        <locationX>578</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>AQB__Accepted__c</field>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_BIA_to_Not_Accepted_WPSU</name>
+        <label>Update BIA to Not Accepted - WPSU</label>
+        <locationX>314</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>AQB__Accepted__c</field>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>320</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Account</targetReference>
+        </connector>
+        <object>AQB__QuidProQuo__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>InvalidDraft</status>
+</Flow>

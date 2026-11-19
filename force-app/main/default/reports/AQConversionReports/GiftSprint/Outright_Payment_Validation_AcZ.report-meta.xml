@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$Name</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Amount__c</field>
+    </columns>
+    <description>Transaction Type = Payments, Grant Payments;
+Prior Commitment Payment = FALSE;
+Related to Void = FALSE;
+Grouped by Transaction Date Fiscal Year;</description>
+    <filter>
+        <criteriaItems>
+            <column>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment,Grant Payment</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Voided__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__PledgePayment__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>FiscalYear</dateGranularity>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Date__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Type__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Outright Payment Validation</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>AQC_Accounts_Gifts_and_Pledges_Transaction__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Account$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

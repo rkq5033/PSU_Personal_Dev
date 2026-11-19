@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Case_Acknowledgement__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field is only used during data entry and is transferred to the dues level following recording of the transaction.</description>
+    <inlineHelpText>This field is only used during data entry and is transferred to the dues level following recording of the transaction.</inlineHelpText>
+    <label>Acknowledgement</label>
+    <referenceTo>AQB__Acknowledgement__c</referenceTo>
+    <relationshipLabel>Cases</relationshipLabel>
+    <relationshipName>Cases</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

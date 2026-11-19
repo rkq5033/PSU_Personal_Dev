@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Transaction__c$AQB__Amount__c</field>
+    </columns>
+    <description>Report Type: AQC Transactions with Gifts
+Relevant To: Gift/Pledge, Transactions
+Annual giving year to date previous fiscal year.</description>
+    <filter>
+        <booleanFilter>1 AND 2 AND 3 AND 4 AND 5</booleanFilter>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Grant Payment,Payment</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__DonorDate__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>LAST_FISCAL_YEAR</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__DonorDate__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>lessOrEqual</operator>
+            <value>N_DAYS_AGO:365</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__ChartofAccounts__c.AQB__Use__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Current Operations</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__Voided__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Transaction__c$AQB__Gift__c.RecordType</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Previous FY Annual Giving YTD</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Transactions_with_Gifts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Transaction__c$AQB__DonorDate__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

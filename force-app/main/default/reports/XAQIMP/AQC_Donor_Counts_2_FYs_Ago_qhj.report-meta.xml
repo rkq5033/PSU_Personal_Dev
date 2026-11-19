@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <aggregates>
+        <calculatedFormula>AQB__GiftCredit__c.AQB__ContactId__c.Id:UNIQUE
+/
+400</calculatedFormula>
+        <datatype>percent</datatype>
+        <developerName>FORMULA1</developerName>
+        <downGroupingContext>GRAND_SUMMARY</downGroupingContext>
+        <isActive>true</isActive>
+        <isCrossBlock>false</isCrossBlock>
+        <masterLabel>Participation</masterLabel>
+        <scale>0</scale>
+    </aggregates>
+    <chart>
+        <backgroundColor1>#FFFFFF</backgroundColor1>
+        <backgroundColor2>#FFFFFF</backgroundColor2>
+        <backgroundFadeDir>Diagonal</backgroundFadeDir>
+        <chartSummaries>
+            <aggregate>Unique</aggregate>
+            <axisBinding>y</axisBinding>
+            <column>AQB__Gift__c.AQB__Gift_Recognition_Credits__r$AQB__ContactId__c.Id</column>
+        </chartSummaries>
+        <chartType>HorizontalBar</chartType>
+        <enableHoverLabels>false</enableHoverLabels>
+        <expandOthers>true</expandOthers>
+        <groupingColumn>AQB__Gift__c.AQB__Gift_Recognition_Credits__r$AQB__ContactId__c.AQB__CAECategory__c</groupingColumn>
+        <location>CHART_BOTTOM</location>
+        <showAxisLabels>true</showAxisLabels>
+        <showPercentage>false</showPercentage>
+        <showTotal>false</showTotal>
+        <showValues>false</showValues>
+        <size>Medium</size>
+        <summaryAxisRange>Auto</summaryAxisRange>
+        <textColor>#000000</textColor>
+        <textSize>12</textSize>
+        <titleColor>#000000</titleColor>
+        <titleSize>18</titleSize>
+    </chart>
+    <columns>
+        <aggregateTypes>Unique</aggregateTypes>
+        <field>AQB__Gift__c.AQB__Gift_Recognition_Credits__r$AQB__ContactId__c.Id</field>
+    </columns>
+    <crossFilters>
+        <criteriaItems>
+            <column>AQB__Voided__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__CreditedYear__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>N_FISCAL_YEARS_AGO:2</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Type__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment,Soft Credit,Grant Payment</value>
+        </criteriaItems>
+        <operation>with</operation>
+        <primaryTableColumn>AQB__Gift__c$Id</primaryTableColumn>
+        <relatedTable>AQB__Transaction__c</relatedTable>
+        <relatedTableJoinColumn>AQB__Gift__c</relatedTableJoinColumn>
+    </crossFilters>
+    <description>Report Type: AQ VSE Donor Counts
+Relevant To: Gift/Pledge, Transactions
+Count of donors 2 fiscal years ago.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Gift__c.AQB__Gift_Recognition_Credits__r$AQB__ContactId__c.AQB__CAECategory__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Donor Counts - 2 FYs Ago</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>AQB__AQ_VSE_Donor_Counts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Gift__c$AQB__Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

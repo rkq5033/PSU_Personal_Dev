@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__RecurringGift__c$AQB__DateCommitted__c</field>
+    </columns>
+    <columns>
+        <field>AQB__RecurringGift__c$AQB__Type__c</field>
+    </columns>
+    <columns>
+        <field>AQB__RecurringGift__c$AQB__Method__c</field>
+    </columns>
+    <columns>
+        <field>AQB__RecurringGift__c$AQB__Frequency__c</field>
+    </columns>
+    <columns>
+        <field>AQB__RecurringGift__c$AQB__PledgeLink__c</field>
+    </columns>
+    <columns>
+        <field>AQB__RecurringGift__c.AQB__Recurring_Gift_Allocations__r$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__RecurringGift__c.AQB__Recurring_Gift_Allocations__r$AQB__Designation__c</field>
+    </columns>
+    <columns>
+        <field>AQB__RecurringGift__c.AQB__Recurring_Gift_Allocations__r$AQB__Amount__c</field>
+    </columns>
+    <description>Report Type: AQC Recurring Gifts w or w/o Rec. Gift Allocations
+Recurring Gifts with or without Recurring Gift Allocations</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__RecurringGift__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__RecurringGift__c$AQB__AccountId__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Recurring Gifts</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Recurring_Gifts_w_or_w_o_Rec_Gift_Allocations__c</reportType>
+    <scope>user</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__RecurringGift__c$AQB__DateCommitted__c</dateColumn>
+        <interval>INTERVAL_CURRENT</interval>
+    </timeFrameFilter>
+</Report>

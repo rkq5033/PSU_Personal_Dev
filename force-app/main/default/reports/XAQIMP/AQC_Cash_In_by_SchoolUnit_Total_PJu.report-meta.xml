@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Transaction__c$Name</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Transaction__c$AQB__Amount__c</field>
+    </columns>
+    <description>Report Type: AQC Transactions with Gifts
+Relevant To: Gift/Pledge, Transactions
+Cash in by school/unit total.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__Gift__c.RecordType</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>AQB__Gift__c.AQB__Grant,AQB__Gift__c.AQB__PlannedGift</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Transaction__c$AQB__VSEUseCategory__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>Endowment</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Transaction__c$AQB__ChartofAccounts__c.AQB__SchoolUnit__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Cash In by School/Unit Total</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>AQC_Transactions_with_Gifts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Transaction__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

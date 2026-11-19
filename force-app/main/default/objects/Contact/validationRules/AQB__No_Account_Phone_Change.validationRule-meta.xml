@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__No_Account_Phone_Change</fullName>
+    <active>false</active>
+    <description>Prevents entry of a new Phone number if the the Phone Preference is &quot;Account Phone&quot;.</description>
+    <errorConditionFormula>IF(ISCHANGED( AQB__PhonePreference__c ),FALSE,
+IF( AND(TEXT( AQB__PhonePreference__c ) = &quot;Account Phone&quot;,
+    Phone &lt;&gt;  AQB__AccountPhone__c ),
+TRUE,FALSE))</errorConditionFormula>
+    <errorDisplayField>Phone</errorDisplayField>
+    <errorMessage>If the &apos;Phone Preference&apos; is &apos;Account Phone&apos;, the Phone can only be changed by changing the &apos;Phone&apos; on the Account.</errorMessage>
+</ValidationRule>

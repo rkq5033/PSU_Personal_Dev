@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__DaysinCurentStage__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Based on the current date and the Stage Date, this is a system calculation of the number of days that the Opportunity has been in the current Stage.</description>
+    <externalId>false</externalId>
+    <formula>TODAY() - AQB__StageDate__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Based on the current date and the Stage Date, this is a system calculation of the number of days that the Opportunity has been in the current Stage.</inlineHelpText>
+    <label>Days in Current Stage</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

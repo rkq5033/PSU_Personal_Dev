@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Number__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Ticketing IDs associated with this contact. Field populated from CI data warehouse.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Ticketing IDs associated with this contact. Field populated from CI data warehouse,</inlineHelpText>
+    <label>Ticketing IDs</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

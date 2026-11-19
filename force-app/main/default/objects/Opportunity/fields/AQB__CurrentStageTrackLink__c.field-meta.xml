@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__CurrentStageTrackLink__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>An internal field used to link the Opportunity to the current Stage, for tracking.</description>
+    <inlineHelpText>An internal field used to link the Opportunity to the current Stage, for tracking.</inlineHelpText>
+    <label>Current Stage Track Link</label>
+    <referenceTo>AQB__StageTrack__c</referenceTo>
+    <relationshipLabel>Opportunities</relationshipLabel>
+    <relationshipName>Opportunities</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Lookup</type>
+</CustomField>

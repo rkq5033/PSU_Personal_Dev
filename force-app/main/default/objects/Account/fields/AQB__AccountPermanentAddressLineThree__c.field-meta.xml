@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountPermanentAddressLineThree__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>if(find(&quot;^^^&quot;,  AQB__InternalPermMailAddstreetTwo__c  ) &gt; 0,
+mid(AQB__InternalPermMailAddstreetTwo__c,
+find(&quot;^^^&quot;,AQB__InternalPermMailAddstreetTwo__c) + 3,
+len(AQB__InternalPermMailAddstreetTwo__c)),&quot;&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Third line of the Account Permanent Street Address.</inlineHelpText>
+    <label>Permanent Add Street Line Three</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__DisqualifiedReason__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Reason the Account has been disqualified as a prospect.</description>
+    <inlineHelpText>Reason the Account has been disqualified as a prospect.</inlineHelpText>
+    <label>Disqualified Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AQB__ProspectDisqualifiedReason</valueSetName>
+    </valueSet>
+</CustomField>

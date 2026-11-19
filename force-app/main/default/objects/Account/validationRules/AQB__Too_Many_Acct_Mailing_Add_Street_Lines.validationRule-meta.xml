@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Too_Many_Acct_Mailing_Add_Street_Lines</fullName>
+    <active>false</active>
+    <description>Checks to make sure there are only three street lines.</description>
+    <errorConditionFormula>if(find(&quot;^^^&quot;, AQB__AccountMailingStreetLineThree__c ) &gt; 0,true,false)</errorConditionFormula>
+    <errorDisplayField>BillingStreet</errorDisplayField>
+    <errorMessage>There are too many street lines in the Account Mailing Address.  Edit the Account Mailing Street Address so that there are only three lines.</errorMessage>
+</ValidationRule>

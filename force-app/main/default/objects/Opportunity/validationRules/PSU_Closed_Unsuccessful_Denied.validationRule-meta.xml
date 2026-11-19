@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Closed_Unsuccessful_Denied</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND( ISPICKVAL( StageName , &apos;Closed - Unsuccessful&apos;),  
+ $User.Id  &lt;&gt; &apos;00575000001&apos;, 
+ISPICKVAL( PSU_Closed_Unsuccessful_Reason__c , &apos;Denied&apos;) )</errorConditionFormula>
+    <errorMessage>You must be a member of the PMA staff to save an unsuccessful opportunity as &apos;Denied&apos;.</errorMessage>
+</ValidationRule>

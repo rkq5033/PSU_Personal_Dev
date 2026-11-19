@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>bt_stripe__Transaction__c.bt_stripe__Amount__c</field>
+    </columns>
+    <columns>
+        <field>bt_stripe__Transaction__c.bt_stripe__Reattempt__c</field>
+    </columns>
+    <columns>
+        <field>bt_stripe__Transaction__c.bt_stripe__Late_By_Days__c</field>
+    </columns>
+    <description>After a transaction utilizing auto-capture fails, with reattempt logic enabled, a new transaction is auto-created. Each time this occurs, the number of reattempts increases.</description>
+    <filter>
+        <criteriaItems>
+            <column>bt_stripe__Transaction__c.bt_stripe__Reattempt__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>greaterThan</operator>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>bt_stripe__Transaction__c.bt_stripe__Transaction_Status__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>Open</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>bt_stripe__Transaction__c.bt_stripe__Due_Date__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>5) Transactions to be reattempted</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$bt_stripe__Transaction__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>false</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>bt_stripe__Transaction__c.bt_stripe__Due_Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

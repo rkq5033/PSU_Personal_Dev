@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__FundraisingCampaign__c</fullName>
+    <deprecated>false</deprecated>
+    <description>deprecated field</description>
+    <externalId>false</externalId>
+    <formula>&apos;&apos;</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>deprecated field</inlineHelpText>
+    <label>Deprecated Fundraising Campaign</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

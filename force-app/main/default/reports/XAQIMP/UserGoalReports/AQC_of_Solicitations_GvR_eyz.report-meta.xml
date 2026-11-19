@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <aggregates>
+        <calculatedFormula>IF(OR(AQB__UserGoal__c.AQB__ResultCount__c:SUM = 0, AQB__UserGoal__c.AQB__GoalCount__c:SUM =0),0,AQB__UserGoal__c.AQB__ResultCount__c:SUM /AQB__UserGoal__c.AQB__GoalCount__c:SUM)</calculatedFormula>
+        <datatype>percent</datatype>
+        <developerName>FORMULA1</developerName>
+        <isActive>true</isActive>
+        <isCrossBlock>false</isCrossBlock>
+        <masterLabel>Percent of Goal</masterLabel>
+        <scale>0</scale>
+    </aggregates>
+    <aggregates>
+        <calculatedFormula>IF(OR(AQB__UserGoal__c.AQB__ResultCount__c:SUM = 0, AQB__UserGoal__c.AQB__GoalCount__c:SUM =0),0,AQB__UserGoal__c.AQB__ResultCount__c:SUM /CDF1:SUM)</calculatedFormula>
+        <datatype>percent</datatype>
+        <developerName>FORMULA2</developerName>
+        <isActive>true</isActive>
+        <isCrossBlock>false</isCrossBlock>
+        <masterLabel>Progress to Date</masterLabel>
+        <scale>0</scale>
+    </aggregates>
+    <columns>
+        <field>AQB__UserGoal__c$Name</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__UserGoal__c$AQB__GoalCount__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__UserGoal__c$AQB__ResultCount__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>CDF1</field>
+    </columns>
+    <columns>
+        <field>AQB__UserGoal__c$AQB__Goal__c</field>
+    </columns>
+    <columns>
+        <field>AQB__UserGoal__c$AQB__LastGoalIntervalDate__c</field>
+    </columns>
+    <columns>
+        <field>AQB__UserGoal__c$AQB__ResultDate__c</field>
+    </columns>
+    <customDetailFormulas>
+        <calculatedFormula>If(AQB__UserGoal__c.AQB__LastGoalIntervalDate__c&lt;=TODAY(),AQB__UserGoal__c.AQB__GoalCount__c,0)</calculatedFormula>
+        <dataType>Double</dataType>
+        <developerName>CDF1</developerName>
+        <label>Goal to Date</label>
+        <scale>0</scale>
+    </customDetailFormulas>
+    <description>Report Type: AQ User Goals
+Relevant To: Prospect Management
+Count of solicitations versus Goal.</description>
+    <filter>
+        <booleanFilter>1 AND ((2 AND 3) OR (4 AND 5))</booleanFilter>
+        <criteriaItems>
+            <column>AQB__UserGoal__c$AQB__Goal__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value># of Solicitations</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__UserGoal__c$RecordType</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>AQB__UserGoal__c.AQB__Result</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__UserGoal__c$AQB__ResultDate__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>LAST_N_DAYS:7</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__UserGoal__c$RecordType</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>AQB__UserGoal__c.AQB__GoalCount</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__UserGoal__c$AQB__LastGoalIntervalDate__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>lessOrEqual</operator>
+            <value>THIS_FISCAL_YEAR</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__UserGoal__c$AQB__User__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC # of Solicitations GvR</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>AQC_User_Goals__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__UserGoal__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

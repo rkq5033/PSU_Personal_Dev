@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Fee2_AQ__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The second fee as a percentage of the transaction amount to this Account.</description>
+    <inlineHelpText>The second fee as a percentage of the transaction amount to this Account.</inlineHelpText>
+    <label>Fee 2</label>
+    <precision>5</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Percent</type>
+</CustomField>

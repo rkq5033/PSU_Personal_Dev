@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__IRSDiscouintRate__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>IRS discount rate expressed as a percentage, that is 3.6 = 3.6%.  For Pooled Income Fund this is the IRS valuate rate based on highest rate of return for last 3 years or average AFR for new funds less than 3 years old.</inlineHelpText>
+    <label>IRS Discount Rate</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Percent</type>
+</CustomField>

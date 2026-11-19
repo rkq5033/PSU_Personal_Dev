@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Account$Name</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Unique</aggregateTypes>
+        <field>Account.AQB__AGifts__r$Name</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$Name</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Date__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Type__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Method__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Amount__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__ChartofAccounts__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__PledgePayment__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Voided__c</field>
+    </columns>
+    <description>Report Type: AQC Accounts with Gifts and Transactions
+Relevant To: Gift/Pledge, Transactions
+New Commitments this fiscal year.</description>
+    <filter>
+        <criteriaItems>
+            <column>Account.AQB__AGifts__r$RecordType</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>AQB__Gift__c.AQB__PlannedGift,AQB__Gift__c.AQB__Grant,AQB__Gift__c.AQB__Gift,AQB__Gift__c.AQB__MatchingGift,AQB__Gift__c.AQB__Pledge</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment,Pledge,Grant,Grant Payment</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__PledgePayment__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__CAECategory__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC New Commitments This FY</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>AQC_Accounts_with_Gifts_and_Transactions__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <sortColumn>Account.AQB__AGifts__r$Name</sortColumn>
+    <sortOrder>Desc</sortOrder>
+    <timeFrameFilter>
+        <dateColumn>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Date__c</dateColumn>
+        <interval>INTERVAL_CURFY</interval>
+    </timeFrameFilter>
+</Report>

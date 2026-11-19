@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Institutional_Unit__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>The Institutional Unit associated with the Unit Pool.</description>
+    <inlineHelpText>The Institutional Unit associated with the Unit Pool.</inlineHelpText>
+    <label>Institutional Unit</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>Account.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Institutional Unit</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Unit Pools</relationshipLabel>
+    <relationshipName>Unit_Pools</relationshipName>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

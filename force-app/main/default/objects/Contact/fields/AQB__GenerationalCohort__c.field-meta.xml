@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__GenerationalCohort__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Generational Cohort</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Silent Generation</fullName>
+                <default>false</default>
+                <label>Silent Generation (1928-1945)</label>
+            </value>
+            <value>
+                <fullName>Baby Boomers</fullName>
+                <default>false</default>
+                <label>Baby Boomers (1946-1964)</label>
+            </value>
+            <value>
+                <fullName>Generation X</fullName>
+                <default>false</default>
+                <label>Generation X (1965-1980)</label>
+            </value>
+            <value>
+                <fullName>Millennials</fullName>
+                <default>false</default>
+                <label>Millennials (1981-1996)</label>
+            </value>
+            <value>
+                <fullName>Generation Z</fullName>
+                <default>false</default>
+                <label>Generation Z (1997-2012)</label>
+            </value>
+            <value>
+                <fullName>Generation Alpha</fullName>
+                <default>false</default>
+                <label>Generation Alpha (2013-2024)</label>
+            </value>
+            <value>
+                <fullName>Generation Beta</fullName>
+                <default>false</default>
+                <label>Generation Beta (2025-2039)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

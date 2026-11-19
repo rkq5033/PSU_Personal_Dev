@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Unit_Code__c</fullName>
+    <label>Unit Code</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>PSU_Fund_Code__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Abington (ABG)</fullName>
+                <default>false</default>
+                <label>Abington (ABG)</label>
+            </value>
+            <value>
+                <fullName>Agricultural Sciences (AGR)</fullName>
+                <default>false</default>
+                <label>Agricultural Sciences (AGR)</label>
+            </value>
+            <value>
+                <fullName>Altoona (ALT)</fullName>
+                <default>false</default>
+                <label>Altoona (ALT)</label>
+            </value>
+            <value>
+                <fullName>Beaver (BVR)</fullName>
+                <default>false</default>
+                <label>Beaver (BVR)</label>
+            </value>
+            <value>
+                <fullName>Behrend (BRD)</fullName>
+                <default>false</default>
+                <label>Behrend (BRD)</label>
+            </value>
+            <value>
+                <fullName>Brandywine (DEL)</fullName>
+                <default>false</default>
+                <label>Brandywine (DEL)</label>
+            </value>
+            <value>
+                <fullName>Smeal College of Business (BUS)</fullName>
+                <default>false</default>
+                <label>Smeal College of Business (BUS)</label>
+            </value>
+            <value>
+                <fullName>Bellisario College of Communications (COM)</fullName>
+                <default>false</default>
+                <label>Bellisario College of Communications (COM)</label>
+            </value>
+            <value>
+                <fullName>Dickinson Law - Carlisle (DSL)</fullName>
+                <default>false</default>
+                <label>Dickinson Law - Carlisle (DSL)</label>
+            </value>
+            <value>
+                <fullName>Dubois (DUB)</fullName>
+                <default>false</default>
+                <label>Dubois (DUB)</label>
+            </value>
+            <value>
+                <fullName>Earth &amp; Mineral Science (EMS)</fullName>
+                <default>false</default>
+                <label>Earth &amp; Mineral Science (EMS)</label>
+            </value>
+            <value>
+                <fullName>Education (EDU)</fullName>
+                <default>false</default>
+                <label>Education (EDU)</label>
+            </value>
+            <value>
+                <fullName>Educational Equity (EDQ)</fullName>
+                <default>false</default>
+                <label>Educational Equity (EDQ)</label>
+            </value>
+            <value>
+                <fullName>Engineering (ENG)</fullName>
+                <default>false</default>
+                <label>Engineering (ENG)</label>
+            </value>
+            <value>
+                <fullName>Fayette, Eberly Campus (FAY)</fullName>
+                <default>false</default>
+                <label>Fayette, Eberly Campus (FAY)</label>
+            </value>
+            <value>
+                <fullName>Great Valley (GRV)</fullName>
+                <default>false</default>
+                <label>Great Valley (GRV)</label>
+            </value>
+            <value>
+                <fullName>Greater Allegheny (MCK)</fullName>
+                <default>false</default>
+                <label>Greater Allegheny (MCK)</label>
+            </value>
+            <value>
+                <fullName>Harrisburg (CAP)</fullName>
+                <default>false</default>
+                <label>Harrisburg (CAP)</label>
+            </value>
+            <value>
+                <fullName>Hazleton (HAZ)</fullName>
+                <default>false</default>
+                <label>Hazleton (HAZ)</label>
+            </value>
+            <value>
+                <fullName>Health &amp; Human Development (HHD)</fullName>
+                <default>false</default>
+                <label>Health &amp; Human Development (HHD)</label>
+            </value>
+            <value>
+                <fullName>Info Sciences &amp; Technology (IST)</fullName>
+                <default>false</default>
+                <label>Info Sciences &amp; Technology (IST)</label>
+            </value>
+            <value>
+                <fullName>Lehigh Valley (LHV)</fullName>
+                <default>false</default>
+                <label>Lehigh Valley (LHV)</label>
+            </value>
+            <value>
+                <fullName>Liberal Arts (LIB)</fullName>
+                <default>false</default>
+                <label>Liberal Arts (LIB)</label>
+            </value>
+            <value>
+                <fullName>University Libraries (ULI)</fullName>
+                <default>false</default>
+                <label>University Libraries (ULI)</label>
+            </value>
+            <value>
+                <fullName>Mont Alto (MTA)</fullName>
+                <default>false</default>
+                <label>Mont Alto (MTA)</label>
+            </value>
+            <value>
+                <fullName>New Kensington (NKN)</fullName>
+                <default>false</default>
+                <label>New Kensington (NKN)</label>
+            </value>
+            <value>
+                <fullName>Ross &amp; Carol Nese College of Nursing (NUR)</fullName>
+                <default>false</default>
+                <label>Ross &amp; Carol Nese College of Nursing (NUR)</label>
+            </value>
+            <value>
+                <fullName>Online Education (OLE)</fullName>
+                <default>false</default>
+                <label>Online Education (OLE)</label>
+            </value>
+            <value>
+                <fullName>Schreyer Honors College (SCH)</fullName>
+                <default>false</default>
+                <label>Schreyer Honors College (SCH)</label>
+            </value>
+            <value>
+                <fullName>Schuylkill (CAS)</fullName>
+                <default>false</default>
+                <label>Schuylkill (CAS)</label>
+            </value>
+            <value>
+                <fullName>Eberly Science (SCI)</fullName>
+                <default>false</default>
+                <label>Eberly Science (SCI)</label>
+            </value>
+            <value>
+                <fullName>Scranton (WSN)</fullName>
+                <default>false</default>
+                <label>Scranton (WSN)</label>
+            </value>
+            <value>
+                <fullName>Shenango (SGO)</fullName>
+                <default>false</default>
+                <label>Shenango (SGO)</label>
+            </value>
+            <value>
+                <fullName>Undergraduate Education (UGS)</fullName>
+                <default>false</default>
+                <label>Undergraduate Education (UGS)</label>
+            </value>
+            <value>
+                <fullName>Wilkes-Barre (WBR)</fullName>
+                <default>false</default>
+                <label>Wilkes-Barre (WBR)</label>
+            </value>
+            <value>
+                <fullName>York (YRK)</fullName>
+                <default>false</default>
+                <label>York (YRK)</label>
+            </value>
+            <value>
+                <fullName>University Wide (UWD)</fullName>
+                <default>false</default>
+                <label>University Wide (UWD)</label>
+            </value>
+            <value>
+                <fullName>Berks (BRK)</fullName>
+                <default>false</default>
+                <label>Berks (BRK)</label>
+            </value>
+            <value>
+                <fullName>Student Affairs (STU)</fullName>
+                <default>false</default>
+                <label>Student Affairs (STU)</label>
+            </value>
+            <value>
+                <fullName>Medicine (HMC)</fullName>
+                <default>false</default>
+                <label>Medicine (HMC)</label>
+            </value>
+            <value>
+                <fullName>Intercollegiate Athletics (ATH)</fullName>
+                <default>false</default>
+                <label>Intercollegiate Athletics (ATH)</label>
+            </value>
+            <value>
+                <fullName>Penn State Law - Univ Park (PSL)</fullName>
+                <default>false</default>
+                <label>Penn State Law - Univ Park (PSL)</label>
+            </value>
+            <value>
+                <fullName>Outreach (OCE)</fullName>
+                <default>false</default>
+                <label>Outreach (OCE)</label>
+            </value>
+            <value>
+                <fullName>Arts &amp; Architecture (CAA)</fullName>
+                <default>false</default>
+                <label>Arts &amp; Architecture (CAA)</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Penn State Health Lancaster Medical Center (MD)</controllingFieldValue>
+            <controllingFieldValue>Penn State Health Medical Group</controllingFieldValue>
+            <controllingFieldValue>Medicine (CF)</controllingFieldValue>
+            <controllingFieldValue>Penn State Health St. Joseph (MA)</controllingFieldValue>
+            <controllingFieldValue>Penn State Health Hampden Medical Center (MC)</controllingFieldValue>
+            <controllingFieldValue>Penn State Health (PH)</controllingFieldValue>
+            <controllingFieldValue>Hershey Medical Center (XH)</controllingFieldValue>
+            <controllingFieldValue>Penn State Health Holy Spirit (MB)</controllingFieldValue>
+            <valueName>Medicine (HMC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lehigh Valley (C4)</controllingFieldValue>
+            <valueName>Lehigh Valley (LHV)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Liberal Arts (CL)</controllingFieldValue>
+            <valueName>Liberal Arts (LIB)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>University Libraries (LX)</controllingFieldValue>
+            <valueName>University Libraries (ULI)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Mont Alto (BL)</controllingFieldValue>
+            <valueName>Mont Alto (MTA)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Museum of Art (AM)</controllingFieldValue>
+            <controllingFieldValue>Arts &amp; Architecture (CC)</controllingFieldValue>
+            <controllingFieldValue>Festival Theatre (AF)</controllingFieldValue>
+            <controllingFieldValue>University Arts Services (AX)</controllingFieldValue>
+            <valueName>Arts &amp; Architecture (CAA)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Kensington (BN)</controllingFieldValue>
+            <valueName>New Kensington (NKN)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Nittany Lion Fund (IN)</controllingFieldValue>
+            <controllingFieldValue>Intercollegiate Athletics (IX)</controllingFieldValue>
+            <valueName>Intercollegiate Athletics (ATH)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Berks-Lehigh Valley (C2)</controllingFieldValue>
+            <controllingFieldValue>Berks-Lehigh Valley/Berks BG (C3)</controllingFieldValue>
+            <controllingFieldValue>Class Gifts (XC)</controllingFieldValue>
+            <valueName>Berks (BRK)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Nittany Lion Inn (XN)</controllingFieldValue>
+            <controllingFieldValue>Penn College of Technology (XY)</controllingFieldValue>
+            <controllingFieldValue>Computer &amp; Information Systems (XF)</controllingFieldValue>
+            <controllingFieldValue>Development &amp; Alumni Relations (XR)</controllingFieldValue>
+            <controllingFieldValue>Academic Services (XA)</controllingFieldValue>
+            <controllingFieldValue>Airport Operations (XO)</controllingFieldValue>
+            <controllingFieldValue>Physical Plant Operations (XP)</controllingFieldValue>
+            <controllingFieldValue>Intercollege Research Programs (VI)</controllingFieldValue>
+            <controllingFieldValue>Research &amp; Graduate School (VX)</controllingFieldValue>
+            <controllingFieldValue>Schreyer Institute (HI)</controllingFieldValue>
+            <controllingFieldValue>General (BX)</controllingFieldValue>
+            <controllingFieldValue>Penn State Global (XI)</controllingFieldValue>
+            <controllingFieldValue>Graduate School (XG)</controllingFieldValue>
+            <controllingFieldValue>University Wide (XX)</controllingFieldValue>
+            <controllingFieldValue>Graduate School (VG)</controllingFieldValue>
+            <valueName>University Wide (UWD)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ross &amp; Carol Nese College of Nursing (CN)</controllingFieldValue>
+            <valueName>Ross &amp; Carol Nese College of Nursing (NUR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Brandywine (BJ)</controllingFieldValue>
+            <valueName>Brandywine (DEL)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Online Education (TY)</controllingFieldValue>
+            <valueName>Online Education (OLE)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Smeal College of Business (CB)</controllingFieldValue>
+            <valueName>Smeal College of Business (BUS)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Outreach (TX)</controllingFieldValue>
+            <controllingFieldValue>Cable Museum (TC)</controllingFieldValue>
+            <controllingFieldValue>Arboretum (TA)</controllingFieldValue>
+            <controllingFieldValue>WPSU-FM Public Radio (TP)</controllingFieldValue>
+            <controllingFieldValue>WPSU-TV (TW)</controllingFieldValue>
+            <valueName>Outreach (OCE)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Penn State Law - Univ Park (CP)</controllingFieldValue>
+            <controllingFieldValue>School of International Affairs (CK)</controllingFieldValue>
+            <valueName>Penn State Law - Univ Park (PSL)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>College of Communications (DX)</controllingFieldValue>
+            <valueName>Bellisario College of Communications (COM)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dickinson Law - Carlisle (CW)</controllingFieldValue>
+            <valueName>Dickinson Law - Carlisle (DSL)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Abington (CI)</controllingFieldValue>
+            <valueName>Abington (ABG)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Agricultural Sciences (CA)</controllingFieldValue>
+            <valueName>Agricultural Sciences (AGR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Altoona (CJ)</controllingFieldValue>
+            <valueName>Altoona (ALT)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Beaver (BI)</controllingFieldValue>
+            <valueName>Beaver (BVR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Behrend (CG)</controllingFieldValue>
+            <valueName>Behrend (BRD)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Division of Campus Life (XL)</controllingFieldValue>
+            <controllingFieldValue>Division of Counseling &amp; Health (XE)</controllingFieldValue>
+            <controllingFieldValue>Student Affairs (XT)</controllingFieldValue>
+            <controllingFieldValue>Summer Session (XS)</controllingFieldValue>
+            <valueName>Student Affairs (STU)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Schreyer Honors College (HH)</controllingFieldValue>
+            <valueName>Schreyer Honors College (SCH)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dubois (BD)</controllingFieldValue>
+            <valueName>Dubois (DUB)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Schuylkill (C7)</controllingFieldValue>
+            <valueName>Schuylkill (CAS)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Earth &amp; Mineral Science (CM)</controllingFieldValue>
+            <valueName>Earth &amp; Mineral Science (EMS)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Science (CS)</controllingFieldValue>
+            <valueName>Eberly Science (SCI)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Education (CE)</controllingFieldValue>
+            <valueName>Education (EDU)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scranton (BS)</controllingFieldValue>
+            <valueName>Scranton (WSN)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Educational Equity (XQ)</controllingFieldValue>
+            <valueName>Educational Equity (EDQ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Shenango (BQ)</controllingFieldValue>
+            <valueName>Shenango (SGO)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering (CD)</controllingFieldValue>
+            <valueName>Engineering (ENG)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fayette (BF)</controllingFieldValue>
+            <valueName>Fayette, Eberly Campus (FAY)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Undergraduate Education (XU)</controllingFieldValue>
+            <valueName>Undergraduate Education (UGS)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wilkes-Barre (BW)</controllingFieldValue>
+            <valueName>Wilkes-Barre (WBR)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Great Valley (VV)</controllingFieldValue>
+            <valueName>Great Valley (GRV)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Greater Allegheny (BM)</controllingFieldValue>
+            <valueName>Greater Allegheny (MCK)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>York (BY)</controllingFieldValue>
+            <valueName>York (YRK)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Harrisburg (C6)</controllingFieldValue>
+            <valueName>Harrisburg (CAP)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hazleton (BH)</controllingFieldValue>
+            <valueName>Hazleton (HAZ)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Health and Human Development (CH)</controllingFieldValue>
+            <valueName>Health &amp; Human Development (HHD)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Info Sciences &amp; Technology (CT)</controllingFieldValue>
+            <valueName>Info Sciences &amp; Technology (IST)</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

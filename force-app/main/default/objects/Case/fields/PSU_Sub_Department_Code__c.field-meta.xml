@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Sub_Department_Code__c</fullName>
+    <label>Sub-Department Code</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>PSU_Department_Code__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>PSU_Sub_Department_Code</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Otolaryngology</controllingFieldValue>
+            <controllingFieldValue>Professorship or Chair</controllingFieldValue>
+            <controllingFieldValue>Biochemistry and Molecular Biology</controllingFieldValue>
+            <valueName>Surgery</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pediatrics</controllingFieldValue>
+            <valueName>Center for Protection</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pediatrics</controllingFieldValue>
+            <valueName>Hummingbird</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Professorship or Chair</controllingFieldValue>
+            <valueName>Anesthesiology</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Professorship or Chair</controllingFieldValue>
+            <valueName>Cellular and Molecular Physiology</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Professorship or Chair</controllingFieldValue>
+            <controllingFieldValue>Human Structure</controllingFieldValue>
+            <valueName>Humanities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Professorship or Chair</controllingFieldValue>
+            <controllingFieldValue>Heart and Vascular Institute</controllingFieldValue>
+            <valueName>Medicine</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Professorship or Chair</controllingFieldValue>
+            <valueName>Orthopaedics and Rehabilitation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Professorship or Chair</controllingFieldValue>
+            <valueName>Otolaryngology</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Professorship or Chair</controllingFieldValue>
+            <controllingFieldValue>Four Diamonds</controllingFieldValue>
+            <controllingFieldValue>Central Plant</controllingFieldValue>
+            <controllingFieldValue>Childrens Miracle Network</controllingFieldValue>
+            <controllingFieldValue>Land and Buildings</controllingFieldValue>
+            <valueName>Pediatrics</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scholarship</controllingFieldValue>
+            <valueName>Emergency Medicine</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Scholarship</controllingFieldValue>
+            <valueName>Orthopaedic</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Student Affairs</controllingFieldValue>
+            <valueName>Family and Community Medicine</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Student Affairs</controllingFieldValue>
+            <valueName>Global Health</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Student Affairs</controllingFieldValue>
+            <controllingFieldValue>Medical Education</controllingFieldValue>
+            <valueName>Scholarship</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dermatology</controllingFieldValue>
+            <valueName>Dermatology Residents</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Surgery</controllingFieldValue>
+            <valueName>Heart and Vascular Institute</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Surgery</controllingFieldValue>
+            <controllingFieldValue>Medicine</controllingFieldValue>
+            <valueName>Kadry</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Surgery</controllingFieldValue>
+            <valueName>Plastic Surgery</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Surgery</controllingFieldValue>
+            <valueName>Trauma Center</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Surgery</controllingFieldValue>
+            <valueName>Urology</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Development Alumni Relations</controllingFieldValue>
+            <valueName>Assoc of Faculty Friends</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Development Alumni Relations</controllingFieldValue>
+            <valueName>Gift in Kind</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cancer Institute</controllingFieldValue>
+            <valueName>Care Center</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cancer Institute</controllingFieldValue>
+            <valueName>Dr Eyster</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cancer Institute</controllingFieldValue>
+            <valueName>Gittlen</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Humanities</controllingFieldValue>
+            <valueName>Kienle</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Medicine</controllingFieldValue>
+            <valueName>Diabetes Center</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Medicine</controllingFieldValue>
+            <valueName>Endocrinology</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Medicine</controllingFieldValue>
+            <valueName>Rheumatology</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Microbiology and Immunology</controllingFieldValue>
+            <valueName>Micro Meyers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Neurosurgery</controllingFieldValue>
+            <valueName>Cancer</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

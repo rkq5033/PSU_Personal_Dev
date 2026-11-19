@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>AQB__UtilityLog__c.AQB__UtilityName__c</field>
+    </columns>
+    <columns>
+        <field>AQB__UtilityLog__c.AQB__Details__c</field>
+    </columns>
+    <columns>
+        <field>AQB__UtilityLog__c.AQB__StartDateTime__c</field>
+    </columns>
+    <columns>
+        <field>AQB__UtilityLog__c.AQB__FinishDateTime__c</field>
+    </columns>
+    <columns>
+        <field>AQB__UtilityLog__c.AQB__Status__c</field>
+    </columns>
+    <filter>
+        <criteriaItems>
+            <column>AQB__UtilityLog__c.AQB__Status__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Failed</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>AQC Utility Log</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$AQB__UtilityLog__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__UtilityLog__c.AQB__FinishDateTime__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

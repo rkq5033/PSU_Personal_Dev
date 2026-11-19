@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Master_Research_Agreement__c</fullName>
+    <formula>Account.PSU_MRA_Selector__c = TRUE</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>When selected, indicates that the Account associated with this opportunity, has a MRA.</inlineHelpText>
+    <label>Master Research Agreement</label>
+    <type>Checkbox</type>
+</CustomField>

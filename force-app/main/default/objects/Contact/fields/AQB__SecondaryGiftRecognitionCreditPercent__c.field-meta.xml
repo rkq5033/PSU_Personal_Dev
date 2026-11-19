@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__SecondaryGiftRecognitionCreditPercent__c</fullName>
+    <defaultValue>0</defaultValue>
+    <deprecated>false</deprecated>
+    <description>The default percentage used to credit a contact with the gift recognition credit, based on the amount of a gift.  This percentage ties back to the gift recognition object and represents the amount that the contact should get for reporting recognition.</description>
+    <inlineHelpText>The default percentage used to credit a contact with a  gift recognition credit ,based on the amount of a gift.</inlineHelpText>
+    <label>Gift Recognition Credit %</label>
+    <precision>5</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Percent</type>
+</CustomField>

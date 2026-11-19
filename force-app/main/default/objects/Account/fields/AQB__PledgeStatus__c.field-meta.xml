@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__PledgeStatus__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Displays a fist for no pledge balance, one thumb up for a pledge due in the future, one thumb down for a pledge less than 30 days overdue, two thumbs down for a pledge 30 to 60 days overdue, and three thumbs down for a pledge more than 60 days overdue.</description>
+    <externalId>false</externalId>
+    <formula>IF( AQB__OldestPledgePaymentDueDate__c &lt; TODAY()-60,
+IMAGE(&quot;/resource/AQB__ThreeThumbsDown&quot;,&quot;&quot;),
+IF( AQB__OldestPledgePaymentDueDate__c &lt; TODAY()-30,
+IMAGE(&quot;/resource/AQB__TwoThumbsDown&quot;,&quot;&quot;),
+IF(AQB__OldestPledgePaymentDueDate__c &lt; TODAY(),
+IMAGE(&quot;/resource/AQB__GraphicsPack/32/fatcow/farmfresh/thumb_down.png&quot;,&quot;&quot;),
+IF(AQB__OldestPledgePaymentDueDate__c = null, IMAGE(&quot;/resource/AQB__GraphicsPack/32/fatcow/farmfresh/thumb_up.png&quot;,&quot;&quot;),
+IMAGE(&quot;/resource/AQB__Fist&quot;,&quot;&quot;)))))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Displays a fist for no pledge balance, one thumb up for a pledge due in the future, one thumb down for a pledge less than 30 days overdue, two thumbs down for a pledge 30 to 60 days overdue, and three thumbs down for a pledge more than 60 days overdue.</inlineHelpText>
+    <label>Pledge Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

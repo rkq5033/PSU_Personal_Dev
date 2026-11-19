@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Gift__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Gift__c$RecordType</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Gift__c$AQB__TotalGift__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Gift__c$AQB__Date__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Gift__c$AQB__CreditedOpportunity__c</field>
+    </columns>
+    <crossFilters>
+        <operation>without</operation>
+        <primaryTableColumn>AQB__Gift__c$Id</primaryTableColumn>
+        <relatedTable>AQB__Transaction__c</relatedTable>
+        <relatedTableJoinColumn>AQB__Gift__c</relatedTableJoinColumn>
+    </crossFilters>
+    <description>Report Type: AQC Gifts and Accounts
+Relevant To: Gift/Pledge, Transactions
+List of recent Annual Fund gifts made by accounts marked as Top Prospects.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__Gift__c$AQB__Date__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>THIS_FISCAL_YEAR</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Gift__c$AQB__Date__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>LAST_N_DAYS:30</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Gift__c.AQB__Accounts__r$AQB__ProspectStatus__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>Top Prospect</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Gift__c.AQB__Accounts__r$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Recent Top Prospects AF Gifts</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Gifts_and_Accounts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Gift__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

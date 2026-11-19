@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>When Contact is added to Do Not Contact campaign, the Contact is updated to Do Not Contact.</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU Campaign Member Add Do Not Contact Campaign {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Campaign Member After Save Flag Do Not Contact</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <description>When Contact is added to the Do Not Contact campaign, update the Contact boolean to Do Not Contact</description>
+        <name>Update_Contact_to_Do_Not_Contact</name>
+        <label>Update Contact to Do Not Contact</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>AQB__DoNotContact__c</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.Contact</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Contact_to_Do_Not_Contact</targetReference>
+        </connector>
+        <filterFormula>AND(
+{!$Record.Campaign.Name} = &apos;Do Not Contact&apos;,
+{!$Record.Campaign.RecordType.DeveloperName} = &apos;ContactPreferenceList&apos;)</filterFormula>
+        <object>CampaignMember</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Total_of_Pre_Batch_Gift_Items__c</fullName>
+    <description>Sums the Total Amount field for each Pre-Batch Gift Item related to this Case.</description>
+    <inlineHelpText>Sums the Total Amount field for each Pre-Batch Gift Item related to this Case.</inlineHelpText>
+    <label>Total of Pre-Batch Gift Items</label>
+    <summarizedField>PSU_Pre_Batch_Gift_Item__c.PSU_Total_Amount__c</summarizedField>
+    <summaryForeignKey>PSU_Pre_Batch_Gift_Item__c.PSU_Gift_Submission_Form_Case__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

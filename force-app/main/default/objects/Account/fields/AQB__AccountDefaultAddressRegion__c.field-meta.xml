@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountDefaultAddressRegion__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Permanent Address Region</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Region One</fullName>
+                <default>false</default>
+                <label>Region One</label>
+            </value>
+            <value>
+                <fullName>Region Two</fullName>
+                <default>false</default>
+                <label>Region Two</label>
+            </value>
+            <value>
+                <fullName>Region Three</fullName>
+                <default>false</default>
+                <label>Region Three</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

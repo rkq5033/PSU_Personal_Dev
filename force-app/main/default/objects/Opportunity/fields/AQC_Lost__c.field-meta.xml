@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQC_Lost__c</fullName>
+    <formula>and(IsClosed=true,
+IsWon=false)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>If checked, the Opportunity is Lost.</inlineHelpText>
+    <label>Lost</label>
+    <type>Checkbox</type>
+</CustomField>

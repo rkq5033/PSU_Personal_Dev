@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountDefaultInstitutionalArea2__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Institutional Area 2 that is associated with permanent address for this Account.</description>
+    <inlineHelpText>The Institutional Area 2 that is associated with permanent address for this Account.</inlineHelpText>
+    <label>Permanent Address Institutional Area 2</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AQB__InstitutionalArea</valueSetName>
+    </valueSet>
+</CustomField>

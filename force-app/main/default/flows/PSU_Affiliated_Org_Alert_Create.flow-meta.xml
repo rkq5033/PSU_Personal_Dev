@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <environments>Default</environments>
+    <interviewLabel>PSU Affiliated Org Alert Create {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Affiliated Org Alert Create</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_Alert_on_Affiliated_Org_Account</name>
+        <label>Create Alert on Affiliated Org Account</label>
+        <locationX>176</locationX>
+        <locationY>323</locationY>
+        <inputAssignments>
+            <field>AQB__Account__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__AlertText__c</field>
+            <value>
+                <stringValue>ALERT - NO GIFTS or Transactions should be placed on this record, as it operates under the University TaxID</stringValue>
+            </value>
+        </inputAssignments>
+        <object>AQB__Alert__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Create_Alert_on_Affiliated_Org_Account</targetReference>
+        </connector>
+        <filterLogic>1 AND (2 OR 3 OR 4 OR 5 OR 6 OR 7)</filterLogic>
+        <filters>
+            <field>AQB__RecordTypeDeveloperName__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>AffiliatedOrganization</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__AccountType__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Alumni Groups</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__AccountType__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Student Organization</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__AccountType__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Institutional Boards and Committees</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__AccountType__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Campaign Committee</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__SecondaryTypes__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Affiliate Program Group</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__SecondaryTypes__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Alumni Society</stringValue>
+            </value>
+        </filters>
+        <object>Account</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Account$Name</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Amount__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r$Name</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__MatchingGift__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Batch__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__GiftExternalID__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__ChartofAccounts__c.Id</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__ChartofAccounts__c.Name</field>
+    </columns>
+    <description>Test all gift report</description>
+    <format>Tabular</format>
+    <name>All Gifts</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQB__AQ_Accounts_with_Gifts_and_Transactions__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Account$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

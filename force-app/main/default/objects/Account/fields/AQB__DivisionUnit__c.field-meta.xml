@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__DivisionUnit__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>The Division or Unit that manages this Affiliated Organization</inlineHelpText>
+    <label>Division/Unit</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>AQB__DivisionUnit</valueSetName>
+    </valueSet>
+</CustomField>

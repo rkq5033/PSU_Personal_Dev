@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_VSE_Endowment_Restrictions__c</fullName>
+    <label>VSE Endowment Restrictions</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>PSU_VSE_Use_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>PSU_VSE_Endowment_Restrictions</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>1 - Property, Buildings, and Equipment</controllingFieldValue>
+            <controllingFieldValue>2 - Endowment Unrestricted</controllingFieldValue>
+            <controllingFieldValue>4 - Loan Funds</controllingFieldValue>
+            <controllingFieldValue>1. Unrestricted</controllingFieldValue>
+            <controllingFieldValue>2. Restricted Academic Divisions</controllingFieldValue>
+            <controllingFieldValue>3. Faculty &amp; Staff Compensation</controllingFieldValue>
+            <controllingFieldValue>4. Research</controllingFieldValue>
+            <controllingFieldValue>5. Public Service &amp; Extension</controllingFieldValue>
+            <controllingFieldValue>6. Library</controllingFieldValue>
+            <controllingFieldValue>7. Operations &amp; Maintenance Physical Plant</controllingFieldValue>
+            <controllingFieldValue>8. Student Financial Aid</controllingFieldValue>
+            <controllingFieldValue>9. Athletics</controllingFieldValue>
+            <controllingFieldValue>10. Other Restricted</controllingFieldValue>
+            <valueName>--None--</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>1 - Property, Buildings, and Equipment</controllingFieldValue>
+            <controllingFieldValue>2 - Endowment Unrestricted</controllingFieldValue>
+            <controllingFieldValue>4 - Loan Funds</controllingFieldValue>
+            <controllingFieldValue>1. Unrestricted</controllingFieldValue>
+            <controllingFieldValue>2. Restricted Academic Divisions</controllingFieldValue>
+            <controllingFieldValue>3. Faculty &amp; Staff Compensation</controllingFieldValue>
+            <controllingFieldValue>4. Research</controllingFieldValue>
+            <controllingFieldValue>5. Public Service &amp; Extension</controllingFieldValue>
+            <controllingFieldValue>6. Library</controllingFieldValue>
+            <controllingFieldValue>7. Operations &amp; Maintenance Physical Plant</controllingFieldValue>
+            <controllingFieldValue>8. Student Financial Aid</controllingFieldValue>
+            <controllingFieldValue>9. Athletics</controllingFieldValue>
+            <controllingFieldValue>10. Other Restricted</controllingFieldValue>
+            <valueName>No</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>1 - Property, Buildings, and Equipment</controllingFieldValue>
+            <controllingFieldValue>2 - Endowment Unrestricted</controllingFieldValue>
+            <controllingFieldValue>4 - Loan Funds</controllingFieldValue>
+            <controllingFieldValue>1. Unrestricted</controllingFieldValue>
+            <controllingFieldValue>2. Restricted Academic Divisions</controllingFieldValue>
+            <controllingFieldValue>3. Faculty &amp; Staff Compensation</controllingFieldValue>
+            <controllingFieldValue>4. Research</controllingFieldValue>
+            <controllingFieldValue>5. Public Service &amp; Extension</controllingFieldValue>
+            <controllingFieldValue>6. Library</controllingFieldValue>
+            <controllingFieldValue>7. Operations &amp; Maintenance Physical Plant</controllingFieldValue>
+            <controllingFieldValue>8. Student Financial Aid</controllingFieldValue>
+            <controllingFieldValue>9. Athletics</controllingFieldValue>
+            <controllingFieldValue>10. Other Restricted</controllingFieldValue>
+            <valueName>Yes</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>1. Academic Divisions</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>2. Faculty and Staff Compensation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>3. Research</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>4. Public Service and Extension</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>5. Library</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>6. Operation and Maintenance Plant</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>7. Student Financial Aid</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>8. Athletics</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>3 - Endowment Restricted</controllingFieldValue>
+            <valueName>9. Other</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

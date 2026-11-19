@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__ShippingAddressNCOAUpdateResult__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Summary of the NOCA update check: Match, No Match, Foreign Move, Moved Left No Address, or Box Closed.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Summary of the NOCA update check: Match, No Match, Foreign Move, Moved Left No Address, or Box Closed.</inlineHelpText>
+    <label>Match Gift Addr NCOA Last Check Result</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

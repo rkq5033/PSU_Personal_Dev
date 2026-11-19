@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__PermanentAddressResidentialInidicator__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Indicates whether an address is residential (R) or business (B).</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Indicates whether an address is residential (R) or business (B).</inlineHelpText>
+    <label>Permanent Address Residential Indicator</label>
+    <length>1</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

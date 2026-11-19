@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Greeting__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <inlineHelpText>The Greeting is automated from Primary/Secondary Contact and the LL - Salutations. If there is more than one Contact for the Account, then Primary will always be listed first. If there is no LL - Salutation, then the salutation will be stripped and First Names used in its place.</inlineHelpText>
+    <label>Greeting</label>
+    <length>200</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Account.AQB__FirstGiftPledge__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Account.AQB__FirstGiftPledgeAmount__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__FirstGiftPledgeDate__c</field>
+    </columns>
+    <crossFilters>
+        <criteriaItems>
+            <column>AQB__Type__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment,Soft Credit</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Voided__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>RecordType</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>notEqual</operator>
+            <value>AQB__Transaction__c.AQB__Pledge</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__DonorDate__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>THIS_FISCAL_YEAR</value>
+        </criteriaItems>
+        <operation>with</operation>
+        <primaryTableColumn>ACCOUNT_ID</primaryTableColumn>
+        <relatedTable>AQB__Transaction__c</relatedTable>
+        <relatedTableJoinColumn>AQB__Account__c</relatedTableJoinColumn>
+    </crossFilters>
+    <crossFilters>
+        <criteriaItems>
+            <column>AQB__Type__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment,Soft Credit</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__Voided__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>RecordType</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>notEqual</operator>
+            <value>AQB__Transaction__c.AQB__Pledge</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__DonorDate__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>lessThan</operator>
+            <value>THIS_FISCAL_YEAR</value>
+        </criteriaItems>
+        <operation>without</operation>
+        <primaryTableColumn>ACCOUNT_ID</primaryTableColumn>
+        <relatedTable>AQB__Transaction__c</relatedTable>
+        <relatedTableJoinColumn>AQB__Account__c</relatedTableJoinColumn>
+    </crossFilters>
+    <description>Report Type: Accounts
+Relevant To: Gift/Pledge, Transactions
+List of new donors to the annual fund.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>ACCOUNT.NAME</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Annual Fund New Donor Report</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AccountList</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Account.AQB__FirstGiftPledgeDate__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountDefaultCountry__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Country for Account Default Address.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Country for Account Default Address.</inlineHelpText>
+    <label>Permanent Address Country</label>
+    <length>100</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

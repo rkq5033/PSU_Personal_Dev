@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Batch__c$Owner</field>
+    </columns>
+    <columns>
+        <field>AQB__Batch__c$AQB__CloseDate__c</field>
+    </columns>
+    <description>Report Type: Batches with Batch Items&amp;Batch Item Transactions
+Relevant To: Gift Processing
+Batches approved but not closed.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__Batch__c$RecordType</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>AQB__Batch__c.AQB__OpenBatch</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Batch__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Batches Approved &amp; Not Closed</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQB__Batches_with_Batch_Items_Batch_Item_Transactions__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Batch__c$AQB__BatchDate__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

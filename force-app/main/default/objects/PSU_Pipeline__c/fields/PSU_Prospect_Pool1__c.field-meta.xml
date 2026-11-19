@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Prospect_Pool1__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Prospect Pool for this Pipeline record</description>
+    <inlineHelpText>Prospect Pool for this Pipeline record</inlineHelpText>
+    <label>Prospect Pool</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Pipelines2</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

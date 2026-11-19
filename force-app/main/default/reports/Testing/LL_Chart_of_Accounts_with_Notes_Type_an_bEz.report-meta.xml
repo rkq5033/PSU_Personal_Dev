@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>FK_NAME</field>
+    </columns>
+    <columns>
+        <field>AQB__NotesAndComments__c.AQB__Type__c</field>
+    </columns>
+    <columns>
+        <field>AQB__NotesAndComments__c.AQB__Subtype__c</field>
+    </columns>
+    <columns>
+        <field>CUST_LAST_UPDATE_NAME</field>
+    </columns>
+    <columns>
+        <field>CUST_CREATED_DATE</field>
+    </columns>
+    <columns>
+        <field>AQB__NotesAndComments__c.AQB__DateOfPublication__c</field>
+    </columns>
+    <columns>
+        <field>AQB__NotesAndComments__c.PSU_Notes__c</field>
+    </columns>
+    <description>This report was created for testers to verify LL- Chart of Accounts notes Type and Subtype.</description>
+    <format>Tabular</format>
+    <name>LL- Chart of Accounts with Notes Type an</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$AQB__NotesAndComments__c@AQB__NotesAndComments__c.AQB__LLChartofAccountsId__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <sortColumn>AQB__NotesAndComments__c.AQB__DateOfPublication__c</sortColumn>
+    <sortOrder>Desc</sortOrder>
+    <timeFrameFilter>
+        <dateColumn>AQB__NotesAndComments__c.AQB__DateOfPublication__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

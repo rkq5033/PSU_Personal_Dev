@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__CapacitySource__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Capacity Source</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Screening</fullName>
+                <default>false</default>
+                <label>Screening</label>
+            </value>
+            <value>
+                <fullName>Wealth Engine</fullName>
+                <default>false</default>
+                <label>Wealth Engine</label>
+            </value>
+            <value>
+                <fullName>DonorSearch</fullName>
+                <default>false</default>
+                <label>DonorSearch</label>
+            </value>
+            <value>
+                <fullName>P!N</fullName>
+                <default>false</default>
+                <label>P!N</label>
+            </value>
+            <value>
+                <fullName>Hershey</fullName>
+                <default>false</default>
+                <label>Hershey</label>
+            </value>
+            <value>
+                <fullName>Alumni</fullName>
+                <default>false</default>
+                <label>Alumni</label>
+            </value>
+            <value>
+                <fullName>CDA Investnet</fullName>
+                <default>false</default>
+                <label>CDA Investnet</label>
+            </value>
+            <value>
+                <fullName>Hershey Medical - Donorscape</fullName>
+                <default>false</default>
+                <label>Hershey Medical - Donorscape</label>
+            </value>
+            <value>
+                <fullName>Donorscape</fullName>
+                <default>false</default>
+                <label>Donorscape</label>
+            </value>
+            <value>
+                <fullName>Development</fullName>
+                <default>false</default>
+                <label>Development</label>
+            </value>
+            <value>
+                <fullName>Peer Rating &amp; Screening</fullName>
+                <default>false</default>
+                <label>Peer Rating &amp; Screening</label>
+            </value>
+            <value>
+                <fullName>CDA Investnet Soft Match</fullName>
+                <default>false</default>
+                <label>CDA Investnet Soft Match</label>
+            </value>
+            <value>
+                <fullName>Predictive Modeling</fullName>
+                <default>false</default>
+                <label>Predictive Modeling</label>
+            </value>
+            <value>
+                <fullName>Target Analysis</fullName>
+                <default>false</default>
+                <label>Target Analysis</label>
+            </value>
+            <value>
+                <fullName>Alumni Directory</fullName>
+                <default>false</default>
+                <label>Alumni Directory</label>
+            </value>
+            <value>
+                <fullName>Grenzebach</fullName>
+                <default>false</default>
+                <label>Grenzebach</label>
+            </value>
+            <value>
+                <fullName>1992 Prospect Power</fullName>
+                <default>false</default>
+                <label>1992 Prospect Power</label>
+            </value>
+            <value>
+                <fullName>Research</fullName>
+                <default>false</default>
+                <label>Research</label>
+            </value>
+            <value>
+                <fullName>CDA Investnet Hard Match</fullName>
+                <default>false</default>
+                <label>CDA Investnet Hard Match</label>
+            </value>
+            <value>
+                <fullName>Pipeline Survey</fullName>
+                <default>false</default>
+                <label>Pipeline Survey</label>
+            </value>
+            <value>
+                <fullName>International records Append - Experian</fullName>
+                <default>false</default>
+                <label>International records Append - Experian</label>
+            </value>
+            <value>
+                <fullName>Department Chair</fullName>
+                <default>false</default>
+                <label>Department Chair</label>
+            </value>
+            <value>
+                <fullName>College of Medicine</fullName>
+                <default>false</default>
+                <label>College of Medicine</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

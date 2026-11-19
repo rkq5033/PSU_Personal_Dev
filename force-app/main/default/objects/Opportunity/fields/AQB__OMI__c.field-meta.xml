@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__OMI__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Opportunity Management Index (OMI) is a visual indicator of progress of the Opportunity toward funding, based on the number of stars.  It is based on the Date, the Probability, the amount of time in the current Stage, and the last and next Activity.</description>
+    <externalId>false</externalId>
+    <formula>IF( TEXT(StageName) = &quot;Closed Won&quot;,&quot;Closed Won&quot;,IF(TEXT(StageName) = &quot;Closed Lost&quot;, &quot;Closed Lost&quot;,
+IMAGE(CASE(  AQB__OpportunityManagementIndex__c  ,
+0,&quot;/img/samples/stars_000.gif&quot;,
+1,&quot;/img/samples/stars_100.gif&quot;,
+2, &quot;/img/samples/stars_200.gif&quot;,
+3, &quot;/img/samples/stars_300.gif&quot;,
+4, &quot;/img/samples/stars_400.gif&quot;,
+5, &quot;/img/samples/stars_500.gif&quot;,
+&quot;/img/samples/stars_000.gif&quot;),
+&quot;&quot;)))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The Opportunity Management Index (OMI) is a visual indicator of progress of the Opportunity toward funding, based on the number of stars.  It is based on the Date, the Probability, the amount of time in the current Stage, and the last and next Activity.</inlineHelpText>
+    <label>OMI</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

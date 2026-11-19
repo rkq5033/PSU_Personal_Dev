@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Must_Check_Backup_Added_Checkbox</fullName>
+    <active>false</active>
+    <description>The Backup Added Checkbox must be selected in order to be updated to Submitted.</description>
+    <errorConditionFormula>AND(
+RecordType.Name == &apos;LOI&apos;,
+    NOT( PSU_Backup_Added__c ),
+    1 = CASE(
+        TEXT(StageName),
+        &quot;Submitted&quot;, 1,
+        &quot;Closed - Invited to Submit Gift/Pledge Opportunity&quot;, 1,
+        &quot;Closed - LOI Resulted in Gift/Pledge&quot;,1,
+        &quot;Closed - Unsuccessful&quot;,1,
+        0
+    )
+)</errorConditionFormula>
+    <errorMessage>Backup Added? is required.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Financial_Document__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Enter the Financial Document Number that includes the deposit for the gift(s) you are entering. All gifts must be deposited to the Gifts Fund (see below account information).</description>
+    <inlineHelpText>Enter the Financial Document Number that includes the deposit for the gift(s) you are entering. All gifts must be deposited to the Gifts Fund (see below account information).</inlineHelpText>
+    <label>Financial Document</label>
+    <referenceTo>PSU_Financial_Document__c</referenceTo>
+    <relationshipLabel>Cases</relationshipLabel>
+    <relationshipName>Cases</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

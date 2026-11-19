@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__MostRecentPledgePaymentRecordType__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Record Type of the Most Recent Pledge Payment.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The Record Type of the Most Recent Pledge Payment.</inlineHelpText>
+    <label>Most Recent Pledge Payment Record Type</label>
+    <length>30</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Adult_Learner__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>When checked, this indicates that the student is returning to school after at least 4 years removed from high school or after a significant break in their education (as defined by PSU).</description>
+    <inlineHelpText>When checked, this indicates that the student is returning to school after at least 4 years removed from high school or after a significant break in their education (as defined by PSU).</inlineHelpText>
+    <label>Adult Learner</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

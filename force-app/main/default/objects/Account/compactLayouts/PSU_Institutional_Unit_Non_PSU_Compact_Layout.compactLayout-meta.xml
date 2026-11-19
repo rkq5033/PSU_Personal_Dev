@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Institutional_Unit_Non_PSU_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>PSU_Account_Number__c</fields>
+    <fields>BillingAddress</fields>
+    <fields>RecordTypeId</fields>
+    <fields>AQB__AccountType__c</fields>
+    <label>PSU Institutional Unit – Non-PSU Compact Layout</label>
+</CompactLayout>

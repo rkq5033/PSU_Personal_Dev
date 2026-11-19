@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__ActivityReport__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__Account__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__Purpose__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__Description__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__Date__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$Owner</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__ActivityReport__c$AQB__EssentialMove__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__ReportStatus__c</field>
+    </columns>
+    <columns>
+        <field>AQB__ActivityReport__c$AQB__Status__c</field>
+    </columns>
+    <crossFilters>
+        <operation>with</operation>
+        <primaryTableColumn>AQB__ActivityReport__c$Id</primaryTableColumn>
+        <relatedTable>AQB__ActivityReportParticipant__c</relatedTable>
+        <relatedTableJoinColumn>AQB__ActivityReport__c</relatedTableJoinColumn>
+    </crossFilters>
+    <description>Report Type: AQC Activity Reports with Users
+Relevant To: Prospect Management
+My Activity Reports entered in the last 90 days.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__ActivityReport__c.AQB__Activity_Report_Participants__r$AQB__User__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC My Recent Activity Reports</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Activity_Reports_with_Users__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__ActivityReport__c$AQB__Date__c</dateColumn>
+        <interval>INTERVAL_LAST90</interval>
+    </timeFrameFilter>
+</Report>

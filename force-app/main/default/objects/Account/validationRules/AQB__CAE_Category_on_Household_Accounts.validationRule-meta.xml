@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__CAE_Category_on_Household_Accounts</fullName>
+    <active>false</active>
+    <description>If the Account has a Primary Contact and the Primary Contact has a valid CAE Category then the Account must have the same CAE Category as the Primary Contact.</description>
+    <errorConditionFormula>AND($RecordType.Name=&quot;Household&quot;, NOT(ISBLANK(AQB__PrimaryContact__c)),
+NOT(ISBLANK(TEXT(AQB__PrimaryContact__r.AQB__CAECategory__c))),
+TEXT(AQB__PrimaryContact__r.AQB__CAECategory__c) &lt;&gt; TEXT(AQB__CAECategory__c)
+)</errorConditionFormula>
+    <errorMessage>On Household Accounts the CAE Category must equal the CAE Category of the Primary Contact.</errorMessage>
+</ValidationRule>

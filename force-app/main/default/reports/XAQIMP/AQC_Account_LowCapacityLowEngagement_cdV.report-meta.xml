@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Contact.AQB__Full_Name__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__IsPrimaryContact__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Capacity__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__TotalEngagementScore__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__ProspectManager__c</field>
+    </columns>
+    <description>Report Type: Contacts&amp;Accounts
+Relevant To: Prospect Management
+Identifies Accounts with low Capacity and contacts with low Total Engagement Score(s) for use in the dashboard.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>ACCOUNT.NAME</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Accounts: Capacity and Engagement</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>ContactList</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <sortColumn>Account.AQB__Capacity__c</sortColumn>
+    <sortOrder>Desc</sortOrder>
+    <timeFrameFilter>
+        <dateColumn>CREATED_DATE</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Mini_THON__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether this is a Mini-THON Opportunity.</description>
+    <inlineHelpText>Indicates whether this is a Mini-THON Opportunity.</inlineHelpText>
+    <label>Mini THON</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

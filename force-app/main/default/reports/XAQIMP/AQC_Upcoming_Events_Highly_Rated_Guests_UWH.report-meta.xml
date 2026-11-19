@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <chart>
+        <backgroundColor1>#FFFFFF</backgroundColor1>
+        <backgroundColor2>#FFFFFF</backgroundColor2>
+        <backgroundFadeDir>Diagonal</backgroundFadeDir>
+        <chartSummaries>
+            <axisBinding>y</axisBinding>
+            <column>RowCount</column>
+        </chartSummaries>
+        <chartType>VerticalColumn</chartType>
+        <enableHoverLabels>false</enableHoverLabels>
+        <expandOthers>true</expandOthers>
+        <groupingColumn>AQB__Event__c$Name</groupingColumn>
+        <location>CHART_BOTTOM</location>
+        <showAxisLabels>true</showAxisLabels>
+        <showPercentage>false</showPercentage>
+        <showTotal>false</showTotal>
+        <showValues>true</showValues>
+        <size>Medium</size>
+        <summaryAxisRange>Auto</summaryAxisRange>
+        <textColor>#000000</textColor>
+        <textSize>12</textSize>
+        <titleColor>#000000</titleColor>
+        <titleSize>18</titleSize>
+    </chart>
+    <columns>
+        <field>AQB__Event__c.AQB__Registratons__r.AQB__EventAttendance__r$AQB__Contact__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Event__c.AQB__Registratons__r.AQB__EventAttendance__r$AQB__Contact__c.Account.AQB__Capacity__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Event__c.AQB__Registratons__r.AQB__EventAttendance__r$AQB__Contact__c.Account.AQB__ProspectManager__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Event__c.AQB__Registratons__r.AQB__EventAttendance__r$AQB__Contact__c.Account.AQB__Readiness__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Event__c.AQB__Registratons__r.AQB__EventAttendance__r$AQB__Contact__c.Email</field>
+    </columns>
+    <columns>
+        <field>AQB__Event__c.AQB__Registratons__r.AQB__EventAttendance__r$AQB__Contact__c.Phone</field>
+    </columns>
+    <description>Report Type: AQC Events
+Relevant To: Volunteer&amp;Engagement
+Highly rated guests registered to attend upcoming events.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__Event__c.AQB__Registratons__r.AQB__EventAttendance__r$AQB__Contact__c.Account.AQB__Capacity__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>&quot;AAA - $20,000,000 +&quot;,&quot;AA - $5,000,000 +&quot;,&quot;A - $1,000,000 +&quot;,&quot;B - $500,000 to $999,999&quot;,&quot;C - $250,000 to $499,999&quot;,&quot;D - $100,000 to $249,999&quot;</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Month</dateGranularity>
+        <field>AQB__Event__c$AQB__Date__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Event__c$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Upcoming Events Highly Rated Guests</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Events_w_Event_Registration_and_Event_Guests__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Event__c$AQB__Date__c</dateColumn>
+        <interval>INTERVAL_NEXT90</interval>
+    </timeFrameFilter>
+</Report>

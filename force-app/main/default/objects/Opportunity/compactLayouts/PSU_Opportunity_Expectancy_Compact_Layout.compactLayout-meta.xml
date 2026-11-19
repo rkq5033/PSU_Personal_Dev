@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Opportunity_Expectancy_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>PSUActual_Commitment_Expectancy__c</fields>
+    <fields>StageName</fields>
+    <label>PSU Opportunity Expectancy Compact Layout</label>
+</CompactLayout>

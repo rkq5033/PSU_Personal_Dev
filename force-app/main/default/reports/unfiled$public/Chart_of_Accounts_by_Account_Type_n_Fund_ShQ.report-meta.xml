@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c.AQB__DesignationAccountNumber__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c.PSU_Migration_ID__c</field>
+    </columns>
+    <columns>
+        <field>AQB__LLChartofAccounts__c.AQB__Pretty_Nmae__c</field>
+    </columns>
+    <description>Chart of Accounts by Account Type and Fund Code</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__LLChartofAccounts__c.AQB__Account_Type__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__LLChartofAccounts__c.PSU_Fund_Code__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Chart of Accounts by Account Type n Fund</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$AQB__LLChartofAccounts__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__LLChartofAccounts__c.AQB__ClosedDate__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

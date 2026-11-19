@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__MostRecentGiftDate__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>The date of the most recent gift.</inlineHelpText>
+    <label>Most Recent Gift/Pledge Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

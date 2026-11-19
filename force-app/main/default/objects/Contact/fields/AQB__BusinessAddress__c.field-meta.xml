@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__BusinessAddress__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The mailing address at the Contact&apos;s primary employment location.</description>
+    <externalId>false</externalId>
+    <formula>IF(AQB__PrimaryEmploymentLink__c != null,
+  IF(AQB__PrimaryEmploymentLink__r.AQB__LinkedAddress__c != null,
+    
+
+IF(NOT(ISBLANK(AQB__PrimaryEmploymentLink__r.AQB__Title__c)), AQB__PrimaryEmploymentLink__r.AQB__Title__c &amp; BR(), &apos;&apos;) &amp; IF(NOT(ISBLANK(AQB__PrimaryEmploymentLink__r.AQB__EmployerNameDisplay__c)), AQB__PrimaryEmploymentLink__r.AQB__EmployerNameDisplay__c &amp; BR(), &apos;&apos;) &amp;
+IF(NOT(ISBLANK(AQB__PrimaryEmploymentLink__r.AQB__LinkedAddress__r.AQB__Street__c)), SUBSTITUTE(AQB__PrimaryEmploymentLink__r.AQB__LinkedAddress__r.AQB__Street__c, SUBSTITUTE($Label.AQB__LineBreak , &quot;-&quot;, &quot;&quot;), BR()) &amp; BR(), &apos;&apos;) &amp;
+AQB__PrimaryEmploymentLink__r.AQB__LinkedAddress__r.AQB__Locality__c
+,
+
+IF(NOT(ISBLANK(AQB__PrimaryEmploymentLink__r.AQB__Title__c)), AQB__PrimaryEmploymentLink__r.AQB__Title__c &amp; BR(), &apos;&apos;) &amp; IF(NOT(ISBLANK(AQB__PrimaryEmploymentLink__r.AQB__EmployerNameDisplay__c)), AQB__PrimaryEmploymentLink__r.AQB__EmployerNameDisplay__c &amp; BR(), &apos;&apos;) &amp;
+
+
+  IF(AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.BillingStreet != null,
+AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.BillingStreet + BR(),
+&quot;&quot;) +
+
+
+  IF(AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.BillingCity != null,
+AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.BillingCity + &quot;,  &quot;,
+&quot;&quot;) +
+AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.BillingState + &quot;   &quot; +
+AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.BillingPostalCode + &quot;   &quot; +
+AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.BillingCountry   ),&quot;&quot;)</formula>
+    <inlineHelpText>The mailing address at the Contact&apos;s primary employment location.</inlineHelpText>
+    <label>Business Address</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

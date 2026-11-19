@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__DefaultCampaignAppeal__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <deprecated>false</deprecated>
+    <description>The value in this field will be assigned to the campaign appeal field of a transaction as a gift is created. The user will have an opportunity to change the campaign appeal for the transaction prior to saving the gift.</description>
+    <inlineHelpText>The value in this field will be assigned to the campaign appeal field of a transaction as a gift is created. The user will have an opportunity to change the campaign appeal for the transaction prior to saving the gift.</inlineHelpText>
+    <label>Default Campaign Appeal</label>
+    <referenceTo>Campaign</referenceTo>
+    <relationshipLabel>Accounts</relationshipLabel>
+    <relationshipName>Accounts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Full constituent record management.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>PSU Bio Manager Grp</label>
+    <permissionSets>AQC_Bio_Alerts_CRUD</permissionSets>
+    <permissionSets>AQC_Bio_Biographic_CRUD</permissionSets>
+    <permissionSets>AQC_Bio_LL_CRUD</permissionSets>
+    <permissionSets>AQC_Relationship_Tree</permissionSets>
+    <permissionSets>PSU_Base</permissionSets>
+    <permissionSets>PSU_Bio_Data_Manager</permissionSets>
+    <permissionSets>PSU_Bio_LWC</permissionSets>
+    <permissionSets>PSU_Campaign_Read_Only</permissionSets>
+    <permissionSets>PSU_Degree_Manager</permissionSets>
+    <permissionSets>PSU_Gifts_Read_Only</permissionSets>
+    <permissionSets>PSU_Lightning_Contact_Utilities_User</permissionSets>
+    <permissionSets>PSU_Notes_Power_User</permissionSets>
+    <permissionSets>PSU_Reports_Basic</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

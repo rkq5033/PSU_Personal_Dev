@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Related_PreSolicitation_AReport__c</fullName>
+    <defaultValue>false</defaultValue>
+    <label>Related Pre-Solicitation Activity Report</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

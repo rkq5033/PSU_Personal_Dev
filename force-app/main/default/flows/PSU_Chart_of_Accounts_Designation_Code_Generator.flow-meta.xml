@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Generates a new ID with the numerical value of 0000, as it is a new combination of Classification + Fund Code.</description>
+        <name>Generate_New_ID</name>
+        <label>Generate New ID</label>
+        <locationX>314</locationX>
+        <locationY>539</locationY>
+        <assignmentItems>
+            <assignToReference>UniqueID</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>New_ID_Number</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Designation_Code</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <description>Takes the Designation Code from the previously found LL-CoA record and increments its value by one.</description>
+        <name>Increment_Preexisting_ID</name>
+        <label>Increment Preexisting ID</label>
+        <locationX>50</locationX>
+        <locationY>539</locationY>
+        <assignmentItems>
+            <assignToReference>UniqueID</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Incremented_ID_Number</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_Designation_Code</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>Checks whether or not the Get Existing Matching CoA returns a valid record. If not, assigns the 0000 numerical value to the ID instead of incrementing, as this is a new combination.</description>
+        <name>Previous_Record_Found</name>
+        <label>Previous Record Found?</label>
+        <locationX>182</locationX>
+        <locationY>431</locationY>
+        <defaultConnector>
+            <targetReference>Generate_New_ID</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>CoA Doesn&apos;t Exist</defaultConnectorLabel>
+        <rules>
+            <name>CoA_Exists</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Existing_Matching_CoA_Records</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Increment_Preexisting_ID</targetReference>
+            </connector>
+            <label>CoA Exists</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <description>Increments the preexisting ID number by one, as there are prior records with a matching Classification + Fund Code combination.</description>
+        <name>Incremented_ID_Number</name>
+        <dataType>String</dataType>
+        <expression>LEFT(TEXT({!$Record.AQB__Category__c}), 1) &amp; 
+MID(
+    TEXT({!$Record.PSU_Fund_Code__c}),
+    FIND(&quot;(&quot;, TEXT({!$Record.PSU_Fund_Code__c})) + 1,
+    FIND(&quot;)&quot;, TEXT({!$Record.PSU_Fund_Code__c})) - FIND(&quot;(&quot;, TEXT({!$Record.PSU_Fund_Code__c})) - 1
+) &amp; 
+LPAD(TEXT(VALUE(RIGHT({!Get_Existing_Matching_CoA_Records.PSU_Designation_Code__c}, 4)) + 0001), 4, &apos;0&apos;)</expression>
+    </formulas>
+    <formulas>
+        <description>Generating a new ID number for the combination of Classification + Fund Code, as no matching prior combinations were found.</description>
+        <name>New_ID_Number</name>
+        <dataType>String</dataType>
+        <expression>LEFT(TEXT({!$Record.AQB__Category__c}), 1) &amp; 
+MID(
+    TEXT({!$Record.PSU_Fund_Code__c}),
+    FIND(&quot;(&quot;, TEXT({!$Record.PSU_Fund_Code__c})) + 1,
+    FIND(&quot;)&quot;, TEXT({!$Record.PSU_Fund_Code__c})) - FIND(&quot;(&quot;, TEXT({!$Record.PSU_Fund_Code__c})) - 1
+) &amp; &quot;0000&quot;</expression>
+    </formulas>
+    <interviewLabel>PSU Chart of Accounts Designation Code Generator {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Chart of Accounts Designation Code Generator</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>Grabs existing LL-Chart of Accounts records which match the provided classification and fund codes. Sorts by CreatedDate descending to pull the most recent record, which should be the one with the highest number.</description>
+        <name>Get_Existing_Matching_CoA_Records</name>
+        <label>Get Existing Matching CoA Records</label>
+        <locationX>182</locationX>
+        <locationY>323</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Previous_Record_Found</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>PSU_Fund_Code__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.PSU_Fund_Code__c</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__Category__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AQB__Category__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>AQB__LLChartofAccounts__c</object>
+        <sortField>CreatedDate</sortField>
+        <sortOrder>Desc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <description>Updates the triggering LL-CoA record to insert the generated Designation Code.</description>
+        <name>Update_Designation_Code</name>
+        <label>Update Designation Code</label>
+        <locationX>182</locationX>
+        <locationY>731</locationY>
+        <inputAssignments>
+            <field>PSU_Designation_Code__c</field>
+            <value>
+                <elementReference>UniqueID</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Existing_Matching_CoA_Records</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>PSU_Designation_Code__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>PSU_Fund_Code__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__Category__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </filters>
+        <object>AQB__LLChartofAccounts__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+    <variables>
+        <description>Storing the generated and/or incremented ID.</description>
+        <name>UniqueID</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

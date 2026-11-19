@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Set_Fault_as_Outcome_Message</name>
+        <label>Set Fault as Outcome Message</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>varOutcomeFlowMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Prospect outcome actions could not be completed. Please report this error to ECRM Support: {!$Flow.FaultMessage}</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Roll_Back_Changes</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Set_Unrelated_to_Pipeline_Outcome_Message</name>
+        <label>Set Unrelated to Pipeline Outcome Message</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>varOutcomeFlowMessage</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>This activity report is unrelated to Prospect/Pipeline Activity. You may relate this Activity Report to a relevant Pipeline Assignment record and try again.</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>screenOutcome</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>dec_ErrorStatus</name>
+        <label>Outcome Flow Ended in Error?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Update_AR_Outcome</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>error_True</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>subflowError</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>screenOutcome</targetReference>
+            </connector>
+            <label>True</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>Continues to subflow if relevant for outcome selected.</description>
+        <name>dec_Outcome</name>
+        <label>Outcome Decision</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>dec_ErrorStatus</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Disqualify</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>screenAROutcomes</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Disqualify</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>PSU_AR_Prospect_Outcome_Disqualify</targetReference>
+            </connector>
+            <label>Disqualify</label>
+        </rules>
+        <rules>
+            <name>Refer_to_Other_Unit</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>screenAROutcomes</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Refer to Other Unit</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>PSU_AR_Prospect_Outcome_Refer_Other_Units</targetReference>
+            </connector>
+            <label>Refer to Other Unit</label>
+        </rules>
+        <rules>
+            <name>Refer_to_Other_Pipeline</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>screenAROutcomes</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Refer to Other Pipeline</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>PSU_AR_Prospect_Outcome_Refer_to_Other_Pipeline</targetReference>
+            </connector>
+            <label>Refer to Other Pipeline</label>
+        </rules>
+        <rules>
+            <name>Add_Prospect_to_Portfolio</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>screenAROutcomes</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Add Prospect to Portfolio</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>PSU_AR_Prospect_Outcome_Add_to_Portfolio</targetReference>
+            </connector>
+            <label>Add Prospect to Portfolio</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <description>If Activity report is unrelated to a Pipeline Assignment/Prospect Activity, the resulting automation does not apply.</description>
+        <name>Is_Activity_Report_Related_to_Pipeline_Assignment</name>
+        <label>Is Activity Report Related to Pipeline Assignment?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Get_Pipeline_Assignment</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>No_Unrelated_Pipeline</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Activity_Report.PSU_Pipeline_Unit_Pool_Assignment__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_Unrelated_to_Pipeline_Outcome_Message</targetReference>
+            </connector>
+            <label>No</label>
+        </rules>
+    </decisions>
+    <dynamicChoiceSets>
+        <description>Choices for Outcomes picklist on the screen.</description>
+        <name>choicesAROutcome</name>
+        <dataType>Picklist</dataType>
+        <displayField xsi:nil="true"/>
+        <object xsi:nil="true"/>
+        <picklistField>PSU_Activity_Report_Outcome__c</picklistField>
+        <picklistObject>AQB__ActivityReport__c</picklistObject>
+    </dynamicChoiceSets>
+    <environments>Default</environments>
+    <formulas>
+        <description>For outcome flows where the outcome is logged as the relevant activity date. For Tasks, this will be AQB__ActivityDate__c for Events AQB__Date__c</description>
+        <name>formulaOutcomeDate</name>
+        <dataType>Date</dataType>
+        <expression>IF(ISBLANK({!Get_Activity_Report.AQB__ActivityDate__c}),{!Get_Activity_Report.AQB__Date__c},{!Get_Activity_Report.AQB__ActivityDate__c})</expression>
+    </formulas>
+    <interviewLabel>PSU Activity Report Prospect Outcomes {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Activity Report Prospect Outcomes</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <recordLookups>
+        <description>Retrieves Activity Report from the recordId text variable. Is id alone rather than record because record variable passed from Activity Report entry screen flow would not include all record data.</description>
+        <name>Get_Activity_Report</name>
+        <label>Get Activity Report</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Is_Activity_Report_Related_to_Pipeline_Assignment</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>AQB__ActivityReport__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <description>Retrieves full Pipeline Assignment record related to Activity Report. This full record is passed to the outcome subflows.</description>
+        <name>Get_Pipeline_Assignment</name>
+        <label>Get Pipeline Assignment</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Choose_Outcome</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Activity_Report.PSU_Pipeline_Unit_Pool_Assignment__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>PSU_Pipeline_Unit_Pool_Assignment__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordRollbacks>
+        <description>If flow ends in a fault, roll back changes.</description>
+        <name>Roll_Back_Changes</name>
+        <label>Roll Back Changes</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <isGoTo>true</isGoTo>
+            <targetReference>screenOutcome</targetReference>
+        </connector>
+    </recordRollbacks>
+    <recordUpdates>
+        <description>Flow ends by updating the triggering Activity Report to Complete and logging the outcome. Additional Kindsight automation also updates associated Task/Event.</description>
+        <name>Update_AR_Outcome</name>
+        <label>Update AR Outcome</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>screenOutcome</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>Set_Fault_as_Outcome_Message</targetReference>
+        </faultConnector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>AQB__ReportStatus__c</field>
+            <value>
+                <stringValue>Completed</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Status__c</field>
+            <value>
+                <stringValue>Completed</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>PSU_Activity_Report_Outcome__c</field>
+            <value>
+                <elementReference>screenAROutcomes</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AQB__ActivityReport__c</object>
+    </recordUpdates>
+    <screens>
+        <description>Screen for selecting the outcome of the Activity Report</description>
+        <name>Choose_Outcome</name>
+        <label>Choose Outcome</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>true</allowPause>
+        <connector>
+            <targetReference>dec_Outcome</targetReference>
+        </connector>
+        <fields>
+            <name>screenAROutcomes</name>
+            <choiceReferences>choicesAROutcome</choiceReferences>
+            <dataType>String</dataType>
+            <fieldText>Choose Activity Report Outcome:</fieldText>
+            <fieldType>DropdownBox</fieldType>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <fields>
+            <name>screenTextNoAdditionalActionNote</name>
+            <fieldText>&lt;p&gt;This outcome logs the outcome and updates the Activity Report and associated Task/Event to Complete. Click Next to continue.&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+            <visibilityRule>
+                <conditionLogic>or</conditionLogic>
+                <conditions>
+                    <leftValueReference>screenAROutcomes</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <stringValue>Continue Prospect Activity</stringValue>
+                    </rightValue>
+                </conditions>
+                <conditions>
+                    <leftValueReference>screenAROutcomes</leftValueReference>
+                    <operator>EqualTo</operator>
+                    <rightValue>
+                        <stringValue>Historical No Outcome</stringValue>
+                    </rightValue>
+                </conditions>
+            </visibilityRule>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <description>Finish screen for</description>
+        <name>screenOutcome</name>
+        <label>Outcome Screen</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>true</allowPause>
+        <fields>
+            <name>screenTextOutcome</name>
+            <fieldText>&lt;p&gt;{!varOutcomeFlowMessage}&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+            <styleProperties>
+                <verticalAlignment>
+                    <stringValue>top</stringValue>
+                </verticalAlignment>
+                <width>
+                    <stringValue>12</stringValue>
+                </width>
+            </styleProperties>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Activity_Report</targetReference>
+        </connector>
+    </start>
+    <status>Obsolete</status>
+    <subflows>
+        <description>Subflow makes changes required to add the Account to their portfolio.</description>
+        <name>PSU_AR_Prospect_Outcome_Add_to_Portfolio</name>
+        <label>PSU AR Prospect Outcome Add to Portfolio</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>dec_ErrorStatus</targetReference>
+        </connector>
+        <flowName>PSU_AR_Prospect_Outcome_Add_to_Portfolio</flowName>
+        <inputAssignments>
+            <name>varActivityReport</name>
+            <value>
+                <elementReference>Get_Activity_Report</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <name>varPipelineAssignment</name>
+            <value>
+                <elementReference>Get_Pipeline_Assignment</elementReference>
+            </value>
+        </inputAssignments>
+        <outputAssignments>
+            <assignToReference>varOutcomeFlowMessage</assignToReference>
+            <name>varOutcomeFlowMessage</name>
+        </outputAssignments>
+        <outputAssignments>
+            <assignToReference>subflowError</assignToReference>
+            <name>error</name>
+        </outputAssignments>
+    </subflows>
+    <subflows>
+        <description>Subflow makes changes required to disqualify the pipeline.</description>
+        <name>PSU_AR_Prospect_Outcome_Disqualify</name>
+        <label>PSU AR Prospect Outcome Disqualify</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>dec_ErrorStatus</targetReference>
+        </connector>
+        <flowName>PSU_AR_Prospect_Outcome_Disqualify</flowName>
+        <inputAssignments>
+            <name>disqualifyDate</name>
+            <value>
+                <elementReference>formulaOutcomeDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <name>varPipelineAssignment</name>
+            <value>
+                <elementReference>Get_Pipeline_Assignment</elementReference>
+            </value>
+        </inputAssignments>
+        <outputAssignments>
+            <assignToReference>varOutcomeFlowMessage</assignToReference>
+            <name>varOutcomeFlowMessage</name>
+        </outputAssignments>
+        <outputAssignments>
+            <assignToReference>subflowError</assignToReference>
+            <name>error</name>
+        </outputAssignments>
+    </subflows>
+    <subflows>
+        <name>PSU_AR_Prospect_Outcome_Refer_Other_Units</name>
+        <label>PSU AR Prospect Outcome Refer Other Units</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>dec_ErrorStatus</targetReference>
+        </connector>
+        <flowName>PSU_AR_Prospect_Outcome_Refer_Other_Units</flowName>
+        <inputAssignments>
+            <name>varPipelineAssignment</name>
+            <value>
+                <elementReference>Get_Pipeline_Assignment</elementReference>
+            </value>
+        </inputAssignments>
+        <outputAssignments>
+            <assignToReference>subflowError</assignToReference>
+            <name>error</name>
+        </outputAssignments>
+        <outputAssignments>
+            <assignToReference>varOutcomeFlowMessage</assignToReference>
+            <name>varOutcomeFlowMessage</name>
+        </outputAssignments>
+    </subflows>
+    <subflows>
+        <description>Subflow makes changes required to add the Account to another pipeline if it isn&apos;t already there.</description>
+        <name>PSU_AR_Prospect_Outcome_Refer_to_Other_Pipeline</name>
+        <label>PSU AR Prospect Outcome Refer to Other Pipeline</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>dec_ErrorStatus</targetReference>
+        </connector>
+        <flowName>PSU_AR_Prospect_Outcome_Refer_to_Other_Pipeline</flowName>
+        <inputAssignments>
+            <name>varPipelineAssignment</name>
+            <value>
+                <elementReference>Get_Pipeline_Assignment</elementReference>
+            </value>
+        </inputAssignments>
+        <outputAssignments>
+            <assignToReference>varOutcomeFlowMessage</assignToReference>
+            <name>varOutcomeFlowMessage</name>
+        </outputAssignments>
+        <outputAssignments>
+            <assignToReference>subflowError</assignToReference>
+            <name>error</name>
+        </outputAssignments>
+    </subflows>
+    <variables>
+        <description>Activity Report Record Id, from Activity Report Screen Flow or record page</description>
+        <name>recordId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>subflowError</name>
+        <dataType>Boolean</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <booleanValue>false</booleanValue>
+        </value>
+    </variables>
+    <variables>
+        <description>Outcome message variable for finished flow message, errors etc</description>
+        <name>varOutcomeFlowMessage</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <value>
+            <stringValue>Activity Report is Completed with the selected Outcome.</stringValue>
+        </value>
+    </variables>
+</Flow>

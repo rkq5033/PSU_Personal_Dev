@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__InvolvementScore__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Holds the score value defined in each Engagement Scoring rule. The score will be accumulated in the corresponding object selected for each rule. The cumulative score will be displayed on the contact record layout.Holds the score value defined in each Engagement Scoring rule. The score will be accumulated in the corresponding object selected for each rule. The cumulative score will be displayed on the contact record layout.</description>
+    <externalId>false</externalId>
+    <formula>(IF( AQB__LastActivityDate__c &gt;= TODAY() - 90,1, 0))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The score will reflect the summarized value of the rules defined in the Engagement Scoring. The score will be updated in real time. If a record&apos;s data has been changed to reflect an increase in score, the trigger will pick it up and update the score.</inlineHelpText>
+    <label>Involvement Score</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

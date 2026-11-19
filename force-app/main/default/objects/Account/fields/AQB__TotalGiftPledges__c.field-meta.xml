@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__TotalGiftPledges__c</fullName>
+    <deprecated>false</deprecated>
+    <description>A running total of the gifts given by this Account.</description>
+    <inlineHelpText>A running total of the gifts given by this Account.</inlineHelpText>
+    <label>Total Gift &amp; Pledges</label>
+    <precision>13</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

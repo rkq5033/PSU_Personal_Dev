@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Base permissions for DDAR business users.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>PSU DDAR PSG</label>
+    <permissionSets>PSU_AQC_APEX_Classes_Visualforce_Pages</permissionSets>
+    <permissionSets>PSU_AQC_Campaigns_CRED</permissionSets>
+    <permissionSets>PSU_AQC_Reporting_Basics</permissionSets>
+    <permissionSets>PSU_AQC_Update_Utility_Activity_Reports_Entry</permissionSets>
+    <permissionSets>PSU_AQC_Update_Utility_Communication_Channels</permissionSets>
+    <permissionSets>PSU_Biographic_CRED</permissionSets>
+    <permissionSets>PSU_Gift_COA_CRED</permissionSets>
+    <permissionSets>PSU_Grateful_Patient</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

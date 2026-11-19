@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Reject_QPQs__c</fullName>
+    <label>Reject QPQs</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Reject All Athletics QPQs</fullName>
+                <default>false</default>
+                <label>Reject All Athletics QPQs</label>
+            </value>
+            <value>
+                <fullName>Reject All Center for Perf. Arts QPQs</fullName>
+                <default>false</default>
+                <label>Reject All Center for Perf. Arts QPQs</label>
+            </value>
+            <value>
+                <fullName>Reject All WPSU Public Broadcast QPQs</fullName>
+                <default>false</default>
+                <label>Reject All WPSU Public Broadcast QPQs</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>PSU_Financial_Document__c.PSU_Financial_Document_Number_Unique__c</field>
+    </columns>
+    <columns>
+        <field>PSU_Financial_Document__c.PSU_Entry_Date__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>PSU_Financial_Document__c.PSU_Financial_Document_Items_Sum_Dues__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>CDF1</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>PSU_Financial_Document__c.PSU_Variance_Dues__c</field>
+    </columns>
+    <customDetailFormulas>
+        <calculatedFormula>BLANKVALUE(PSU_Financial_Document__c.PSU_Dues_Adjustment_Rollup__c, 0) + BLANKVALUE(PSU_Financial_Document__c.PSU_Processed_Transaction_Total_Dues__c, 0)</calculatedFormula>
+        <dataType>Double</dataType>
+        <description>Total of Open Batch Control Sum, Adjustment Rollup, and Processed Transaction Total (Dues)</description>
+        <developerName>CDF1</developerName>
+        <label>Sum of ARM Entries</label>
+        <scale>2</scale>
+    </customDetailFormulas>
+    <description>Displays Financial Documents where the total on the document in SIMBA and the total Dues Transactions associated with the Financial Document in ARM do not match. Refer to field help text for the calculation of the variance.</description>
+    <filter>
+        <criteriaItems>
+            <column>PSU_Financial_Document__c.PSU_Variance_Dues__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value></value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>PSU_Financial_Document__c.PSU_Variance_Dues__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>0</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>Dues Financial Document with Variance</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$PSU_Financial_Document__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>PSU_Financial_Document__c.PSU_Entry_Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

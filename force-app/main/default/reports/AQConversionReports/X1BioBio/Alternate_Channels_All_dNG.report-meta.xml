@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>AQB__AQAddress__c.AQB__Linkedto__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AQAddress__c.AQB__ChannelAddress__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AQAddress__c.AQB__Status__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AQAddress__c.AQB__Type__c</field>
+    </columns>
+    <columns>
+        <field>AQB__AQAddress__c.AQCV_ConversionID__c</field>
+    </columns>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>CUST_RECORDTYPE</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__AQAddress__c.AQB__PrimaryChannelLocation__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Alternate Channels: All</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$AQB__AQAddress__c</reportType>
+    <scope>organization</scope>
+    <showDetails>false</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__AQAddress__c.AQB__First_Use__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

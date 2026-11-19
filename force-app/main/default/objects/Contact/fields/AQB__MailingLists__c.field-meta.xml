@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__MailingLists__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The specific mailings lists which this contact has been assigned.</description>
+    <inlineHelpText>The specific mailings lists which this contact has been assigned.</inlineHelpText>
+    <label>Mailing Lists for this Contact</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Solicitations</fullName>
+                <default>false</default>
+                <label>Solicitations</label>
+            </value>
+            <value>
+                <fullName>Annual Fund Mailings</fullName>
+                <default>false</default>
+                <label>Annual Fund Mailings</label>
+            </value>
+            <value>
+                <fullName>Event Invitations</fullName>
+                <default>false</default>
+                <label>Event Invitations</label>
+            </value>
+            <value>
+                <fullName>Newsletters</fullName>
+                <default>false</default>
+                <label>Newsletters</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

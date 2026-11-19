@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ia_Matching_Gift_Ncoa_Forw_Addr_Pres__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>A boolean (true/false) to indicate whether or not a forwarding address is present in the response.</description>
+    <label>Matching Gift NCOA Forw Address Present</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

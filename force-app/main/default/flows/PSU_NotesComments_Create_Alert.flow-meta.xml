@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>decision based on Record Type</description>
+        <name>Notes_Comments_RT</name>
+        <label>Notes &amp; Comments RT</label>
+        <locationX>446</locationX>
+        <locationY>323</locationY>
+        <defaultConnector>
+            <targetReference>Update_Alerts</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>DAR_CE_record_type_with_Account</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.Name</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Development, Alumni Relations &amp; Corporate Engagement</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.AQB__Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Alert</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.AQB__Account__r.RecordType.Name</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Institutional Unit</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Alert_3</targetReference>
+            </connector>
+            <label>DAR &amp; CE record type with Account</label>
+        </rules>
+        <rules>
+            <name>DAR_CE_record_type</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.Name</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Development, Alumni Relations &amp; Corporate Engagement</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.AQB__Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Alert</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.AQB__Account__r.RecordType.Name</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <stringValue>Institutional Unit</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Alert_1</targetReference>
+            </connector>
+            <label>DAR &amp; CE record type</label>
+        </rules>
+        <rules>
+            <name>Confidential_record_type</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.Name</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Confidential</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.AQB__Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Alert</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Create_Alert_2</targetReference>
+            </connector>
+            <label>Confidential record type</label>
+        </rules>
+    </decisions>
+    <description>flow to create alert records based on related notes and comments.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>Todayvariable</name>
+        <dataType>Date</dataType>
+        <expression>{!$Flow.CurrentDate}</expression>
+    </formulas>
+    <interviewLabel>PSU NotesComments - create Alert {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU NotesComments - create Alert</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <description>create alert for DAR &amp; CE record type</description>
+        <name>Create_Alert_1</name>
+        <label>Create Alert 1</label>
+        <locationX>314</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>AQB__AlertText__c</field>
+            <value>
+                <stringValue>ALERT – Please review Notes/Comments</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Color__c</field>
+            <value>
+                <stringValue>Blue</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Contact__c</field>
+            <value>
+                <elementReference>$Record.AQB__Contact__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>PSU_Notes_and_Comments__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AQB__Alert__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordCreates>
+        <description>create alert for Confidential record type</description>
+        <name>Create_Alert_2</name>
+        <label>Create Alert 2</label>
+        <locationX>578</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>AQB__AlertText__c</field>
+            <value>
+                <stringValue>You must get permission from the VP, DDAR, to interact with this person.</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Color__c</field>
+            <value>
+                <stringValue>Blue</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Contact__c</field>
+            <value>
+                <elementReference>$Record.AQB__Contact__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>PSU_Notes_and_Comments__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AQB__Alert__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordCreates>
+        <description>create alert for DAR &amp; CE record type with Account</description>
+        <name>Create_Alert_3</name>
+        <label>Create Alert 3</label>
+        <locationX>50</locationX>
+        <locationY>431</locationY>
+        <inputAssignments>
+            <field>AQB__Account__c</field>
+            <value>
+                <elementReference>$Record.AQB__Account__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__AlertText__c</field>
+            <value>
+                <stringValue>ALERT – Please review Notes/Comments</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Color__c</field>
+            <value>
+                <stringValue>Blue</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>PSU_Notes_and_Comments__c</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AQB__Alert__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordUpdates>
+        <description>set end date to alert if notes &amp; comments type field value != &apos;Alert&apos;</description>
+        <name>Update_Alerts</name>
+        <label>Update Alerts</label>
+        <locationX>842</locationX>
+        <locationY>431</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>PSU_Notes_and_Comments__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>PSU_Notes_Comments_Type__c</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>Alert</stringValue>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>AQB__EndDate__c</field>
+            <value>
+                <elementReference>Todayvariable</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AQB__Alert__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>320</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Notes_Comments_RT</targetReference>
+        </connector>
+        <object>AQB__NotesAndComments__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

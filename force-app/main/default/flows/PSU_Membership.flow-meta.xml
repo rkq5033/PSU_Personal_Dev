@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Currently_Active_Annual</name>
+        <label>Currently Active Annual</label>
+        <locationX>446</locationX>
+        <locationY>539</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Another_Active_Annual</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Annual_Membership_Records.AQB__StopDate__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Annual_End_Date</targetReference>
+            </connector>
+            <label>Another Active Annual</label>
+        </rules>
+        <rules>
+            <name>Blank</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AQB__StartDate__c</leftValueReference>
+                <operator>EqualTo</operator>
+            </conditions>
+            <connector>
+                <targetReference>update_blank_end_date</targetReference>
+            </connector>
+            <label>Blank</label>
+        </rules>
+        <rules>
+            <name>Not_Blank</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AQB__StartDate__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+            </conditions>
+            <connector>
+                <targetReference>Update_not_blank</targetReference>
+            </connector>
+            <label>Not Blank</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Currently_Active_BWS</name>
+        <label>Currently Active BWS</label>
+        <locationX>1502</locationX>
+        <locationY>539</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Another_Active_BWS</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_BWS_Membership_Records.AQB__StopDate__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_BWS_End_Date</targetReference>
+            </connector>
+            <label>Another Active BWS</label>
+        </rules>
+        <rules>
+            <name>Blank0</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AQB__StartDate__c</leftValueReference>
+                <operator>EqualTo</operator>
+            </conditions>
+            <connector>
+                <targetReference>Update_blank_end_date0</targetReference>
+            </connector>
+            <label>Blank</label>
+        </rules>
+        <rules>
+            <name>Not_Blank0</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AQB__StartDate__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+            </conditions>
+            <connector>
+                <targetReference>Update_not_blank0</targetReference>
+            </connector>
+            <label>Not Blank</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Membership</name>
+        <label>Membership Type</label>
+        <locationX>1304</locationX>
+        <locationY>323</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Annual</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AQB__MembershipType__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>PSAA Annual</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_Annual_Membership_Records</targetReference>
+            </connector>
+            <label>Annual</label>
+        </rules>
+        <rules>
+            <name>BWS</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AQB__MembershipType__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>PSAA BWS</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_BWS_Membership_Records</targetReference>
+            </connector>
+            <label>BWS</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>Add1DayAnnual</name>
+        <dataType>Date</dataType>
+        <expression>{!Get_Annual_Membership_Records.AQB__StopDate__c}+1</expression>
+    </formulas>
+    <formulas>
+        <name>Add1DayBWS</name>
+        <dataType>Date</dataType>
+        <expression>{!Get_BWS_Membership_Records.AQB__StopDate__c} + 1</expression>
+    </formulas>
+    <formulas>
+        <name>AddDaysAnnual</name>
+        <dataType>Date</dataType>
+        <expression>IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Individual&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Joint&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Individual 3 Year&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,36),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Joint 3 Year&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,36),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Recent Grad Individual&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Recent Grad Joint&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Graduating Senior 4 Year&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,48),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Senior (60+) Individual&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Senior (60+)  Joint&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Gratis&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Staff Complimentary&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;DDAR Individual&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;DDAR Joint&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Staff Non-DDAR Individual&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Staff Non-DDAR Joint&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;PSECU&apos; , ADDMONTHS({!Get_Annual_Membership_Records.AQB__StopDate__c} + 1,12),
+TODAY() ))))))))))))))))</expression>
+    </formulas>
+    <formulas>
+        <name>AddDaysBWS</name>
+        <dataType>Date</dataType>
+        <expression>IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student 2 Year&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,24),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student 3 Year&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,36),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student 4 Year&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,48),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student 1 Year Plus&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student 2 Year Plus&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,24),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student 3 Year Plus&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,36),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student 4 Year Plus&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,48),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Student FastStart or Comp&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Family with 1 Student&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,12),
+IF( TEXT({!$Record.AQB__Membership_Level__c}) == &apos;Family with 2 Students&apos; , ADDMONTHS({!Get_BWS_Membership_Records.AQB__StopDate__c}+ 1,12),
+TODAY()  )))))))))))</expression>
+    </formulas>
+    <interviewLabel>PSU Membership {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Membership</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Annual_Membership_Records</name>
+        <label>Get Annual Membership Records</label>
+        <locationX>446</locationX>
+        <locationY>431</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Currently_Active_Annual</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AQB__ContactId__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AQB__ContactId__c</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__StopDate__c</field>
+            <operator>GreaterThan</operator>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__Membership_Level__c</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue>Gratis Extended</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>AQB__Membership__c</object>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>AQB__StopDate__c</queriedFields>
+        <sortField>AQB__StopDate__c</sortField>
+        <sortOrder>Desc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_BWS_Membership_Records</name>
+        <label>Get BWS Membership Records</label>
+        <locationX>1502</locationX>
+        <locationY>431</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Currently_Active_BWS</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AQB__ContactId__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AQB__ContactId__c</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__StopDate__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>AQB__Membership__c</object>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>AQB__StopDate__c</queriedFields>
+        <sortField>AQB__StopDate__c</sortField>
+        <sortOrder>Desc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Annual_End_Date</name>
+        <label>Update Annual End Date</label>
+        <locationX>50</locationX>
+        <locationY>647</locationY>
+        <inputAssignments>
+            <field>AQB__StartDate__c</field>
+            <value>
+                <elementReference>Add1DayAnnual</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__StopDate__c</field>
+            <value>
+                <elementReference>AddDaysAnnual</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>update_blank_end_date</name>
+        <label>update blank end date</label>
+        <locationX>314</locationX>
+        <locationY>647</locationY>
+        <inputAssignments>
+            <field>AQB__StartDate__c</field>
+            <value>
+                <elementReference>$Record.CreatedDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__StopDate__c</field>
+            <value>
+                <elementReference>AddDaysAnnual</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_blank_end_date0</name>
+        <label>Update blank end date</label>
+        <locationX>1370</locationX>
+        <locationY>647</locationY>
+        <inputAssignments>
+            <field>AQB__StartDate__c</field>
+            <value>
+                <elementReference>$Record.CreatedDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__StopDate__c</field>
+            <value>
+                <elementReference>AddDaysBWS</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_BWS_End_Date</name>
+        <label>Update BWS End Date</label>
+        <locationX>1106</locationX>
+        <locationY>647</locationY>
+        <inputAssignments>
+            <field>AQB__StartDate__c</field>
+            <value>
+                <elementReference>Add1DayBWS</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__StopDate__c</field>
+            <value>
+                <elementReference>AddDaysBWS</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_not_blank</name>
+        <label>Update not blank</label>
+        <locationX>578</locationX>
+        <locationY>647</locationY>
+        <inputAssignments>
+            <field>AQB__StopDate__c</field>
+            <value>
+                <elementReference>AddDaysAnnual</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_not_blank0</name>
+        <label>Update not blank</label>
+        <locationX>1634</locationX>
+        <locationY>647</locationY>
+        <inputAssignments>
+            <field>AQB__StopDate__c</field>
+            <value>
+                <elementReference>AddDaysBWS</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>1178</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Membership</targetReference>
+        </connector>
+        <object>AQB__Membership__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

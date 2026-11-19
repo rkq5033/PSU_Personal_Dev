@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Account_Mailing_Name_Length</fullName>
+    <active>false</active>
+    <description>Limits the length of this field to 50 characters.</description>
+    <errorConditionFormula>IF( LEN(AQB__MailingName__c) &gt; 50, true, false)</errorConditionFormula>
+    <errorDisplayField>AQB__MailingName__c</errorDisplayField>
+    <errorMessage>The data for Account Mailing Name is longer than the maximum allowed length of 50 characters.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>FK_NAME</field>
+    </columns>
+    <columns>
+        <field>FK_CNTC_FIRST_NAME</field>
+    </columns>
+    <columns>
+        <field>AQB__Membership__c.AQB__Membership_Level__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Membership__c.AQB__StartDate__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Membership__c.PSU_Card_Sent_Date__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Membership__c.AQB__Account__c</field>
+    </columns>
+    <description>This is a test report that will show Contacts with active memberships for this calendar year (to limit rows returned).    Report created to get data for testing.</description>
+    <filter>
+        <criteriaItems>
+            <column>AQB__Membership__c.AQB__Active__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>1</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Membership__c.AQB__MembershipType__c</field>
+        <sortOrder>Desc</sortOrder>
+    </groupingsDown>
+    <name>Test Contacts with active memberships</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$AQB__Membership__c@AQB__Membership__c.AQB__ContactId__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>false</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <sortColumn>FK_NAME</sortColumn>
+    <sortOrder>Asc</sortOrder>
+    <timeFrameFilter>
+        <dateColumn>AQB__Membership__c.PSU_Card_Sent_Date__c</dateColumn>
+        <interval>INTERVAL_CURY</interval>
+    </timeFrameFilter>
+</Report>

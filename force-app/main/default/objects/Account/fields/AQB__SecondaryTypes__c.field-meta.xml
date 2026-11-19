@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__SecondaryTypes__c</fullName>
+    <deprecated>false</deprecated>
+    <description>A multi-select picklist allowing for the assignment of multiple secondary categorization levels for this Account.  The primary category should be entered into the Type field.</description>
+    <inlineHelpText>A multi-select picklist allowing for the assignment of multiple secondary categorization levels for this Account.  The primary category should be entered into the Type field.</inlineHelpText>
+    <label>Secondary Account Types</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <controllingField>AQB__AccountType__c</controllingField>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Advisory Board</fullName>
+                <default>false</default>
+                <label>Advisory Board</label>
+            </value>
+            <value>
+                <fullName>Affiliate Program Group</fullName>
+                <default>false</default>
+                <label>Affiliate Program Group</label>
+            </value>
+            <value>
+                <fullName>A Greater Penn State</fullName>
+                <default>false</default>
+                <label>A Greater Penn State</label>
+            </value>
+            <value>
+                <fullName>Alumni Chapter</fullName>
+                <default>false</default>
+                <label>Alumni Chapter</label>
+            </value>
+            <value>
+                <fullName>Alumni Chapter Exec Group</fullName>
+                <default>false</default>
+                <label>Alumni Chapter Exec Group</label>
+            </value>
+            <value>
+                <fullName>Alumni Council</fullName>
+                <default>false</default>
+                <label>Alumni Council</label>
+            </value>
+            <value>
+                <fullName>Alumni Interest Group</fullName>
+                <default>false</default>
+                <label>Alumni Interest Group</label>
+            </value>
+            <value>
+                <fullName>Alumni International Group</fullName>
+                <default>false</default>
+                <label>Alumni International Group</label>
+            </value>
+            <value>
+                <fullName>Alumni Society</fullName>
+                <default>false</default>
+                <label>Alumni Society</label>
+            </value>
+            <value>
+                <fullName>Blue &amp; White Society (BWS)</fullName>
+                <default>false</default>
+                <label>Blue &amp; White Society (BWS)</label>
+            </value>
+            <value>
+                <fullName>Board of Directors</fullName>
+                <default>false</default>
+                <label>Board of Directors</label>
+            </value>
+            <value>
+                <fullName>Business Area</fullName>
+                <default>false</default>
+                <label>Business Area</label>
+            </value>
+            <value>
+                <fullName>Campaign FY23</fullName>
+                <default>false</default>
+                <label>Campaign FY23</label>
+            </value>
+            <value>
+                <fullName>Chapter</fullName>
+                <default>false</default>
+                <label>Chapter</label>
+            </value>
+            <value>
+                <fullName>Community</fullName>
+                <default>false</default>
+                <label>Community</label>
+            </value>
+            <value>
+                <fullName>Corporate</fullName>
+                <default>false</default>
+                <label>Corporate</label>
+            </value>
+            <value>
+                <fullName>Corporate Foundation</fullName>
+                <default>false</default>
+                <label>Corporate Foundation</label>
+            </value>
+            <value>
+                <fullName>C Type Corporation</fullName>
+                <default>false</default>
+                <label>C Type Corporation</label>
+            </value>
+            <value>
+                <fullName>Department</fullName>
+                <default>false</default>
+                <label>Department</label>
+            </value>
+            <value>
+                <fullName>Development PSACP</fullName>
+                <default>false</default>
+                <label>Development PSACP</label>
+            </value>
+            <value>
+                <fullName>Development Volunteer</fullName>
+                <default>false</default>
+                <label>Development Volunteer</label>
+            </value>
+            <value>
+                <fullName>Family</fullName>
+                <default>false</default>
+                <label>Family</label>
+            </value>
+            <value>
+                <fullName>Family Foundation</fullName>
+                <default>false</default>
+                <label>Family Foundation</label>
+            </value>
+            <value>
+                <fullName>For The Future</fullName>
+                <default>false</default>
+                <label>For The Future</label>
+            </value>
+            <value>
+                <fullName>Foundation</fullName>
+                <default>false</default>
+                <label>Foundation</label>
+            </value>
+            <value>
+                <fullName>Fundraising Unit</fullName>
+                <default>false</default>
+                <label>Fundraising Unit</label>
+            </value>
+            <value>
+                <fullName>General</fullName>
+                <default>false</default>
+                <label>General</label>
+            </value>
+            <value>
+                <fullName>Grand Destiny</fullName>
+                <default>false</default>
+                <label>Grand Destiny</label>
+            </value>
+            <value>
+                <fullName>Greek Society</fullName>
+                <default>false</default>
+                <label>Greek Society</label>
+            </value>
+            <value>
+                <fullName>Industry/Professional Group</fullName>
+                <default>false</default>
+                <label>Industry/Professional Group</label>
+            </value>
+            <value>
+                <fullName>Internal Groups</fullName>
+                <default>false</default>
+                <label>Internal Groups</label>
+            </value>
+            <value>
+                <fullName>International Alumni Group/Chapter</fullName>
+                <default>false</default>
+                <label>International Alumni Group/Chapter</label>
+            </value>
+            <value>
+                <fullName>Investing in People</fullName>
+                <default>false</default>
+                <label>Investing in People</label>
+            </value>
+            <value>
+                <fullName>Limited Partnership</fullName>
+                <default>false</default>
+                <label>Limited Partnership</label>
+            </value>
+            <value>
+                <fullName>Lion Ambassadors</fullName>
+                <default>false</default>
+                <label>Lion Ambassadors</label>
+            </value>
+            <value>
+                <fullName>LLP Type Corporation</fullName>
+                <default>false</default>
+                <label>LLP Type Corporation</label>
+            </value>
+            <value>
+                <fullName>Operating</fullName>
+                <default>false</default>
+                <label>Operating</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Penn State Forever</fullName>
+                <default>false</default>
+                <label>Penn State Forever</label>
+            </value>
+            <value>
+                <fullName>Pipeline Unit</fullName>
+                <default>false</default>
+                <label>Pipeline Unit</label>
+            </value>
+            <value>
+                <fullName>Presidential Counselors</fullName>
+                <default>false</default>
+                <label>Presidential Counselors</label>
+            </value>
+            <value>
+                <fullName>Project Sponsor</fullName>
+                <default>false</default>
+                <label>Project Sponsor</label>
+            </value>
+            <value>
+                <fullName>Research Sponsor</fullName>
+                <default>false</default>
+                <label>Research Sponsor</label>
+            </value>
+            <value>
+                <fullName>Reunion Committee</fullName>
+                <default>false</default>
+                <label>Reunion Committee</label>
+            </value>
+            <value>
+                <fullName>S Type Corporation</fullName>
+                <default>false</default>
+                <label>S Type Corporation</label>
+            </value>
+            <value>
+                <fullName>Taskforce/Focus Group</fullName>
+                <default>false</default>
+                <label>Taskforce/Focus Group</label>
+            </value>
+            <value>
+                <fullName>THON</fullName>
+                <default>false</default>
+                <label>THON</label>
+            </value>
+            <value>
+                <fullName>University Wide</fullName>
+                <default>false</default>
+                <label>University Wide</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>PSAA Alumni Affiliate Group</controllingFieldValue>
+            <valueName>Affiliate Program Group</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Alumni Affiliate Group</controllingFieldValue>
+            <controllingFieldValue>Alumni Affiliate Group</controllingFieldValue>
+            <valueName>Alumni Chapter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Alumni Affiliate Group</controllingFieldValue>
+            <controllingFieldValue>Alumni Affiliate Group</controllingFieldValue>
+            <valueName>Alumni Interest Group</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Alumni Affiliate Group</controllingFieldValue>
+            <valueName>Alumni International Group</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>PSAA Alumni Affiliate Group</controllingFieldValue>
+            <controllingFieldValue>Alumni Affiliate Group</controllingFieldValue>
+            <valueName>Alumni Society</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Advisory Board</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Alumni Chapter Exec Group</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Alumni Council</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Board of Directors</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Development PSACP</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Development Volunteer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>General</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Industry/Professional Group</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Internal Groups</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <controllingFieldValue>Student Organization</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Presidential Counselors</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Project Sponsor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Research Sponsor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Reunion Committee</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Boards and Committees</controllingFieldValue>
+            <valueName>Taskforce/Focus Group</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Campaign Committee</controllingFieldValue>
+            <valueName>A Greater Penn State</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Campaign Committee</controllingFieldValue>
+            <valueName>Campaign FY23</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Campaign Committee</controllingFieldValue>
+            <valueName>For The Future</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Campaign Committee</controllingFieldValue>
+            <valueName>Grand Destiny</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Campaign Committee</controllingFieldValue>
+            <valueName>Investing in People</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Campaign Committee</controllingFieldValue>
+            <valueName>Penn State Forever</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni Affiliate Group</controllingFieldValue>
+            <valueName>International Alumni Group/Chapter</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Student Organization</controllingFieldValue>
+            <valueName>Blue &amp; White Society (BWS)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Student Organization</controllingFieldValue>
+            <valueName>Greek Society</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Student Organization</controllingFieldValue>
+            <valueName>Lion Ambassadors</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Student Organization</controllingFieldValue>
+            <valueName>THON</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institution</controllingFieldValue>
+            <valueName>Fundraising Unit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institution</controllingFieldValue>
+            <valueName>Pipeline Unit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institution</controllingFieldValue>
+            <valueName>University Wide</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Foundation</controllingFieldValue>
+            <valueName>Community</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Foundation</controllingFieldValue>
+            <valueName>Corporate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Foundation</controllingFieldValue>
+            <valueName>Family</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Foundation</controllingFieldValue>
+            <valueName>Foundation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Foundation</controllingFieldValue>
+            <valueName>Operating</valueName>
+        </valueSettings>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

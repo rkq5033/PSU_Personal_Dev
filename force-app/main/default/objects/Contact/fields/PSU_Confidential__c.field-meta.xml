@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Confidential__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Checked when individuals that do not want their information shared with anyone, including any external facing directories, etc.  This is different than the Confidential Alert - those have to do with permissions to access records at the VP Level.</description>
+    <label>Confidential</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

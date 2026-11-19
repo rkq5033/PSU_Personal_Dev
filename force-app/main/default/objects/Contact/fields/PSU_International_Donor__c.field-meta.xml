@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_International_Donor__c</fullName>
+    <formula>AQB__AccountMailingCountry__c != &quot;United States&quot; &amp;&amp; NOT(ISBLANK( AQB__AccountMailingCountry__c))= True</formula>
+    <inlineHelpText>Indicates that the Contact has an non-US address</inlineHelpText>
+    <label>International Donor</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

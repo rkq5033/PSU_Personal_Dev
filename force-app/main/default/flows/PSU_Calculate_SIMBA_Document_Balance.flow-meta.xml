@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Total up all the Amounts</description>
+        <name>Sum_Transaction_Amounts</name>
+        <label>Sum Transaction Amounts</label>
+        <locationX>264</locationX>
+        <locationY>386</locationY>
+        <assignmentItems>
+            <assignToReference>TransactionSum</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Loop_For_Sum.AQB__Amount__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_For_Sum</targetReference>
+        </connector>
+    </assignments>
+    <description>Calculates the SIMBA Document Balance for all related transactions and updates the SIMBA Transaction Balance amount field.</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU Calculate SIMBA Document Balance {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Calculate SIMBA Document Balance</label>
+    <loops>
+        <description>Loop through to Calculate the Sum</description>
+        <name>Loop_For_Sum</name>
+        <label>Loop For Sum</label>
+        <locationX>176</locationX>
+        <locationY>278</locationY>
+        <collectionReference>Get_related_Document_Transactions</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Sum_Transaction_Amounts</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Update_Records_1</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>Gets the related SIMBA Document Transactions</description>
+        <name>Get_related_Document_Transactions</name>
+        <label>Get related Document Transactions</label>
+        <locationX>176</locationX>
+        <locationY>170</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Loop_For_Sum</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>PSU_Financial_Document__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.SIMBA_Document_Number__c</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>AQB__Transaction__c</object>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>AQB__Amount__c</queriedFields>
+        <sortField>CreatedDate</sortField>
+        <sortOrder>Asc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Records_1</name>
+        <label>Update Records 1</label>
+        <locationX>176</locationX>
+        <locationY>578</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>PSU_Financial_Document_Number_Unique__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.SIMBA_Document_Number__c</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>PSU_Processed_Transaction_Total__c</field>
+            <value>
+                <elementReference>TransactionSum</elementReference>
+            </value>
+        </inputAssignments>
+        <object>PSU_Financial_Document__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_related_Document_Transactions</targetReference>
+        </connector>
+        <flowRunAsUser>TriggeringUser</flowRunAsUser>
+        <object>Calculate_SIMBA_Document_Total__e</object>
+        <triggerType>PlatformEvent</triggerType>
+    </start>
+    <status>Obsolete</status>
+    <variables>
+        <name>TransactionSum</name>
+        <dataType>Currency</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <scale>2</scale>
+    </variables>
+</Flow>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__NumberOpenOpps__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The number of Opportunities that are not closed.</description>
+    <inlineHelpText>The number of Opportunities that are not closed.</inlineHelpText>
+    <label>Number of Open Opportunities</label>
+    <summaryFilterItems>
+        <field>Opportunity.IsClosed</field>
+        <operation>equals</operation>
+        <value>False</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Opportunity.AccountId</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

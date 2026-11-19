@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <buckets>
+        <bucketType>number</bucketType>
+        <developerName>BucketField_55034718</developerName>
+        <masterLabel>Amount Range</masterLabel>
+        <nullTreatment>z</nullTreatment>
+        <sourceColumnName>Campaign.AQB__Transactions1__r$AQB__Amount__c</sourceColumnName>
+        <useOther>false</useOther>
+        <values>
+            <sourceValues>
+                <to>100</to>
+            </sourceValues>
+            <value>$0 - $100</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>100</from>
+                <to>200</to>
+            </sourceValues>
+            <value>$100 - $200</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>200</from>
+                <to>300</to>
+            </sourceValues>
+            <value>$200 - $300</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>300</from>
+                <to>400</to>
+            </sourceValues>
+            <value>$300 - $400</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>400</from>
+                <to>500</to>
+            </sourceValues>
+            <value>$400 - $500</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>500</from>
+                <to>1,000</to>
+            </sourceValues>
+            <value>$500 - $1000</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>1,000</from>
+                <to>2,500</to>
+            </sourceValues>
+            <value>$1000 - $2500</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>2,500</from>
+                <to>5,000</to>
+            </sourceValues>
+            <value>$2500 - $5000</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>5,000</from>
+                <to>10,000</to>
+            </sourceValues>
+            <value>$5000 - $10000</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>10,000</from>
+            </sourceValues>
+            <value>$10000+</value>
+        </values>
+    </buckets>
+    <chart>
+        <backgroundColor1>#FFFFFF</backgroundColor1>
+        <backgroundColor2>#FFFFFF</backgroundColor2>
+        <backgroundFadeDir>Diagonal</backgroundFadeDir>
+        <chartSummaries>
+            <aggregate>Unique</aggregate>
+            <axisBinding>y</axisBinding>
+            <column>Campaign.AQB__Transactions1__r$AQB__Account__c.Id</column>
+        </chartSummaries>
+        <chartType>Donut</chartType>
+        <enableHoverLabels>false</enableHoverLabels>
+        <expandOthers>true</expandOthers>
+        <groupingColumn>Campaign.AQB__Transactions1__r$AQB__CAECategory__c</groupingColumn>
+        <legendPosition>Right</legendPosition>
+        <location>CHART_BOTTOM</location>
+        <showAxisLabels>true</showAxisLabels>
+        <showPercentage>false</showPercentage>
+        <showTotal>true</showTotal>
+        <showValues>true</showValues>
+        <size>Medium</size>
+        <summaryAxisRange>Auto</summaryAxisRange>
+        <textColor>#000000</textColor>
+        <textSize>12</textSize>
+        <titleColor>#000000</titleColor>
+        <titleSize>18</titleSize>
+    </chart>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Campaign.AQB__Transactions1__r$AQB__Amount__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Unique</aggregateTypes>
+        <field>Campaign.AQB__Transactions1__r$AQB__Account__c.Id</field>
+    </columns>
+    <description>Report Type: AQC Campaigns with Transactions
+Relevant To: Gift/Pledge, Transactions
+Count of Campaign donors by contact type.</description>
+    <filter>
+        <criteriaItems>
+            <column>Campaign.AQB__Transactions1__r$AQB__Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Campaign.AQB__Transactions1__r$AQB__Voided__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>0</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Campaign.AQB__Transactions1__r$AQB__CAECategory__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Campaign Donor Count by Contact Type</name>
+    <params>
+        <name>scopeid</name>
+        <value></value>
+    </params>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Campaigns_with_Transactions__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Campaign$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

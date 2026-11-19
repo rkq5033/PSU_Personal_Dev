@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__OpportunityManagementIndex__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The formula used to calculate the settings for the OMI display (number of stars).</description>
+    <externalId>false</externalId>
+    <formula>(IF( AND(CloseDate &lt; TODAY() + 180, CloseDate &gt;= TODAY()),1,0)) +
+(IF( Probability &gt; 0.50, 1, 0))  +
+(IF (  LastActivityDate  + 30 &gt;=  TODAY(),1,0) ) +
+(IF ( AND(AQB__NextActivityDate__c &gt;= TODAY(),  AQB__NextActivityDate__c &lt;=TODAY()+30) , 1,0)) +
+(IF( AQB__DaysinCurentStage__c  &lt;= 31, 1,0)) +
+(IF( AQB__NextActivityDate__c &lt;  TODAY() , -1 ,0))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The formula used to calculate the settings for the OMI display (number of stars).</inlineHelpText>
+    <label>Opportunity Management Index Formula</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

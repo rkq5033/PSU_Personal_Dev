@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__MostRecentPledgePaymentDate__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Date of the Most Recent Pledge Payment on this Account.</description>
+    <inlineHelpText>The Date of the Most Recent Pledge Payment on this Account.</inlineHelpText>
+    <label>Most Recent Pledge Payment Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>63.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>When creating or updating an Alternate ID record with Type = PSU Id, populate PSU ID field on Contact with Nonunique Alternate Id value.</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU Alternate ID: PSUID to Contact {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Alternate ID: PSUID to Contact</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <description>Set value for PSU ID field on Contact.</description>
+        <name>Update_Contact_Record</name>
+        <label>Update Contact Record</label>
+        <locationX>176</locationX>
+        <locationY>323</locationY>
+        <inputAssignments>
+            <field>PSU_ID__c</field>
+            <value>
+                <elementReference>$Record.AQB__NonuniqueAlternateId__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.AQB__ContactReferenced__r</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Update_Contact_Record</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AQB__NonuniqueAlternateId__c</field>
+            <operator>IsChanged</operator>
+        </filters>
+        <filters>
+            <field>AQB__Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>PSU Id</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__ContactReferenced__c</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue></stringValue>
+            </value>
+        </filters>
+        <object>AQB__AlternateID__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

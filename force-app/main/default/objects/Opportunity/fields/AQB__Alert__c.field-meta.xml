@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Alert__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>An alert that should display whenever the Opportunity is displayed.</inlineHelpText>
+    <label>Alert</label>
+    <length>4000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

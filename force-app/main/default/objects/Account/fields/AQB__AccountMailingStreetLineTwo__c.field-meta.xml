@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountMailingStreetLineTwo__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>IF(FIND(&quot;^^^&quot;, AQB__InternalAcctMailStreetTwo__c) &gt; 0 , LEFT( AQB__InternalAcctMailStreetTwo__c , FIND(&quot;^^^&quot;, AQB__InternalAcctMailStreetTwo__c)-1), AQB__InternalAcctMailStreetTwo__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Second line of the Account Mailing Street Address.</inlineHelpText>
+    <label>Mailing Street Line Two</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

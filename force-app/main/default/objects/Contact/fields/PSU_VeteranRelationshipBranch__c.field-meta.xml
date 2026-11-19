@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_VeteranRelationshipBranch__c</fullName>
+    <label>VeteranRelationshipBranch</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Active Duty Air Force</fullName>
+                <default>false</default>
+                <label>Active Duty Air Force</label>
+            </value>
+            <value>
+                <fullName>Active Duty Army</fullName>
+                <default>false</default>
+                <label>Active Duty Army</label>
+            </value>
+            <value>
+                <fullName>Active Duty Coast Guard</fullName>
+                <default>false</default>
+                <label>Active Duty Coast Guard</label>
+            </value>
+            <value>
+                <fullName>Active Duty Marine Corps</fullName>
+                <default>false</default>
+                <label>Active Duty Marine Corps</label>
+            </value>
+            <value>
+                <fullName>Active Duty Navy</fullName>
+                <default>false</default>
+                <label>Active Duty Navy</label>
+            </value>
+            <value>
+                <fullName>Active Duty Space Force</fullName>
+                <default>false</default>
+                <label>Active Duty Space Force</label>
+            </value>
+            <value>
+                <fullName>Dependent (Child) Air Force</fullName>
+                <default>false</default>
+                <label>Dependent (Child) Air Force</label>
+            </value>
+            <value>
+                <fullName>Dependent (Child) Army</fullName>
+                <default>false</default>
+                <label>Dependent (Child) Army</label>
+            </value>
+            <value>
+                <fullName>Dependent (Child) Coast Guard</fullName>
+                <default>false</default>
+                <label>Dependent (Child) Coast Guard</label>
+            </value>
+            <value>
+                <fullName>Dependent (Child) Marine Corps</fullName>
+                <default>false</default>
+                <label>Dependent (Child) Marine Corps</label>
+            </value>
+            <value>
+                <fullName>Dependent (Child) Navy</fullName>
+                <default>false</default>
+                <label>Dependent (Child) Navy</label>
+            </value>
+            <value>
+                <fullName>Dependent (Child) Space Force</fullName>
+                <default>false</default>
+                <label>Dependent (Child) Space Force</label>
+            </value>
+            <value>
+                <fullName>National Guard Air Force</fullName>
+                <default>false</default>
+                <label>National Guard Air Force</label>
+            </value>
+            <value>
+                <fullName>National Guard Army</fullName>
+                <default>false</default>
+                <label>National Guard Army</label>
+            </value>
+            <value>
+                <fullName>National Guard Coast Guard</fullName>
+                <default>false</default>
+                <label>National Guard Coast Guard</label>
+            </value>
+            <value>
+                <fullName>National Guard Marine Corps</fullName>
+                <default>false</default>
+                <label>National Guard Marine Corps</label>
+            </value>
+            <value>
+                <fullName>National Guard Navy</fullName>
+                <default>false</default>
+                <label>National Guard Navy</label>
+            </value>
+            <value>
+                <fullName>National Guard Space Force</fullName>
+                <default>false</default>
+                <label>National Guard Space Force</label>
+            </value>
+            <value>
+                <fullName>Reserve Air Force</fullName>
+                <default>false</default>
+                <label>Reserve Air Force</label>
+            </value>
+            <value>
+                <fullName>Reserve Army</fullName>
+                <default>false</default>
+                <label>Reserve Army</label>
+            </value>
+            <value>
+                <fullName>Reserve Coast Guard</fullName>
+                <default>false</default>
+                <label>Reserve Coast Guard</label>
+            </value>
+            <value>
+                <fullName>Reserve Marine Corps</fullName>
+                <default>false</default>
+                <label>Reserve Marine Corps</label>
+            </value>
+            <value>
+                <fullName>Reserve Navy</fullName>
+                <default>false</default>
+                <label>Reserve Navy</label>
+            </value>
+            <value>
+                <fullName>Reserve Space Force</fullName>
+                <default>false</default>
+                <label>Reserve Space Force</label>
+            </value>
+            <value>
+                <fullName>Dependent (Spouse) Air Force</fullName>
+                <default>false</default>
+                <label>Dependent (Spouse) Air Force</label>
+            </value>
+            <value>
+                <fullName>Dependent (Spouse) Army</fullName>
+                <default>false</default>
+                <label>Dependent (Spouse) Army</label>
+            </value>
+            <value>
+                <fullName>Dependent (Spouse) Coast Guard</fullName>
+                <default>false</default>
+                <label>Dependent (Spouse) Coast Guard</label>
+            </value>
+            <value>
+                <fullName>Dependent (Spouse) Marine Corps</fullName>
+                <default>false</default>
+                <label>Dependent (Spouse) Marine Corps</label>
+            </value>
+            <value>
+                <fullName>Dependent (Spouse) Navy</fullName>
+                <default>false</default>
+                <label>Dependent (Spouse) Navy</label>
+            </value>
+            <value>
+                <fullName>Dependent (Spouse) Space Force</fullName>
+                <default>false</default>
+                <label>Dependent (Spouse) Space Force</label>
+            </value>
+            <value>
+                <fullName>Veteran Air Force</fullName>
+                <default>false</default>
+                <label>Veteran Air Force</label>
+            </value>
+            <value>
+                <fullName>Veteran Army</fullName>
+                <default>false</default>
+                <label>Veteran Army</label>
+            </value>
+            <value>
+                <fullName>Veteran Coast Guard</fullName>
+                <default>false</default>
+                <label>Veteran Coast Guard</label>
+            </value>
+            <value>
+                <fullName>Veteran Marine Corps</fullName>
+                <default>false</default>
+                <label>Veteran Marine Corps</label>
+            </value>
+            <value>
+                <fullName>Veteran Navy</fullName>
+                <default>false</default>
+                <label>Veteran Navy</label>
+            </value>
+            <value>
+                <fullName>Veteran Space Force</fullName>
+                <default>false</default>
+                <label>Veteran Space Force</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

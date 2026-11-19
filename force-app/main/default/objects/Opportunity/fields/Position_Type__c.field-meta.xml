@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Position_Type__c</fullName>
+    <label>Position Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Academic Research</fullName>
+                <default>false</default>
+                <label>Academic Research</label>
+            </value>
+            <value>
+                <fullName>Conference/Job Shadow/Externship/Etc</fullName>
+                <default>false</default>
+                <label>Conference/Job Shadow/Externship/Etc</label>
+            </value>
+            <value>
+                <fullName>Contract/Gig Experiences</fullName>
+                <default>false</default>
+                <label>Contract/Gig Experiences</label>
+            </value>
+            <value>
+                <fullName>Co-op</fullName>
+                <default>false</default>
+                <label>Co-op</label>
+            </value>
+            <value>
+                <fullName>Full-Time</fullName>
+                <default>false</default>
+                <label>Full-Time</label>
+            </value>
+            <value>
+                <fullName>Internship</fullName>
+                <default>false</default>
+                <label>Internship</label>
+            </value>
+            <value>
+                <fullName>Part-Time</fullName>
+                <default>false</default>
+                <label>Part-Time</label>
+            </value>
+            <value>
+                <fullName>Temporary/Seasonal</fullName>
+                <default>false</default>
+                <label>Temporary/Seasonal</label>
+            </value>
+            <value>
+                <fullName>Volunteer</fullName>
+                <default>false</default>
+                <label>Volunteer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

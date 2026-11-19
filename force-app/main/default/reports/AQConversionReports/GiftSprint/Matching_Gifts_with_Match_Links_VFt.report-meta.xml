@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r$RecordType</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r$AQB__RollUpPayments__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r$AQB__RollUpPledgeBalanceUnconditional__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r$AQB__RollUpPledgeBalanceConditional__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Account.AQB__Gifts_and_Pledges__r$AQB__TotalGift__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Unique</aggregateTypes>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$Name</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$AQB__MatchingAccount__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$AQB__DateOfMatch__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$AQB__MatchingTransaction__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$AQB__DesignationOfMatch__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$AQB__MatchedAccount__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$AQB__MatchedGift__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$AQB__MatchPaymentsMade__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__Gifts_and_Pledges__r.AQB__Match_Links1__r$AQB__MatchPaymentsDue__c</field>
+    </columns>
+    <description>No Filter;
+Report Type: AQC Accounts, Gifts and Pledges, Match Links;
+Report Type only returns Matching Gifts. Matched Gifts are accessible through the Matched Gift field;</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.AQB__Gifts_and_Pledges__r$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Matching Gifts with Match Links</name>
+    <params>
+        <name>co</name>
+        <value>0</value>
+    </params>
+    <reportType>AQC_Accounts_Gifts_and_Pledges_Match_Links__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Account$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

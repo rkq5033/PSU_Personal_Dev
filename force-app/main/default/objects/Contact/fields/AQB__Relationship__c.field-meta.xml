@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Relationship__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>Identifies the contact&apos;s relationship to the account. Use Primary Contact and Secondary Contact to designate the account&apos;s primary and secondary contacts. Decedent is used via the Lightening Contact Utility.</inlineHelpText>
+    <label>Account Relationship</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>AQB__Type__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Primary Contact</fullName>
+                <default>false</default>
+                <label>Primary Contact</label>
+            </value>
+            <value>
+                <fullName>Secondary Contact</fullName>
+                <default>false</default>
+                <label>Secondary Contact</label>
+            </value>
+            <value>
+                <fullName>Decedent</fullName>
+                <default>false</default>
+                <label>Decedent</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Primary Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Secondary Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Alumni</controllingFieldValue>
+            <controllingFieldValue>Non-Alumni</controllingFieldValue>
+            <valueName>Decedent</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__FirstGiftPledgeDate__c</fullName>
+    <deprecated>false</deprecated>
+    <description>This is the date of the First Gift/Pledge on this Account.</description>
+    <inlineHelpText>This is the date of the First Gift/Pledge on this Account.</inlineHelpText>
+    <label>First Gift/Pledge Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

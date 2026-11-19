@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Secondary_Credit_Less_Than_Primary_Credi</fullName>
+    <active>false</active>
+    <description>Legal Credit % cannot  exceed Gift Recognition Credit %.   OBSOLETE** OBSOLETE** OBSOLETE** OBSOLETE** OBSOLETE** OBSOLETE** OBSOLETE**,</description>
+    <errorConditionFormula>AQB__PrimaryGiftRecognitionCredit_Percent__c  &gt;  AQB__SecondaryGiftRecognitionCreditPercent__c</errorConditionFormula>
+    <errorMessage>Legal Credt % Cannot Exceed Gift Recognition Credit %  OBSOLETE** OBSOLETE** OBSOLETE** OBSOLETE** OBSOLETE**</errorMessage>
+</ValidationRule>

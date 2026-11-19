@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__No_Mobile_Phone</fullName>
+    <active>false</active>
+    <errorConditionFormula>AND( 
+ISPICKVAL(AQB__PhonePreference__c ,&quot;Mobile&quot;), 
+LEN(MobilePhone)=0
+)</errorConditionFormula>
+    <errorDisplayField>AQB__PhonePreference__c</errorDisplayField>
+    <errorMessage>You have selected &quot;Mobile&quot; as the &quot;Phone Preference&quot;, but the &quot;Mobile&quot; phone field is blank.  Please enter and save a &quot;Mobile&quot; phone before changing the &quot;Phone Preference&quot; or select a different &quot;Phone Preference&quot;.</errorMessage>
+</ValidationRule>

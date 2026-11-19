@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__PropensitytoRenew__c</fullName>
+    <deprecated>false</deprecated>
+    <description>High - Very Likely To Renew Season Tickets (Top 25% Of Season Ticket Holders To Renew)
+Medium - More Likely Than Not To Renew Season Tickets (Middle 50% Of Season Ticket Holders To Renew)
+Low - Least Likely To Renew (Bottom 25% Of Season Ticket Holders To Renew)</description>
+    <externalId>false</externalId>
+    <inlineHelpText>High - Very Likely To Renew Season Tickets (Top 25% Of Season Ticket Holders To Renew)
+Medium - More Likely Than Not To Renew Season Tickets (Middle 50% Of Season Ticket Holders To Renew)
+Low - Least Likely To Renew (Bottom 25% Of Season Ticket Holders To Renew)</inlineHelpText>
+    <label>Propensity to Renew</label>
+    <length>10</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

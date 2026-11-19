@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_assignMdl_hasChangeInglobUltimate__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether the global ultimate of the entity has changed at 2 or more times in the last 12 months.- If true, the global ultimate has changed at 2 or more times in the last 12 months.- If false, the global ultimate has changed no more than once in the last 12 months.</description>
+    <inlineHelpText>Indicates whether the global ultimate of the entity has changed at 2 or more times in the last 12 months.- If true, the global ultimate has changed at 2 or more times in the last 12 months.- If false, the global ultimate has changed no more than once in the last 12 months.</inlineHelpText>
+    <label>Assessment Assign Model Global Ult Indc</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

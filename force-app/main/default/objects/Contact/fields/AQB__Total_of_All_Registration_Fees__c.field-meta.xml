@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Total_of_All_Registration_Fees__c</fullName>
+    <deprecated>false</deprecated>
+    <inlineHelpText>The total amount of registration fees paid by this contact for all registrations.</inlineHelpText>
+    <label>Total of All Registration Fees</label>
+    <precision>11</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

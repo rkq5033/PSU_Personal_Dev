@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__FName__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Formal Name for this Contact as defined in either the linked Name record or the Contact&apos;s Automatic Formal Name, or formatted by the Formal Name formula.</description>
+    <externalId>false</externalId>
+    <formula>IF( NOT(ISBLANK(AQB__FNLink__c)),   AQB__FNLink__r.AQB__Name__c  ,
+IF(NOT(ISBLANK(AQB__AutomatedFormalName__c)), AQB__AutomatedFormalName__c,
+(IF(TEXT(Salutation)&lt;&gt; &quot;&quot; ,   AQB__SalutationLink__r.AQB__AddressSalutation__c &amp; &quot; &quot;,&quot;&quot;)&amp;
+
+IF(FirstName &lt;&gt; &quot;&quot;,   FirstName &amp; &quot; &quot;,&quot;&quot;) &amp;
+
+IF(MiddleName &lt;&gt; &quot;&quot;, MiddleName &amp; &quot; &quot;,&quot;&quot;)) &amp;
+
+IF(AQB__MaidenName__c&lt;&gt; &quot;&quot;,  AQB__MaidenName__c   &amp; &quot; &quot;, &quot;&quot;) &amp;
+
+LastName &amp;
+
+IF (Suffix &lt;&gt; &quot;&quot;, &quot;, &quot; &amp; Suffix, &quot;&quot;)))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>This is the Contact Mailing Name (external to PSU) as defined by the Names Definition object. Includes prefix, if provided.</inlineHelpText>
+    <label>Formal Name</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opp_Must_Be_Solicited</fullName>
+    <active>false</active>
+    <description>Prevents the update of an Opportunity Stage to Closed - Successful if the Stage is not currently Solicited.</description>
+    <errorConditionFormula>AND( 
+   ISCHANGED( StageName ) ,
+   ISPICKVAL( StageName , &apos;Closed - Successful&apos;) ,
+   NOT( ISPICKVAL( PRIORVALUE( StageName ) , &apos;Solicited&apos;) )
+)</errorConditionFormula>
+    <errorMessage>This Opportunity cannot be closed until it has been solicited.</errorMessage>
+</ValidationRule>

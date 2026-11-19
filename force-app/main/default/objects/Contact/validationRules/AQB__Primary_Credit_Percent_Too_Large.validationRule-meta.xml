@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Primary_Credit_Percent_Too_Large</fullName>
+    <active>false</active>
+    <description>Legal Credit % Cannot Exceed 100</description>
+    <errorConditionFormula>AQB__PrimaryGiftRecognitionCredit_Percent__c  &gt; 1</errorConditionFormula>
+    <errorDisplayField>AQB__PrimaryGiftRecognitionCredit_Percent__c</errorDisplayField>
+    <errorMessage>Legal Credit % Cannot Exceed 100</errorMessage>
+</ValidationRule>

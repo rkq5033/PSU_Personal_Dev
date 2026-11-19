@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>ASSIGN_PastBusiness</name>
+        <label>Set Past Business</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>varNewType</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Past Business</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_ExistingRecords</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>ASSIGN_PastHome</name>
+        <label>Set Past Home</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>varNewType</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Past Home</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Update_ExistingRecords</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <description>For record types id included in update, sets new value for the record&apos;s Type picklist.</description>
+        <name>DEC_Type</name>
+        <label>Type</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>OUTCOME_isHome</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AQB__Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Home</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>ASSIGN_PastHome</targetReference>
+            </connector>
+            <label>Home</label>
+        </rules>
+        <rules>
+            <name>OUTCOME_isBusiness</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.AQB__Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Business</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>ASSIGN_PastBusiness</targetReference>
+            </connector>
+            <label>Business</label>
+        </rules>
+    </decisions>
+    <description>For Address/Phone record types, sets other Home/Business Alternate Channel records to Past/Former</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU Alt Channel After Save Archive Existing {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Alt Channel After Save Archive Existing</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <description>Updates existing records matching Looksups/Type but excluding new record.</description>
+        <name>Update_ExistingRecords</name>
+        <label>Update Existing Records</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <filterLogic>1 AND 2 AND 3 AND 4 AND 5 AND 6</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AQB__Type__c</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>RecordTypeId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.RecordTypeId</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Good</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__Contact__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AQB__Contact__c</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__Account__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AQB__Account__c</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>AQB__Last_Use__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Status__c</field>
+            <value>
+                <stringValue>Former</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>AQB__Type__c</field>
+            <value>
+                <elementReference>varNewType</elementReference>
+            </value>
+        </inputAssignments>
+        <object>AQB__AQAddress__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>DEC_Type</targetReference>
+        </connector>
+        <filterFormula>OR(
+{!$Record.RecordType.DeveloperName} = &apos;Address&apos;,
+{!$Record.RecordType.DeveloperName} = &apos;Telephone&apos;
+)</filterFormula>
+        <object>AQB__AQAddress__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+    <variables>
+        <description>Stores new value for Alternate Channel Type</description>
+        <name>varNewType</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

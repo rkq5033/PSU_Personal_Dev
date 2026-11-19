@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Account_Greeting_Length</fullName>
+    <active>false</active>
+    <description>Limits the length of this field to 200 characters.</description>
+    <errorConditionFormula>IF( LEN( AQB__Greeting__c ) &gt; 200, true, false)</errorConditionFormula>
+    <errorDisplayField>AQB__Greeting__c</errorDisplayField>
+    <errorMessage>The data for Account Greeting is longer than the maximum allowed length of 200 characters.</errorMessage>
+</ValidationRule>

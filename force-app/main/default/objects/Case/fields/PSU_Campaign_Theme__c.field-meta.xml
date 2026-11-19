@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Campaign_Theme__c</fullName>
+    <label>Campaign Theme</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>PSU_Campaign_Imperative__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>PSU_Campaign_Theme</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Open Doors</controllingFieldValue>
+            <valueName>Open Doors</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Impact the World</controllingFieldValue>
+            <valueName>Human Health</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Impact the World</controllingFieldValue>
+            <valueName>Water, Food, &amp; Energy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Impact the World</controllingFieldValue>
+            <valueName>Economic Prosperity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transformative Experiences</controllingFieldValue>
+            <valueName>Global Engagement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transformative Experiences</controllingFieldValue>
+            <valueName>Digital Innovation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transformative Experiences</controllingFieldValue>
+            <valueName>Arts &amp; Humanities</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Excellence</controllingFieldValue>
+            <valueName>Excellence</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

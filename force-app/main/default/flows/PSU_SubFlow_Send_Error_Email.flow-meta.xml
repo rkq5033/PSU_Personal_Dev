@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <description>Sends error email.</description>
+        <name>Send_Error_Email</name>
+        <label>Send Error Email</label>
+        <locationX>176</locationX>
+        <locationY>242</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailAddresses</name>
+            <value>
+                <elementReference>varEmailAddress</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <stringValue>{!varFlowName} flow has experienced an error.</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <stringValue>&lt;p&gt;{!varFlowName} + &quot; experienced the following error: &quot; + {!varError} + &quot; while attempting to update &quot; + &lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;{!varCurrentRecord} &lt;/span&gt; + &quot; on &quot; + TEXT( {!$Flow.CurrentDate} )&lt;/p&gt;</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+        </inputParameters>
+        <inputParameters>
+            <name>useLineBreaks</name>
+        </inputParameters>
+        <inputParameters>
+            <name>recipientId</name>
+            <value>
+                <elementReference>varEmailAddress</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>62.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Gathers all the error and flow details and puts them into a collection.</description>
+        <name>ASSIGN_Assemble_Error_Details</name>
+        <label>Assemble Error Details</label>
+        <locationX>176</locationX>
+        <locationY>134</locationY>
+        <assignmentItems>
+            <assignToReference>collErrorDetailList</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>varFlowName</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>collErrorDetailList</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>varEmailAddress</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>collErrorDetailList</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>varError</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>collErrorDetailList</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>varCurrentRecord</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Send_Error_Email</targetReference>
+        </connector>
+    </assignments>
+    <description>Sends error email if flow has error.</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU_ {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU_SubFlow_Send_Error_Email</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>ASSIGN_Assemble_Error_Details</targetReference>
+        </connector>
+    </start>
+    <status>Obsolete</status>
+    <variables>
+        <description>Holds the values of the varFlowName, varError, and varEmailAddress variables.</description>
+        <name>collErrorDetailList</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Holds the record that was in memory from parent flow.</description>
+        <name>varCurrentRecord</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Email address of those that need notified of error.</description>
+        <name>varEmailAddress</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Error message from flow</description>
+        <name>varError</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Name of flow sending the error</description>
+        <name>varFlowName</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

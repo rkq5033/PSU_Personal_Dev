@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Ethnicity__c</fullName>
+    <deprecated>false</deprecated>
+    <description>A picklist of values that describe the Contact&apos;s ethnic background.</description>
+    <inlineHelpText>A picklist of values that describe the Contact&apos;s ethnic background.</inlineHelpText>
+    <label>Ethnicity</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Hispanic or Latino, regardless of race</fullName>
+                <default>false</default>
+                <label>Hispanic or Latino, regardless of race</label>
+            </value>
+            <value>
+                <fullName>American Indian or Alaska Native</fullName>
+                <default>false</default>
+                <label>American Indian or Alaska Native</label>
+            </value>
+            <value>
+                <fullName>Asian</fullName>
+                <default>false</default>
+                <label>Asian</label>
+            </value>
+            <value>
+                <fullName>Black or African American</fullName>
+                <default>false</default>
+                <label>Black or African American</label>
+            </value>
+            <value>
+                <fullName>Native Hawaiian and Other Pacific Islander</fullName>
+                <default>false</default>
+                <label>Native Hawaiian and Other Pacific Islander</label>
+            </value>
+            <value>
+                <fullName>White</fullName>
+                <default>false</default>
+                <label>White</label>
+            </value>
+            <value>
+                <fullName>Race and ethnicity unknown</fullName>
+                <default>false</default>
+                <label>Race and ethnicity unknown</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

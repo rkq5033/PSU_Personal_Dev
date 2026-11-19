@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Case_Non_linked_Employer_Name__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>The name of the Employer for this Employment record (if not a Linked Employer).</inlineHelpText>
+    <label>Non-linked Employer Name</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Type__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Method__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__ChartofAccounts__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Amount__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r$AQB__CampaignFund__c</field>
+    </columns>
+    <columns>
+        <field>Account.AQB__AGifts__r$AQB__AccountId__c</field>
+    </columns>
+    <description>Report Type: AQC - Accounts w/ GiftPledge and Transaction
+Relevant To: Gift/Pledge, Transactions
+Gifts with matching gift payments.</description>
+    <filter>
+        <criteriaItems>
+            <column>Account.AQB__AGifts__r$RecordType</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>AQB__Gift__c.AQB__MatchingGift</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Type__c</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>equals</operator>
+            <value>Payment</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Month</dateGranularity>
+        <field>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Date__c</field>
+        <sortOrder>Desc</sortOrder>
+    </groupingsDown>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Account.AQB__AGifts__r$Name</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Gifts w/ Matching Gift Payments</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Accounts_with_Gifts_and_Transactions__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Account.AQB__AGifts__r.AQB__Transactions2__r$AQB__Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

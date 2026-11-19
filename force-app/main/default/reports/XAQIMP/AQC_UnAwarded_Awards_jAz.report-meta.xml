@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Award__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Award__c$AQB__TermofAward__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Award__c$AQB__AwardType__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Award__c$AQB__AwardedBy__c</field>
+    </columns>
+    <crossFilters>
+        <criteriaItems>
+            <column>AQB__StartDate__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>lessOrEqual</operator>
+            <value>TODAY</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>AQB__EndDate__c</column>
+            <isUnlocked>false</isUnlocked>
+            <operator>greaterOrEqual</operator>
+            <value>TODAY</value>
+        </criteriaItems>
+        <operation>without</operation>
+        <primaryTableColumn>AQB__Award__c$Id</primaryTableColumn>
+        <relatedTable>AQB__AwardRecipients__c</relatedTable>
+        <relatedTableJoinColumn>AQB__AwardId__c</relatedTableJoinColumn>
+    </crossFilters>
+    <description>Report Type: AQC Awards
+Relevant To: Miscellaneous
+Awards with no Award Recipient when the start date is prior to today.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>AQB__Award__c$AQB__LLChartofAccountsId__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>AQC Un-Awarded Awards</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_Awards__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>false</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Award__c$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

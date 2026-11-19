@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>58.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <description>Is this a new record? Is this an update to an existing record.</description>
+        <name>DEC_Is_New</name>
+        <label>Is New?</label>
+        <locationX>314</locationX>
+        <locationY>323</locationY>
+        <defaultConnector>
+            <targetReference>Update_Unit_Field</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Is Update?</defaultConnectorLabel>
+        <rules>
+            <name>Is_New_Decision</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>formulaIsNew</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Populate_Owner_Unit_and_Unit</targetReference>
+            </connector>
+            <label>Is New?</label>
+        </rules>
+    </decisions>
+    <description>Autopopulates &apos;unit&apos; and &apos;owner unit&apos; fields on Notes &amp; Comments object. Both on create and on update actions trigger this flow.</description>
+    <environments>Default</environments>
+    <formulas>
+        <description>Looks to see if a record is new.</description>
+        <name>formulaIsNew</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW()</expression>
+    </formulas>
+    <interviewLabel>PSU Notes &amp; Comments Unit Autopopulate {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Notes &amp; Comments Unit Autopopulate</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <description>Auto-populate &apos;Unit&apos; and Owner Unit fields with unit of the user who created the record and Unit with the user that created the record.</description>
+        <name>Populate_Owner_Unit_and_Unit</name>
+        <label>Populate Owner Unit  and Unit</label>
+        <locationX>50</locationX>
+        <locationY>431</locationY>
+        <faultConnector>
+            <targetReference>Send_error_email_on_Create</targetReference>
+        </faultConnector>
+        <inputAssignments>
+            <field>AQB__OwnerUnit__c</field>
+            <value>
+                <elementReference>$Record.CreatedBy.AQB__Unit__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>PSU_Unit__c</field>
+            <value>
+                <elementReference>$User.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <description>Update Unit field with the user that is updating the record.</description>
+        <name>Update_Unit_Field</name>
+        <label>Update Unit Field</label>
+        <locationX>578</locationX>
+        <locationY>431</locationY>
+        <faultConnector>
+            <targetReference>Send_error_email_on_Update</targetReference>
+        </faultConnector>
+        <inputAssignments>
+            <field>PSU_Unit__c</field>
+            <value>
+                <elementReference>$User.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>188</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>DEC_Is_New</targetReference>
+        </connector>
+        <object>AQB__NotesAndComments__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+    <subflows>
+        <description>Calls PSU_SubFlow_Send_Error_Email subflow to send error email.</description>
+        <name>Send_error_email_on_Create</name>
+        <label>Send error email on Create</label>
+        <locationX>314</locationX>
+        <locationY>539</locationY>
+        <flowName>PSU_SubFlow_Send_Error_Email</flowName>
+        <inputAssignments>
+            <name>varCurrentRecord</name>
+            <value>
+                <elementReference>varCurrentRecord</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <name>varEmailAddress</name>
+            <value>
+                <stringValue>tec5420@psu.edu</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <name>varError</name>
+            <value>
+                <elementReference>$Flow.FaultMessage</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <name>varFlowName</name>
+            <value>
+                <elementReference>varFlowName</elementReference>
+            </value>
+        </inputAssignments>
+    </subflows>
+    <subflows>
+        <description>Calls PSU_SubFlow_Send_Error_Email subflow to send error email.</description>
+        <name>Send_error_email_on_Update</name>
+        <label>Send error email on Update</label>
+        <locationX>842</locationX>
+        <locationY>539</locationY>
+        <flowName>PSU_SubFlow_Send_Error_Email</flowName>
+        <inputAssignments>
+            <name>varCurrentRecord</name>
+            <value>
+                <elementReference>varCurrentRecord</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <name>varEmailAddress</name>
+            <value>
+                <stringValue>tec5420@psu.edu</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <name>varError</name>
+            <value>
+                <elementReference>$Flow.FaultMessage</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <name>varFlowName</name>
+            <value>
+                <elementReference>varFlowName</elementReference>
+            </value>
+        </inputAssignments>
+    </subflows>
+    <variables>
+        <description>Holds the current record Id.</description>
+        <name>varCurrentRecord</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Hold the flow name.</description>
+        <name>varFlowName</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <stringValue>PSU Notes &amp; Comments Unit Autopopulate</stringValue>
+        </value>
+    </variables>
+</Flow>

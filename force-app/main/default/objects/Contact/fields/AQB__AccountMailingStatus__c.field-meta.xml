@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountMailingStatus__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>IF (AQB__HouseholdAccount__c = null,
+TEXT(Account.AQB__BillingStatus__c ),
+TEXT(AQB__HouseholdAccount__r.AQB__BillingStatus__c ))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>The Status indicates the relative mailability of this  address. See the link &apos;Help for this Page&apos; under Affinaquest Links for a full explanation.</inlineHelpText>
+    <label>Account Mailing Address Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

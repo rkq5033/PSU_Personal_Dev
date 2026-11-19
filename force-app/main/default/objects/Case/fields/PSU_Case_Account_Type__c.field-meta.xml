@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Case_Account_Type__c</fullName>
+    <description>A picklist of the highest level categorization of this Account. The category can be further described in the Secondary Type field.</description>
+    <inlineHelpText>A picklist of the highest level categorization of this Account. The category can be further described in the Secondary Type field.</inlineHelpText>
+    <label>Account Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>PSU_Case_Account_Record_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Alumni Affiliate Group</fullName>
+                <default>false</default>
+                <label>Alumni Affiliate Group</label>
+            </value>
+            <value>
+                <fullName>Alumni Groups</fullName>
+                <default>false</default>
+                <label>Alumni Groups</label>
+            </value>
+            <value>
+                <fullName>Association/Club/Council/Commission/Group/Institute/Society/Union</fullName>
+                <default>false</default>
+                <label>Association/Club/Council/Commission/Group/Institute/Society/Union</label>
+            </value>
+            <value>
+                <fullName>Campaign Committee</fullName>
+                <default>false</default>
+                <label>Campaign Committee</label>
+            </value>
+            <value>
+                <fullName>Campus</fullName>
+                <default>false</default>
+                <label>Campus</label>
+            </value>
+            <value>
+                <fullName>Charity</fullName>
+                <default>false</default>
+                <label>Charity</label>
+            </value>
+            <value>
+                <fullName>Club</fullName>
+                <default>false</default>
+                <label>Club</label>
+            </value>
+            <value>
+                <fullName>College/School</fullName>
+                <default>false</default>
+                <label>College/School</label>
+            </value>
+            <value>
+                <fullName>Committee</fullName>
+                <default>false</default>
+                <label>Committee</label>
+            </value>
+            <value>
+                <fullName>Department/Unit</fullName>
+                <default>false</default>
+                <label>Department/Unit</label>
+            </value>
+            <value>
+                <fullName>Donor-Advised Fund</fullName>
+                <default>false</default>
+                <label>Donor-Advised Fund</label>
+            </value>
+            <value>
+                <fullName>Foundation</fullName>
+                <default>false</default>
+                <label>Foundation</label>
+            </value>
+            <value>
+                <fullName>Government/Military</fullName>
+                <default>false</default>
+                <label>Government/Military</label>
+            </value>
+            <value>
+                <fullName>Greek Society</fullName>
+                <default>false</default>
+                <label>Greek Society</label>
+            </value>
+            <value>
+                <fullName>Household</fullName>
+                <default>false</default>
+                <label>Household</label>
+            </value>
+            <value>
+                <fullName>Institution</fullName>
+                <default>false</default>
+                <label>Institution</label>
+            </value>
+            <value>
+                <fullName>Institutional Boards and Committees</fullName>
+                <default>false</default>
+                <label>Institutional Boards and Committees</label>
+            </value>
+            <value>
+                <fullName>Institution - Non-PSU</fullName>
+                <default>false</default>
+                <label>Institution - Non-PSU</label>
+            </value>
+            <value>
+                <fullName>Non/Not for Profit Organization</fullName>
+                <default>false</default>
+                <label>Non/Not for Profit Organization</label>
+            </value>
+            <value>
+                <fullName>Not/Non-Profit Organization/Foundation</fullName>
+                <default>false</default>
+                <label>Not/Non-Profit Organization/Foundation</label>
+            </value>
+            <value>
+                <fullName>Organization</fullName>
+                <default>false</default>
+                <label>Organization</label>
+            </value>
+            <value>
+                <fullName>Private</fullName>
+                <default>false</default>
+                <label>Private</label>
+            </value>
+            <value>
+                <fullName>PSAA Alumni Affiliate Group</fullName>
+                <default>false</default>
+                <label>PSAA Alumni Affiliate Group</label>
+            </value>
+            <value>
+                <fullName>Public</fullName>
+                <default>false</default>
+                <label>Public</label>
+            </value>
+            <value>
+                <fullName>State Owned</fullName>
+                <default>false</default>
+                <label>State Owned</label>
+            </value>
+            <value>
+                <fullName>Student Organization</fullName>
+                <default>false</default>
+                <label>Student Organization</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Household</controllingFieldValue>
+            <valueName>Household</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Affiliated Organization</controllingFieldValue>
+            <valueName>Alumni Groups</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Affiliated Organization</controllingFieldValue>
+            <valueName>Campaign Committee</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Affiliated Organization</controllingFieldValue>
+            <controllingFieldValue>Not/Non-Profit Organization</controllingFieldValue>
+            <valueName>Donor-Advised Fund</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Affiliated Organization</controllingFieldValue>
+            <valueName>Institutional Boards and Committees</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Affiliated Organization</controllingFieldValue>
+            <valueName>PSAA Alumni Affiliate Group</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Affiliated Organization</controllingFieldValue>
+            <valueName>Student Organization</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Corporation</controllingFieldValue>
+            <valueName>Private</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Corporation</controllingFieldValue>
+            <valueName>Public</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Corporation</controllingFieldValue>
+            <valueName>State Owned</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Government/Military</controllingFieldValue>
+            <valueName>Government/Military</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Unit</controllingFieldValue>
+            <valueName>Campus</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Unit</controllingFieldValue>
+            <valueName>College/School</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Unit</controllingFieldValue>
+            <valueName>Department/Unit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Unit</controllingFieldValue>
+            <valueName>Institution</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Institutional Unit – Non-PSU</controllingFieldValue>
+            <valueName>Institution - Non-PSU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Not/Non-Profit Organization</controllingFieldValue>
+            <controllingFieldValue>Organization</controllingFieldValue>
+            <valueName>Foundation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Not/Non-Profit Organization</controllingFieldValue>
+            <valueName>Not/Non-Profit Organization/Foundation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Organization</controllingFieldValue>
+            <valueName>Association/Club/Council/Commission/Group/Institute/Society/Union</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Organization</controllingFieldValue>
+            <valueName>Charity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Organization</controllingFieldValue>
+            <valueName>Club</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Organization</controllingFieldValue>
+            <valueName>Non/Not for Profit Organization</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Organization</controllingFieldValue>
+            <valueName>Organization</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

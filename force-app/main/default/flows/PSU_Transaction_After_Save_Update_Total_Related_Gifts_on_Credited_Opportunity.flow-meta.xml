@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <description>Sum all Transactions related to the Credited Opportunity.</description>
+        <name>ASSIGN_TotalTransactions</name>
+        <label>Total Transactions</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>varTransactionTotal</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>LOOP_SumRelatedTransactions.AQB__Amount__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>LOOP_SumRelatedTransactions</targetReference>
+        </connector>
+    </assignments>
+    <description>Totals all related Transactions related to an Opportunity and updates the Total Related Gifts field.</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU Transaction After Save Update Total Related Gifts on Credited Opportunity {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Transaction After Save Update Total Related Gifts on Credited Opportunity</label>
+    <loops>
+        <description>Loop through all Transactions related to the Credited Opportunity to add them to the total.</description>
+        <name>LOOP_SumRelatedTransactions</name>
+        <label>Sum Related Transactions</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <collectionReference>GET_Transactions</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>ASSIGN_TotalTransactions</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>UPD_CreditedOpportunity</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <description>Get all Transactions related to the Credited Opportunity</description>
+        <name>GET_Transactions</name>
+        <label>Get Transactions</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>LOOP_SumRelatedTransactions</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AQB__CreditedOpportunity__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AQB__CreditedOpportunity__r.Id</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>AQB__Amount__c</field>
+            <operator>GreaterThan</operator>
+            <value>
+                <numberValue>0.0</numberValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>AQB__Transaction__c</object>
+        <sortField>AQB__Date__c</sortField>
+        <sortOrder>Desc</sortOrder>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <description>Update the Credited Opportunity with the sum of all linked Transactions.</description>
+        <name>UPD_CreditedOpportunity</name>
+        <label>Update Credited Opportunity</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>PSU_Total_Related_Gifts__c</field>
+            <value>
+                <elementReference>varTransactionTotal</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.AQB__CreditedOpportunity__r</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>GET_Transactions</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>AQB__CreditedOpportunity__c</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>AQB__Transaction__c</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Obsolete</status>
+    <variables>
+        <name>varTransactionTotal</name>
+        <dataType>Currency</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <scale>2</scale>
+    </variables>
+</Flow>

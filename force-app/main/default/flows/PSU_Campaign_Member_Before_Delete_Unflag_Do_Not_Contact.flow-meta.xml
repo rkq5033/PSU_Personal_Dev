@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <description>When Contact is deleted from Do Not Contact campaign, the Contact&apos;s Do Not Contact flag is unchecked</description>
+    <environments>Default</environments>
+    <interviewLabel>PSU Campaign Member Before Delete Unflag Do Not Contact {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>PSU Campaign Member Before Delete Unflag Do Not Contact</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Remove_Contact_Do_Not_Contact_Flag</name>
+        <label>Remove Contact Do Not Contact Flag</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>AQB__DoNotContact__c</field>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record.Contact</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Remove_Contact_Do_Not_Contact_Flag</targetReference>
+        </connector>
+        <filterFormula>AND(
+{!$Record.Campaign.Name} = &apos;Do Not Contact&apos;,
+{!$Record.Campaign.RecordType.DeveloperName} = &apos;ContactPreferenceList&apos;)</filterFormula>
+        <object>CampaignMember</object>
+        <recordTriggerType>Delete</recordTriggerType>
+        <triggerType>RecordBeforeDelete</triggerType>
+    </start>
+    <status>Obsolete</status>
+</Flow>

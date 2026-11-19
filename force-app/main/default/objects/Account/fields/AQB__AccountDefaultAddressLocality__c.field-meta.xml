@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountDefaultAddressLocality__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>if(LEN(   AQB__AccountDefaultCity__c   )&gt;0,  AQB__AccountDefaultCity__c &amp; &quot;, &quot; , &quot;&quot; )&amp; 
+if(LEN(   AQB__AccountDefaultStateProvince__c  )&gt;0,  AQB__AccountDefaultStateProvince__c &amp; &quot; &quot; , &quot;&quot; )&amp; 
+if(LEN(   AQB__AccountDefaultZipCode__c   )&gt;0,  AQB__AccountDefaultZipCode__c ,&quot;&quot;) &amp; 
+If(LEN(   AQB__AccountDefaultCountry__c  ) &gt;0, IF(  AQB__AccountDefaultCountry__c = &quot;USA&quot;, &quot;&quot;, &quot;, &quot; &amp;  AQB__AccountDefaultCountry__c ) ,&quot;&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Single field containing the City, State/Province, Postal Code, and Country of the Account Mailing Address.</inlineHelpText>
+    <label>Permanent Address Locality</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

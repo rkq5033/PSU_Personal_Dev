@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__CampaignFund__c.AQB__IsActive__c</field>
+    </columns>
+    <columns>
+        <field>AQB__CampaignFund__c.AQB__Status__c</field>
+    </columns>
+    <columns>
+        <field>AQB__CampaignFund__c.AQB__StartDate__c</field>
+    </columns>
+    <columns>
+        <field>AQB__CampaignFund__c.AQB__EndDate__c</field>
+    </columns>
+    <columns>
+        <field>AQB__CampaignFund__c.AQB__Description__c</field>
+    </columns>
+    <columns>
+        <field>AQB__CampaignFund__c.AQCV_ConversionID__c</field>
+    </columns>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>CUST_RECORDTYPE</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Fundraising Campaigns</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$AQB__CampaignFund__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__CampaignFund__c.AQB__EndDate__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__CertifiedZipCode__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The certified zip code of the contact address.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The certified zip code of the contact address.</inlineHelpText>
+    <label>Certified Zip Code</label>
+    <length>20</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

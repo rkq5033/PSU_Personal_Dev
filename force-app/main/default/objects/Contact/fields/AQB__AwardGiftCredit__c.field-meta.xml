@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AwardGiftCredit__c</fullName>
+    <defaultValue>false</defaultValue>
+    <deprecated>false</deprecated>
+    <inlineHelpText>If checked, this contact will default to receiving a gift credit when a gift is processed for the account to which it is associated.  This is now set through a workflow associated with the primary and secondary gift credit recognition percentages.</inlineHelpText>
+    <label>Award Gift Credit</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

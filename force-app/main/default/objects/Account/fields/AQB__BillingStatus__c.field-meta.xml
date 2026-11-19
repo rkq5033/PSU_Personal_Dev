@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__BillingStatus__c</fullName>
+    <deprecated>false</deprecated>
+    <description>A description of the validity of this address.  &apos;Returned by the post office&apos; is an intermediate condition indicating that it has been returned, but you may not yet wish to declare the address as &apos;Lost&apos;.</description>
+    <inlineHelpText>A description of the validity of this address.  &apos;Returned by the post office&apos; is an intermediate condition indicating that it has been returned, but you may not yet wish to declare the address as &apos;Lost&apos;.</inlineHelpText>
+    <label>Mailing Address Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Deceased</fullName>
+                <default>false</default>
+                <label>Deceased</label>
+            </value>
+            <value>
+                <fullName>INACTIVE</fullName>
+                <default>false</default>
+                <label>INACTIVE</label>
+            </value>
+            <value>
+                <fullName>Good</fullName>
+                <default>false</default>
+                <label>Good</label>
+            </value>
+            <value>
+                <fullName>Former</fullName>
+                <default>false</default>
+                <label>Former</label>
+            </value>
+            <value>
+                <fullName>Returned by Post Office</fullName>
+                <default>false</default>
+                <label>Returned by Post Office</label>
+            </value>
+            <value>
+                <fullName>Bad – Do Not Use</fullName>
+                <default>false</default>
+                <label>Bad – Do Not Use</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

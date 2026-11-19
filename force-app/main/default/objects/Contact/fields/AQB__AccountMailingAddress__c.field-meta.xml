@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__AccountMailingAddress__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>IF (AQB__HouseholdAccount__c = null,
+Account.BillingStreet &amp; BR() &amp; Account.AQB__BillingLocality__c,
+AQB__HouseholdAccount__r.BillingStreet &amp; BR() &amp; AQB__HouseholdAccount__r.AQB__BillingLocality__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Default Street, Default City, Default State/Province, Default PostalCode, and Default Country (if not USA) formatted for use to display on the Contact screen and HTML emails. This field should not be used in mail merges.</inlineHelpText>
+    <label>Account Mailing Address</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

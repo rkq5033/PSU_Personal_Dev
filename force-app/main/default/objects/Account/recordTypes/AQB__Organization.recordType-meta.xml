@@ -1,0 +1,1284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__Organization</fullName>
+    <active>false</active>
+    <compactLayoutAssignment>AQB__Organization</compactLayoutAssignment>
+    <description>Group other than a corporation or household.</description>
+    <label>Organization</label>
+    <picklistValues>
+        <picklist>AQB__AccountDefaultAddressDistrict__c</picklist>
+        <values>
+            <fullName>District One</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountDefaultAddressRegion__c</picklist>
+        <values>
+            <fullName>Region One</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountDefaultInstitutionalArea1__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountDefaultInstitutionalArea2__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountDefaultInstitutionalArea3__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountDefaultInstitutionalArea4__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountDefaultStatus__c</picklist>
+        <values>
+            <fullName>Good</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INACTIVE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Returned by Post Office</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountDefaultType__c</picklist>
+        <values>
+            <fullName>Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seasonal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vacation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountStatus__c</picklist>
+        <values>
+            <fullName>Active</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Deceased</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbanded</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INACTIVE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__AccountType__c</picklist>
+        <values>
+            <fullName>Association%2FClub%2FCouncil%2FCommission%2FGroup%2FInstitute%2FSociety%2FUnion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Charity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Club</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Foundation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non%2FNot for Profit Organization</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Organization</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__BillingAddressType__c</picklist>
+        <values>
+            <fullName>Business</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__BillingDistrict__c</picklist>
+        <values>
+            <fullName>District One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>District Three</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>District Two</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__BillingMailingLists__c</picklist>
+        <values>
+            <fullName>Newsletter</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__BillingRegion__c</picklist>
+        <values>
+            <fullName>Region One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Region Three</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Region Two</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__BillingStatus__c</picklist>
+        <values>
+            <fullName>Deceased</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Good</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>INACTIVE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Returned by Post Office</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__BillingTimeZone__c</picklist>
+        <values>
+            <fullName>ACT Australia Central Time GMT%2B9%3A30</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AET Australia Eastern Time GMT%2B10%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AGT Argentina Standard Time GMT-3%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ART %28Arabic%29 Egypt Standard Time GMT%2B2%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AST Alaska Standard Time GMT-9%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BET Brazil Eastern Time GMT-3%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BST Bangladesh Standard Time GMT%2B6%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CAT Central African Time GMT-1%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CNT Canada Newfoundland Time GMT-3%3A30</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CST Central Standard Time GMT-6%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CTT China Taiwan Time GMT%2B8%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EAT Eastern African Time GMT%2B3%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ECT European Central Time GMT%2B1%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EET Eastern European Time GMT%2B2%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EST Eastern Standard Time GMT-5%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GMT Greenwich Mean Time GMT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HST Hawaii Standard Time GMT-10%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IET Indiana Eastern Standard Time GMT-5%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IST India Standard Time GMT%2B5%3A30</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>JST Japan Standard Time GMT%2B9%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MET Middle East Time GMT%2B3%3A30</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MIT Midway Islands Time GMT-11%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MST Mountain Standard Time GMT-7%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NET Near East Time GMT%2B4%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NST New Zealand Standard Time GMT%2B12%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PLT Pakistan Lahore Time GMT%2B5%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PNT Phoenix Standard Time GMT-7%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PRT Puerto Rico and US Virgin Islands Time GMT-4%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PST Pacific Standard Time GMT-8%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SST Solomon Standard Time GMT%2B11%3A00</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UTC Universal Coordinated Time GMT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VST Vietnam Standard Time GMT%2B7%3A00</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__CapacitySource__c</picklist>
+        <values>
+            <fullName>DonorSearch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Screening</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wealth Engine</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Capacity__c</picklist>
+        <values>
+            <fullName>A - %241%2C000%2C000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AA - %245%2C000%2C000%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AAA - %2420 million%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B - %24500%2C000-999%2C999</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>C - %24250%2C000-499%2C999</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>D - %241000%2C000 - %24249%2C999</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E- %2410%2C000 to %2499%2C999</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>F - Not Rated</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__CommunicationsManaged__c</picklist>
+        <values>
+            <fullName>Managed Communication One</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__CustomerPriority__c</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__DefaultAnonymityLevel__c</picklist>
+        <values>
+            <fullName>Totally Anonymous</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__DisqualifiedReason__c</picklist>
+        <values>
+            <fullName>Does not have the resources to give</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poor relations with the organization</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Timing wrong for ask</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__DistrictAlternate__c</picklist>
+        <values>
+            <fullName>District One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>District Three</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>District Two</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater Melbourne</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virginia District 3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virginia District 4</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__District__c</picklist>
+        <values>
+            <fullName>District One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>District Three</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>District Two</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater Melbourne</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virginia District 3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virginia District 4</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__DivisionUnit__c</picklist>
+        <values>
+            <fullName>Altoona</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alumni Affairs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alumni Relations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual Fund</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Arts and Humanities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Athletics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Business School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Center for Performing Arts</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Donor Relations %26 Special Events</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Law School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PSAA Alumni Association</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stewardship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Affairs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WPSU Public Broadcasting</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__EngagementScoreCategory__c</picklist>
+        <values>
+            <fullName>Communications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Experiential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Philanthropic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Volunteer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Fee1ExemptReason_AQ__c</picklist>
+        <values>
+            <fullName>Department Paid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Donor Paid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift Fee Payments</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift-In-Kind</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matching Claim</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pledge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Support</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Fee2ExemptReason_AQ__c</picklist>
+        <values>
+            <fullName>Department Paid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Donor Paid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift Fee Payments</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gift-In-Kind</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Matching Claim</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pledge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Student Support</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Giving_Interests__c</picklist>
+        <values>
+            <fullName>Immigrant Rights</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__InstitutionalArea1Alternate__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__InstitutionalArea2Alternate__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__InstitutionalArea2__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__InstitutionalArea3Alternate__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__InstitutionalArea3__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__InstitutionalArea4Alternate__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__InstitutionalArea4__c</picklist>
+        <values>
+            <fullName>Venango-Forest-Clarion Co%27s</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__KPIChartSize__c</picklist>
+        <values>
+            <fullName>Medium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__OwnerUnit__c</picklist>
+        <values>
+            <fullName>Alumni Relations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual Fund</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dean%27s Office%2FExternal Offices</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development and Alumni Relations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Green</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mustard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peacock</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scarlet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unit One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unit Two</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>White</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__ProspectStatus__c</picklist>
+        <values>
+            <fullName>Annual Giving Prospect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disqualified</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Identification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lifetime Stewardship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Major Gift Prospect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Qualified</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__RatingSource__c</picklist>
+        <values>
+            <fullName>DonorSearch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Screening</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wealth Engine</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Readiness__c</picklist>
+        <values>
+            <fullName>4 - Not Rated</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__RegionAlternate__c</picklist>
+        <values>
+            <fullName>Bay Area</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chicagoland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delaware Valley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater Boston</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater Houston</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater Los Angeles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater New York</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inland Empire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Metro Atlanta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Metro Detroit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>National Capital Area</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Region One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Region Three</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Region Two</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seattle Metro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Florida</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Jersey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The Metroplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Twin Cities</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__Region__c</picklist>
+        <values>
+            <fullName>Bay Area</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chicagoland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delaware Valley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater Boston</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater Houston</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater Los Angeles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greater New York</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inland Empire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Metro Atlanta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Metro Detroit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>National Capital Area</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Region One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Region Three</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Region Two</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seattle Metro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Florida</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Jersey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The Metroplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Twin Cities</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__SLA__c</picklist>
+        <values>
+            <fullName>Bronze</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Platinum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Silver</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__SecondaryTypes__c</picklist>
+        <values>
+            <fullName>Community</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corporate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Operating</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__ShippingsStatus__c</picklist>
+        <values>
+            <fullName>Omit From Mailings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unknown</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>AQB__WealthEstimateSource__c</picklist>
+        <values>
+            <fullName>DonorSearch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Screening</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wealth Engine</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Industry</picklist>
+        <values>
+            <fullName>Agriculture</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Apparel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Banking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Biotechnology</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chemicals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Communications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Construction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consulting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Education</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electronics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Energy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Entertainment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Environmental</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Food %26 Beverage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Government</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Healthcare</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hospitality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Insurance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Machinery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manufacturing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not For Profit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Recreation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shipping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Technology</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Telecommunications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transportation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utilities</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ownership</picklist>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Subsidiary</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_CE_Center_Partner_Level__c</picklist>
+        <values>
+            <fullName>Cornerstone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Discovery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Keystone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partner</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_Highest_Pipeline_Type__c</picklist>
+        <values>
+            <fullName>Annual Leadership Giving</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engagement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Major Gift</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Principal</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_Override_Receipt_Delivery_Method__c</picklist>
+        <values>
+            <fullName>U%2ES%2E Mail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>eReceipt</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_Override_Receipt_Frequency__c</picklist>
+        <values>
+            <fullName>Annual</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_Override_Receipt_Recipient__c</picklist>
+        <values>
+            <fullName>Primary Contact %28aligned with actual contact%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Secondary Contact %28aligned with actual contact%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>PSU_Reject_QPQs__c</picklist>
+        <values>
+            <fullName>Reject All Athletics QPQs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reject All Center for Perf%2E Arts QPQs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reject All WPSU Public Broadcast QPQs</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>bt_stripe__Subscription_Status__c</picklist>
+        <values>
+            <fullName>Active</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canceled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>See Subscriptions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trialing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unpaid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>past_due</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

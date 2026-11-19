@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQC_Loyalty_Club__c</fullName>
+    <description>AQ_Custom. Loyal Club for donors who have given in at least 2 consecutive years.</description>
+    <formula>IF(AND(AQB__ConsecutiveYearsGiven__c &gt;= 2, AQB__PrimaryContact__r.AQB__Deceased__c = FALSE), TRUE, FALSE)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Loyal Club for donors who have given in at least 2 consecutive years.</inlineHelpText>
+    <label>Loyalty Club</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

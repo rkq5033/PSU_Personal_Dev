@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__DummyText_AQ__c</fullName>
+    <deprecated>false</deprecated>
+    <description>This is a system use only field, do not add to Form or Reports</description>
+    <externalId>false</externalId>
+    <inlineHelpText>This is a system use only field, do not add to Form or Reports</inlineHelpText>
+    <label>Dummy Text</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

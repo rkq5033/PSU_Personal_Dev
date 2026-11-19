@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSU_Require_Unit_Code_Classification</fullName>
+    <active>false</active>
+    <description>Requires Unit Code AND Classification when Status = Approved</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Status, &quot;Approved&quot;),
+    RecordType.DeveloperName = &quot;PSU_New_Designation_Code_Request&quot;,
+    OR(
+        ISPICKVAL(PSU_Unit_Code__c, &quot;&quot;),  
+        ISPICKVAL(PSU_Classification__c, &quot;&quot;) 
+    )
+)</errorConditionFormula>
+    <errorMessage>Unit Code or Classification is Required</errorMessage>
+</ValidationRule>

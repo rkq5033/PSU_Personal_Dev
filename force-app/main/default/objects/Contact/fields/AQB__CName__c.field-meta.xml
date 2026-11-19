@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__CName__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The Community Name for this Contact as defined in either the linked Name record or the Contact&apos;s Automatic Community Name, or formatted by the Community Name formula.</description>
+    <externalId>false</externalId>
+    <formula>IF(NOT(ISBLANK(AQB__CNLink__c)), AQB__CNLink__r.AQB__Name__c, 
+IF(NOT(ISBLANK(AQB__AutomatedCommunityName__c)), AQB__AutomatedCommunityName__c, 
+FirstName &amp; &quot; &quot; &amp; LastName))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>This is the name used in external directories.</inlineHelpText>
+    <label>Community Name</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

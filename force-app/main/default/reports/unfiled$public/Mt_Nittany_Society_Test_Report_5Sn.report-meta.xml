@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>Contact$Name</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Summaries__r$Name</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Summaries__r$AQB__GivingLevel__c</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Summaries__r$CreatedDate</field>
+    </columns>
+    <columns>
+        <field>Contact.AQB__Summaries__r$CreatedBy</field>
+    </columns>
+    <filter>
+        <criteriaItems>
+            <column>Contact.AQB__Summaries__r$CreatedBy</column>
+            <columnToColumn>false</columnToColumn>
+            <isUnlocked>true</isUnlocked>
+            <operator>contains</operator>
+            <value>Kawaguchi</value>
+        </criteriaItems>
+        <language>en_US</language>
+    </filter>
+    <format>Tabular</format>
+    <name>Mt Nittany Society Test Report - MNS</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>PSU_Contacts_w_Summaries__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Contact.AQB__Summaries__r$CreatedDate</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>

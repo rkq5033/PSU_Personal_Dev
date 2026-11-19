@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AQB__BusinessAddressPostalCode__c</fullName>
+    <deprecated>false</deprecated>
+    <externalId>false</externalId>
+    <formula>IF( AQB__PrimaryEmploymentLink__r.AQB__LinkedAddress__c != null,
+ AQB__PrimaryEmploymentLink__r.AQB__LinkedAddress__r.AQB__PostalCode__c ,
+ AQB__PrimaryEmploymentLink__r.AQB__LinkedEmployer__r.BillingPostalCode  )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Business Address Postal Code</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

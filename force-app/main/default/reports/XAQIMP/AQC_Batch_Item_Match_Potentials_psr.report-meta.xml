@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>AQB__Batch__c$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Batch__c.AQB__Batch_Items__r$Name</field>
+    </columns>
+    <columns>
+        <field>AQB__Batch__c.AQB__Batch_Items__r.AQB__BatchItemMatchPotentials__r$AQB__DonorAccount__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Batch__c.AQB__Batch_Items__r.AQB__BatchItemMatchPotentials__r$AQB__MatchingAccount__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Batch__c.AQB__Batch_Items__r.AQB__BatchItemMatchPotentials__r$AQB__Amount__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>AQB__Batch__c.AQB__Batch_Items__r.AQB__BatchItemMatchPotentials__r$AQB__MatchRatio__c</field>
+    </columns>
+    <columns>
+        <field>AQB__Batch__c$Id</field>
+    </columns>
+    <description>Report Type: AQC: Batch, Batch Items, BI Match Potentials
+Relevant To: Gift Processing
+Batch Item Match Potentials.</description>
+    <format>Tabular</format>
+    <name>AQC Batch Item Match Potentials</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>AQC_BatchBatchItemsBIMatchPotentials__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>AQB__Batch__c$AQB__BatchDate__c</dateColumn>
+        <interval>INTERVAL_CURFY</interval>
+    </timeFrameFilter>
+</Report>
