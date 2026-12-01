@@ -188,7 +188,7 @@
         <recordTriggerType>Update</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
     </start>
-    <status>Obsolete</status>
+    <status>Active</status>
     <variables>
         <name>CollectionofTransactionHistory</name>
         <dataType>SObject</dataType>
